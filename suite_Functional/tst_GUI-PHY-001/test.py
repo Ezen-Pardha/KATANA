@@ -331,7 +331,7 @@ def main():
     snooze(3)
    
    
-    # Click Down arrow until it becomes disabled
+    """Click Down arrow until it becomes disabled"""
     while True:
     
         down_button = waitForObjectExists(
@@ -344,7 +344,7 @@ def main():
         else:
             break
     
-    # Capture page number after Down arrow is disabled
+    """Capture page number after Down arrow is disabled"""
     page_text = str(
         waitForObjectExists(names.wdScrollArea_lbPages_QLabel_2).text
     )
@@ -356,7 +356,7 @@ def main():
         "Down navigation button is disabled. Final page number: %s"
         % page_text
     )
-    test.log("SVV TAG: GUI-PHY-009 Physician Home Screen Page Number Displayed")
+    test.log("SVV TAG: GUI-PHY-009 Physician Home Screen Add / Edit Button")
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_4), 150, 12, Qt.NoModifier, Qt.LeftButton)
     test.passes("Successfully navigated back from the Presets screen to the Physician Home screen.")
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_10), 47, 41, Qt.NoModifier, Qt.LeftButton)
