@@ -124,8 +124,7 @@ def verify_pulse_modes():
     test.fail("Large Particle pulse modes is not available")
 
 
-def main():
-    verify_cw_pulse_modes()
+
 
 def main():
     test.log("This TC contains SVV tags from GUI-TRT-007")
