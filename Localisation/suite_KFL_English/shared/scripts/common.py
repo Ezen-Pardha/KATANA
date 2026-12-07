@@ -14,7 +14,7 @@ SUITE_DIR = os.path.dirname(
 
 EXCEL_PATH = os.path.abspath(
     os.path.join(
-        SUITE_DIR, "..", "testdata", "Thuvera_Strings.xlsx"
+        SUITE_DIR, "..", "testdata", "Katana All Strings.xlsx"
     )
 )
 
