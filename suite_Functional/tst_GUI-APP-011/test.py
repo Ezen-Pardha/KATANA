@@ -1,8 +1,6 @@
 # -*- coding: utf-8 -*-
 
 import names
-
-
 def main():
     test.log("GUI-APP-011-GUI-APP-013")
     test.log("SVV TAG: GUI-APP-011 Add/Edit Presets Screen Delete Physician Popup Message Yes Button")
@@ -303,5 +301,4 @@ def main():
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_8), 10, 26, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_7), 67, 2, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdPopup_lbText_QLabel_8), 70, 5, Qt.NoModifier, Qt.LeftButton)
-    
     
