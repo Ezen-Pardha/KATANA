@@ -309,7 +309,6 @@ wdPowerPickerWheel_btIncrease_WdPushButton = {"container": cWModeWidget_wdPowerP
 treatmentScreen_CWModeWidget_CWModeWidget_2 = {"container": treatmentScreen_TreatmentScreen, "name": "CWModeWidget", "occurrence": 2, "type": "CWModeWidget", "visible": 1}
 cWModeWidget_wdPowerPickerWheel_WdPickerWheel_2 = {"container": treatmentScreen_CWModeWidget_CWModeWidget_2, "name": "wdPowerPickerWheel", "type": "WdPickerWheel", "visible": 1}
 wdPowerPickerWheel_btIncrease_WdPushButton_2 = {"container": cWModeWidget_wdPowerPickerWheel_WdPickerWheel_2, "name": "btIncrease", "type": "WdPushButton", "visible": 1}
-<<<<<<< HEAD
 treatmentScreen_text_QLabel = {"container": treatmentScreen_TreatmentScreen, "name": "text", "occurrence": 5, "type": "QLabel", "visible": 1}
 treatmentScreen_text_QLabel_2 = {"container": treatmentScreen_TreatmentScreen, "name": "text", "occurrence": 14, "type": "QLabel", "visible": 1}
 treatmentScreen_text_QLabel_3 = {"container": treatmentScreen_TreatmentScreen, "name": "text", "occurrence": 13, "type": "QLabel", "visible": 1}
@@ -388,7 +387,6 @@ homeScreen_btMyPresets_WdToolButton = {"container": homeScreen_HomeScreen, "name
 individualPresetScreen_WdScrollArea_WdPhysicianView = {"container": individualPresetScreen_IndividualPresetScreen, "name": "WdScrollArea", "type": "WdPhysicianView", "visible": 1}
 wdScrollArea_lbText_WdLabel_5 = {"container": individualPresetScreen_WdScrollArea_WdPhysicianView, "name": "lbText", "type": "WdLabel", "visible": 1}
 physicianPresetsScreen_PhysicianPresetsScreen = {"name": "PhysicianPresetsScreen", "type": "PhysicianPresetsScreen", "visible": 1, "window": o_ScreenSwitcher}
-=======
 homeScreen_btMyPresets_WdToolButton = {"container": homeScreen_HomeScreen, "name": "btMyPresets", "type": "WdToolButton", "visible": 1}
 individualPresetScreen_WdScrollArea_WdPhysicianView = {"container": individualPresetScreen_IndividualPresetScreen, "name": "WdScrollArea", "type": "WdPhysicianView", "visible": 1}
 wdScrollArea_lbText_WdLabel_5 = {"container": individualPresetScreen_WdScrollArea_WdPhysicianView, "name": "lbText", "type": "WdLabel", "visible": 1}
@@ -423,12 +421,10 @@ wdPopup_wdBottom_QWidget_2 = {"container": savePresetScreen_WdPopup_TreatmentTyp
 keyboardPopup_keyboard_QWidget = {"container": keyboardPopup_KeyboardPopup, "name": "keyboard", "type": "QWidget", "visible": 1}
 wdGridView_btUpArrow_WdPushButton = {"container": physicianPresetsScreen_wdGridView_WdButtonGridView, "name": "btUpArrow", "type": "WdPushButton", "visible": 1}
 wdGridView_wdTopBtnAlign_QWidget = {"container": physicianPresetsScreen_wdGridView_WdButtonGridView, "name": "wdTopBtnAlign", "type": "QWidget", "visible": 1}
->>>>>>> Katana Scripts
 physicianPresetsScreen_wdToolBar_WdToolBar = {"container": physicianPresetsScreen_PhysicianPresetsScreen, "name": "wdToolBar", "type": "WdToolBar", "visible": 1}
 wdToolBar_frRightButtons_QFrame_10 = {"container": physicianPresetsScreen_wdToolBar_WdToolBar, "name": "frRightButtons", "type": "QFrame", "visible": 1}
 frRightButtons_lbIcon_WdIcon_8 = {"container": wdToolBar_frRightButtons_QFrame_10, "name": "lbIcon", "occurrence": 2, "type": "WdIcon", "visible": 1}
 presetEditScreen_WdScrollArea_WdPresetView = {"container": presetEditScreen_PresetEditScreen, "name": "WdScrollArea", "type": "WdPresetView", "visible": 1}
-<<<<<<< HEAD
 wdScrollArea_wdPresetViewItem_0_WdPresetViewItem = {"container": presetEditScreen_WdScrollArea_WdPresetView, "name": "wdPresetViewItem_0", "type": "WdPresetViewItem", "visible": 1}
 wdScrollArea_lbIcon_QLabel_2 = {"container": presetEditScreen_WdScrollArea_WdPresetView, "name": "lbIcon", "occurrence": 2, "type": "QLabel", "visible": 1}
 wdScrollArea_lbIcon_QLabel_3 = {"container": presetEditScreen_WdScrollArea_WdPresetView, "name": "lbIcon", "occurrence": 3, "type": "QLabel", "visible": 1}
@@ -447,7 +443,6 @@ savePresetScreen_wdParameters_QWidget = {"container": savePresetScreen_SavePrese
 wdScrollArea_text_QLabel_7 = {"container": individualPresetScreen_WdScrollArea_WdPhysicianView, "name": "text", "type": "QLabel", "visible": 1}
 wdToolBar_frLeftButtons_QFrame_12 = {"container": physicianPresetsScreen_wdToolBar_WdToolBar, "name": "frLeftButtons", "type": "QFrame", "visible": 1}
 frLeftButtons_lbText_QLabel_7 = {"container": wdToolBar_frLeftButtons_QFrame_12, "name": "lbText", "type": "QLabel", "visible": 1}
-=======
 wdScrollArea_btDownArrow_WdPushButton_2 = {"container": presetEditScreen_WdScrollArea_WdPresetView, "name": "btDownArrow", "type": "WdPushButton", "visible": 1}
 wdScrollArea_lbText_WdLabel_6 = {"container": presetEditScreen_WdScrollArea_WdPresetView, "name": "lbText", "occurrence": 5, "type": "WdLabel", "visible": 1}
 frRightButtons_lbIcon_WdIcon_9 = {"container": wdToolBar_frRightButtons_QFrame_4, "name": "lbIcon", "type": "WdIcon", "visible": 1}
@@ -576,4 +571,4 @@ wdScreenTestPopup_pbCenter_WdPushButton = {"container": wdScreenTestPopup_WdScre
 systemConfigurationWidget_lbText_QLabel_5 = {"container": qt_tabwidget_stackedwidget_SystemConfigurationWidget_SystemConfigurationWidget, "name": "lbText", "occurrence": 8, "type": "QLabel", "visible": 1}
 wdCentral_div_style_line_height_130_Event_Logs_Cleared_div_QLabel = {"container": wdPopup_wdCentral_QFrame_6, "text": "<div style=\"line-height:130%\">Event Logs Cleared</div>", "type": "QLabel", "unnamed": 1, "visible": 1}
 wdPopup_wdFooter_QWidget_4 = {"container": wdPopup_GenericPopup, "name": "wdFooter", "type": "QWidget", "visible": 1}
->>>>>>> Katana Scripts
+
