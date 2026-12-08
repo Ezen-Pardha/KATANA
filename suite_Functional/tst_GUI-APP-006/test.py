@@ -1,8 +1,6 @@
 # -*- coding: utf-8 -*-
 
 import names
-
-
 def main():
     test.log("GUI-APP-006-GUI-APP-010")
     test.log("SVV TAG: GUI-APP-006 Add/Edit Presets Screen Add Button ")
@@ -135,14 +133,12 @@ def main():
     else:
         test.fail("Edit button is enabled unexpectedly")
 
-    # Unselect the two presets
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_16),
                118, 24, Qt.NoModifier, Qt.LeftButton)
     
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_12),
                235, 30, Qt.NoModifier, Qt.LeftButton)
-    
-    # Verify Edit button is disabled
+
     edit_button = waitForObjectExists(names.frRightButtons_lbText_QLabel_11)
     
     if not edit_button.isEnabled():
@@ -240,7 +236,7 @@ def main():
     mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_8), 38, 32, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_12), 270, 48, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_16), 55, 48, Qt.NoModifier, Qt.LeftButton)
-    # Verify Delete button
+ 
     delete_button = waitForObjectExists(names.frRightButtons_lbIcon_WdIcon_10)
     
     if delete_button.isEnabled():
@@ -268,12 +264,9 @@ def main():
     else:
         test.fail("Delete button is enabled unexpectedly")
 
-    
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_4), 70, 24, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_14), 70, 24, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_6), 61, 30, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_8), 112, 37, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_7), 143, 3, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdPopup_lbText_QLabel_8), 85, 4, Qt.NoModifier, Qt.LeftButton)
-
-    
