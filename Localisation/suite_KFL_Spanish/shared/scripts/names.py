@@ -551,6 +551,7 @@ frRightButtons_lbText_QLabel_13 = {"container": wdToolBar_frRightButtons_QFrame_
 wdToolBar_frLeftButtons_QFrame_21 = {"container": userEventLogsScreen_wdToolBar_WdToolBar, "name": "frLeftButtons", "type": "QFrame", "visible": 1}
 frLeftButtons_lbText_QLabel_31 = {"container": wdToolBar_frLeftButtons_QFrame_21, "name": "lbText", "type": "QLabel", "visible": 1}
 frLeftButtons_lbText_QLabel_32 = {"container": wdToolBar_frLeftButtons_QFrame_21, "name": "lbText", "occurrence": 2, "type": "QLabel", "visible": 1}
+
 wdPopup_text_QLabel_7 = {"container": wdPopup_GenericPopup, "name": "text", "type": "QLabel", "visible": 1}
 wdPopup_wdCentral_QFrame_7 = {"container": wdPopup_GenericPopup, "name": "wdCentral", "type": "QFrame", "visible": 1}
 wdCentral_div_style_line_height_130_El_nombre_no_est_especificado_elija_un_nombre_div_QLabel = {"container": wdPopup_wdCentral_QFrame_7, "text": "<div style=\"line-height:130%\">El nombre no está especificado, elija un nombre.</div>", "type": "QLabel", "unnamed": 1, "visible": 1}
@@ -650,3 +651,4 @@ wdScrollArea_lbIcon_QLabel_8 = {"container": physicianEditScreen_WdScrollArea_Wd
 wdScrollArea_lbIcon_QLabel_9 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "lbIcon", "occurrence": 5, "type": "QLabel", "visible": 1}
 wdScrollArea_btDownArrow_WdPushButton_4 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "btDownArrow", "type": "WdPushButton", "visible": 1}
 wdScrollArea_item_0_WdPhysicianViewItem = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "item_0", "type": "WdPhysicianViewItem", "visible": 1}
+
