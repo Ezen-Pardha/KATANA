@@ -105,8 +105,3 @@ def main():
     clickButton(waitForObject(names.wdScrollArea_item_0_WdPhysicianViewItem))
     verify_login_localization("Spanish")
     test.fail("Maximum Number of Physicians For entire System is not In Excel")
-
-    
-    
-
-   
