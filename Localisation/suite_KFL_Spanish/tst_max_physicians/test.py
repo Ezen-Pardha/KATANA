@@ -104,24 +104,4 @@ def main():
     mouseClick(waitForObject(names.wdScrollArea_lbIcon_QLabel_8))
     clickButton(waitForObject(names.wdScrollArea_item_0_WdPhysicianViewItem))
     verify_login_localization("Spanish")
-
-    # mouseClick(waitForObject(names.wdPopup_lbText_QLabel_3))
-    # mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_3))
-    # mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_7))
-    # clickButton(waitForObject(names.homeScreen_btMyPresets_WdToolButton))
-    # mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon))
-    # mouseClick(waitForObject(names.wdScrollArea_lbIcon_QLabel_3))
-    # mouseClick(waitForObject(names.wdScrollArea_lbIcon_QLabel_6))
-    # mouseClick(waitForObject(names.wdScrollArea_lbIcon_QLabel_7))
-    # mouseClick(waitForObject(names.wdScrollArea_lbIcon_QLabel_8))
-    # mouseClick(waitForObject(names.wdScrollArea_lbIcon_QLabel_9))
-    # clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton_4))
-    # mouseClick(waitForObject(names.wdScrollArea_lbIcon_QLabel_3))
-    # mouseClick(waitForObject(names.wdScrollArea_lbIcon_QLabel_8))
-    # clickButton(waitForObject(names.wdScrollArea_item_0_WdPhysicianViewItem))
     test.fail("Maximum Number of Physicians For entire System is not In Excel")
-
-    
-    
-
-   
