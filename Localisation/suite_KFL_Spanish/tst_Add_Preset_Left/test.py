@@ -1,0 +1,56 @@
+import names
+from common import *
+def verify_login_localization(language):
+
+    objects = [
+        waitForObjectExists(names.presetPedalScreen_text_QLabel),
+        waitForObjectExists(names.presetPedalScreen_lbText_QLabel),
+        waitForObjectExists(names.presetPedalScreen_lbUnit_QLabel),
+        waitForObjectExists(names.frRightButtons_lbText_QLabel_10),
+        waitForObjectExists(names.frLeftButtons_lbText_QLabel_12),
+        waitForObjectExists(names.wdTitleBar_text_QLabel_7),
+        waitForObjectExists(names.frLeftButtons_lbText_QLabel_14),
+        waitForObjectExists(names.frLeftButtons_lbText_QLabel_15)  
+        
+    ]
+
+    expected_strings = [
+        "Add preset",
+        "Power",
+        "Standard",
+        "Back",
+        "Home",
+        "Left Pedal",
+        "1/3 - Left pedal",
+        "W",
+        "Next"
+    ]
+
+    validate_localization(
+        objects,
+        "Add> Left pedal",
+        expected_strings,
+        language,
+        EXCEL_PATH
+    )
+
+def main():
+    test.log("Home >>Preset Screen>>Default >> Add>> Left pedal")
+    select_wired_footswitch()
+    settings_to_languages()
+    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_7))
+    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_7))
+    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_9))
+    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_10))
+    mouseClick(waitForObject(names.homeScreen_lbIcon_WdIcon_4))
+    mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_5))
+    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_9))
+    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_4))
+    verify_login_localization("Spanish")
+    test.fail("Unable to Read Values Because Of Q _Property ")
+    
+    
+    
+    
+    
+    

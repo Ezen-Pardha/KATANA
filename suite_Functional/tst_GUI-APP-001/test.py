@@ -2,7 +2,6 @@
 
 import names
 
-
 def main():
     test.log("GUI-APP-001-GUI-APP-005")
     test.log("SVV TAG: GUI-APP-001 Add/Edit Presets Screen Home Button ")
@@ -95,8 +94,6 @@ def main():
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3), 102, 5, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_2), 220, 42, Qt.NoModifier, Qt.LeftButton)
 
-    
-
     Object = str(waitForObjectExists(names.physicianToEditPresetScreen_text_QLabel).text)
 
     if Object == "Physician List":
@@ -110,8 +107,7 @@ def main():
     else:
         test.fail("Add/Edit Presets screen is not displayed as expected")
     
-    
-    # Verify user presets correspond to the selected user account
+
     if str(waitForObjectExists(names.wdScrollArea_text_QLabel_12).text) == "Test1":
         test.passes("User presets are listed correctly for the selected user account")
     else:
@@ -286,8 +282,7 @@ def main():
     else:
         test.fail("Physician List screen is not displayed")
     
-    
-    # Verify first page
+
     actual_page_count = str(waitForObjectExists(
         names.wdScrollArea_lbPages_QLabel_5).text)
     
@@ -296,11 +291,9 @@ def main():
     else:
         test.fail("First page verification failed. Expected: 1/2, Actual: " + actual_page_count)
     
-    
-    # Navigate to next page
+
     clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton_5))
     
-    # Verify second page
     actual_page_count = str(waitForObjectExists(
         names.wdScrollArea_lbPages_QLabel_5).text)
     
