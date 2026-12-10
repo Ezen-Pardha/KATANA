@@ -676,3 +676,19 @@ systemTestScreen_fiberState_QLabel = {"container": systemTestScreen_SystemTestSc
 systemTestScreen_pedalWirelessState_QLabel = {"container": systemTestScreen_SystemTestScreen, "name": "pedalWirelessState", "type": "QLabel", "visible": 1}
 systemTestScreen_pedalWiredState_QLabel = {"container": systemTestScreen_SystemTestScreen, "name": "pedalWiredState", "type": "QLabel", "visible": 1}
 
+keyboardPopup_wdFooter_QWidget = {"container": keyboardPopup_KeyboardPopup, "name": "wdFooter", "type": "QWidget", "visible": 1}
+frRightButtons_Add_right_WdToolButton = {"container": wdToolBar_frRightButtons_QFrame_2, "name": "Add_right", "type": "WdToolButton", "visible": 1}
+wdCentral_div_style_line_height_130_Maximum_number_of_physicians_for_entire_system_To_create_new_presets_others_need_to_be_deleted_div_QLabel = {"container": wdPopup_wdCentral_QFrame_7, "text": "<div style=\"line-height:130%\">Maximum number of physicians for entire system. To create new presets others need to be deleted.</div>", "type": "QLabel", "unnamed": 1, "visible": 1}
+wdScrollArea_lbText_WdLabel_9 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "lbText", "occurrence": 6, "type": "WdLabel", "visible": 1}
+wdScrollArea_lbText_WdLabel_10 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "lbText", "occurrence": 4, "type": "WdLabel", "visible": 1}
+wdScrollArea_lbText_WdLabel_11 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "lbText", "occurrence": 2, "type": "WdLabel", "visible": 1}
+wdScrollArea_text_QLabel_22 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "text", "occurrence": 5, "type": "QLabel", "visible": 1}
+wdScrollArea_lbText_WdLabel_12 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "lbText", "occurrence": 3, "type": "WdLabel", "visible": 1}
+wdScrollArea_lbText_WdLabel_13 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "lbText", "type": "WdLabel", "visible": 1}
+wdScrollArea_btUpArrow_WdPushButton = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "btUpArrow", "type": "WdPushButton", "visible": 1}
+wdScrollArea_text_QLabel_23 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "text", "occurrence": 6, "type": "QLabel", "visible": 1}
+wdScrollArea_text_QLabel_24 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "text", "occurrence": 3, "type": "QLabel", "visible": 1}
+wdScrollArea_text_QLabel_25 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "text", "occurrence": 4, "type": "QLabel", "visible": 1}
+wdScrollArea_text_QLabel_26 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "text", "occurrence": 2, "type": "QLabel", "visible": 1}
+wdScrollArea_gridHolder_QWidget_2 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "gridHolder", "type": "QWidget", "visible": 1}
+wdScrollArea_lbText_WdLabel_14 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "lbText", "occurrence": 5, "type": "WdLabel", "visible": 1}
