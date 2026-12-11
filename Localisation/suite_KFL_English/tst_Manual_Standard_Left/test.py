@@ -21,7 +21,7 @@ def verify_login_localization(language):
     ]
 
     expected_strings = [
-        "Right: Select Mode",
+        "Left: Select Mode",
         "Standard",
         "MRP",
         "Fine Particle",
@@ -44,8 +44,9 @@ def verify_login_localization(language):
     )
 
 def main():
+    test.log("Home>>Manual>>Standard")
     select_wired_footswitch()
     mouseClick(waitForObject(names.homeScreen_lbIcon_WdIcon_5), 267, 65, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.pulseModeWidget_lbIcon_WdIcon), 100, 57, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.pulseModeWidget_lbIcon_WdIcon_2), 59, 30, Qt.NoModifier, Qt.LeftButton)
     verify_login_localization("English")
     test.fail("Standard pulsed (square-shaped) laser emission string is not found in excel")
