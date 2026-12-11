@@ -1058,3 +1058,10 @@ systemConfigurationWidget_lbText_QLabel_5 = {"container": qt_tabwidget_stackedwi
 wdCentral_div_style_line_height_130_Event_Logs_Cleared_div_QLabel = {"container": wdPopup_wdCentral_QFrame_6, "text": "<div style=\"line-height:130%\">Event Logs Cleared</div>", "type": "QLabel", "unnamed": 1, "visible": 1}
 wdPopup_wdFooter_QWidget_4 = {"container": wdPopup_GenericPopup, "name": "wdFooter", "type": "QWidget", "visible": 1}
 
+rfidConfigurationWidget_cbFiberStartupTimeout_WdComboBox = {"container": qt_tabwidget_stackedwidget_RfidConfigurationWidget_RfidConfigurationWidget, "name": "cbFiberStartupTimeout", "type": "WdComboBox", "visible": 1}
+cbFiberStartupTimeout_QLineEdit = {"parentWidget": rfidConfigurationWidget_cbFiberStartupTimeout_WdComboBox, "type": "QLineEdit", "unnamed": 1, "visible": 1}
+frRightButtons_lbIcon_WdIcon_14 = {"container": wdToolBar_frRightButtons_QFrame_7, "name": "lbIcon", "type": "WdIcon", "visible": 1}
+wdCentral_div_style_line_height_130_System_configuration_will_be_saved_permanently_Are_you_sure_you_want_to_change_system_configuration_div_QLabel = {"container": wdPopup_wdCentral_QFrame_8, "text": "<div style=\"line-height:130%\">System configuration will be saved permanently. Are you sure you want to change system configuration?</div>", "type": "QLabel", "unnamed": 1, "visible": 1}
+wdPopup_lbText_QLabel_19 = {"container": wdPopup_WdPopup, "name": "lbText", "occurrence": 2, "type": "QLabel", "visible": 1}
+rfidConfigurationWidget_cbFiberIdleTimeout_WdComboBox = {"container": qt_tabwidget_stackedwidget_RfidConfigurationWidget_RfidConfigurationWidget, "name": "cbFiberIdleTimeout", "type": "WdComboBox", "visible": 1}
+cbFiberIdleTimeout_QLineEdit = {"parentWidget": rfidConfigurationWidget_cbFiberIdleTimeout_WdComboBox, "type": "QLineEdit", "unnamed": 1, "visible": 1}
