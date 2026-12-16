@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<VerificationPoint type="ObjectProperties" version="4">
+    <Description/>
+    <Verification object="wdPopup_wdBackground_QWidget_2" property="windowIconText" type="QString" valueType="Value">
+        <base64EncodedValue/>
+    </Verification>
+</VerificationPoint>
