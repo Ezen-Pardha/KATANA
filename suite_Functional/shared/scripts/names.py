@@ -1112,3 +1112,6 @@ systemFirmwareUpdateWidget_text_QLabel_21 = {"container": qt_tabwidget_stackedwi
 systemFirmwareUpdateWidget_text_QLabel_22 = {"container": qt_tabwidget_stackedwidget_SystemFirmwareUpdateWidget_SystemFirmwareUpdateWidget, "name": "text", "occurrence": 22, "type": "QLabel", "visible": 1}
 systemFirmwareUpdateWidget_text_QLabel_23 = {"container": qt_tabwidget_stackedwidget_SystemFirmwareUpdateWidget_SystemFirmwareUpdateWidget, "name": "text", "occurrence": 23, "type": "QLabel", "visible": 1}
 systemFirmwareUpdateWidget_text_QLabel_24 = {"container": qt_tabwidget_stackedwidget_SystemFirmwareUpdateWidget_SystemFirmwareUpdateWidget, "name": "text", "occurrence": 24, "type": "QLabel", "visible": 1}
+wdCentral_div_style_line_height_130_System_Test_Timeout_div_QLabel = {"container": wdPopup_wdCentral_QFrame_8, "text": "<div style=\"line-height:130%\">System Test Timeout.</div>", "type": "QLabel", "unnamed": 1, "visible": 1}
+stackedWidget_text_QLabel_2 = {"container": systemChecksWidget_stackedWidget_QStackedWidget, "name": "text", "occurrence": 2, "type": "QLabel", "visible": 1}
+wdCentral_div_style_line_height_130_Are_you_sure_you_want_to_log_off_the_system_div_QLabel = {"container": wdPopup_wdCentral_QFrame_8, "text": "<div style=\"line-height:130%\">Are you sure you want to log off the system?</div>", "type": "QLabel", "unnamed": 1, "visible": 1}
