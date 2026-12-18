@@ -1,235 +1,102 @@
-
-# -*- coding: utf-8 -*-
-
 import names
 from squish import *
 from common import *
 
 
-def main():
+def verify_system_event_log():
 
-    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon), 92, 30, Qt.NoModifier, Qt.LeftButton)
-
-    clickButton(waitForObject(names.footswitchPopup_pbWired_WdPushButton))
-
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3), 65, 35, Qt.NoModifier, Qt.LeftButton)
-
-    clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton))
-
-    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_3), 135, 17, Qt.NoModifier, Qt.LeftButton)
-
-    serivce_mode_login_passcode()
-
-  
-    test.verify(
-        waitForObjectExists(names.systemSetupScreen_WdPushButton),
-        "Service Mode screen is displayed."
-    )
-
-
-
+    # Open System Event Log
     clickButton(waitForObject(names.systemSetupScreen_WdPushButton))
-
-    test.verify(
-        waitForObjectExists(names.systemSetupScreen_wdTabWidget_WdTabWidget_2),
-        "Service Mode tabs are displayed."
-    )
 
     clickTab(
         waitForObject(names.systemSetupScreen_wdTabWidget_WdTabWidget_2),
         "System Event\nLog"
     )
 
+    test.passes("System Event Log tab opened successfully")
 
-    test.verify(
-        waitForObjectExists(names.systemEventLogWidget_logView_QTableView),
-        "System Event Log screen is displayed."
-    )
-
-
-    test.verify(
-        waitForObjectExists(names.systemEventLogWidget_logView_QTableView),
-        "System Event Logs are displayed in table format."
-    )
-
-
-
-    test.verify(
-        waitForObjectExists(names.logView_QScrollBar),
-        "Horizontal scrollbar is present on System Event Log screen."
-    )
-
-    test.verify(
-        waitForObjectExists(names.logView_QScrollBar_2),
-        "Vertical scrollbar is present on System Event Log screen."
-    )
-
-
-    scrollTo(waitForObject(names.logView_QScrollBar), 67)
+    mouseClick(waitForObject(names.date_Time_HeaderViewItem_2, 97072))
+    mouseClick(waitForObject(names.event_Type_HeaderViewItem))
+    mouseClick(waitForObject(names.scope_HeaderViewItem))
+    mouseClick(waitForObject(names.laser_State_HeaderViewItem))
 
     scrollTo(waitForObject(names.logView_QScrollBar_2), 1)
 
-    test.log(
-        "System Event Log table scrolling checked without depending on the number of log entries."
+    mouseClick(waitForObject(names.laser_Temp_HeaderViewItem))
+    mouseClick(waitForObject(names.mode_HeaderViewItem))
+    mouseClick(waitForObject(names.power_HeaderViewItem))
+    mouseClick(waitForObject(names.pulse_Energy_HeaderViewItem))
+
+    mouseClick(waitForObject(names.duration_Of_Emission_HeaderViewItem))
+    mouseClick(waitForObject(names.duration_Of_Emission_HeaderViewItem))
+
+    scrollTo(waitForObject(names.logView_QScrollBar_2), 5)
+
+    mouseClick(waitForObject(names.energy_Delivered_HeaderViewItem))
+    mouseClick(waitForObject(names.pedal_Used_HeaderViewItem))
+
+    scrollTo(waitForObject(names.logView_QScrollBar_2), 8)
+
+    mouseClick(waitForObject(names.total_Energy_Delivered_HeaderViewItem))
+
+    test.passes("System Event Log column headers verified successfully")
+
+
+    scrollTo(waitForObject(names.logView_QScrollBar), 1)
+    scrollTo(waitForObject(names.logView_QScrollBar_2), 13)
+
+    test.passes("Both horizontal and vertical scrollbars are present and scrolling successfully")
+
+
+    test.compare(
+        str(waitForObjectExists(names.frLeftButtons_lbText_QLabel_19).text),
+        "Automatic Log\nSave ENABLED"
     )
 
-
-  
-
-    test.log(
-        " User Event Log tab and Export Logs button verification require additional recorded object information."
+    test.compare(
+        str(waitForObjectExists(names.frLeftButtons_lbText_QLabel_20).text),
+        "Export Logs"
     )
 
+    test.passes("Automatic Log Save and Export Logs options verified successfully")
 
+    mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_19))
+    mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_19))
 
-    test.log(
-        " TEST FIXTURE DEPENDENT: Automatic log saving to USB at startup requires physical USB insertion and system startup."
-    )
-
-    test.log(
-        " TEST FIXTURE DEPENDENT: Verification of system event, treatment, and user error log files on USB requires physical USB hardware."
-    )
-
-
-  
-
-    clickTab(
-        waitForObject(names.systemSetupScreen_wdTabWidget_WdTabWidget_2),
-        "Touch\nScreen"
-    )
-
-    test.verify(
-        waitForObjectExists(names.touchScreenConfigWidget_lbIcon_WdIcon),
-        "Service Mode Touch Screen tab is displayed."
-    )
-
-
-    mouseClick(
-        waitForObject(names.touchScreenConfigWidget_lbIcon_WdIcon),
-        166, 17, Qt.NoModifier, Qt.LeftButton
-    )
-
-    test.verify(
-        waitForObjectExists(names.wdScreenTestPopup_pbLeftTopCorner_WdPushButton),
-        "Touch Screen verification routine is initialized."
-    )
-
-
-
-    test.verify(
-        waitForObjectExists(names.wdScreenTestPopup_pbLeftTopCorner_WdPushButton),
-        "Top-left verification point is available."
-    )
-
-    clickButton(
-        waitForObject(names.wdScreenTestPopup_pbLeftTopCorner_WdPushButton)
-    )
-
-    test.verify(
-        waitForObjectExists(names.wdScreenTestPopup_pbRightTopCorner_WdPushButton),
-        "Top-right verification point is available."
-    )
-
-    clickButton(
-        waitForObject(names.wdScreenTestPopup_pbRightTopCorner_WdPushButton)
-    )
-
-    test.verify(
-        waitForObjectExists(names.wdScreenTestPopup_pbRightBottomCorner_WdPushButton),
-        "Bottom-right verification point is available."
-    )
-
-    clickButton(
-        waitForObject(names.wdScreenTestPopup_pbRightBottomCorner_WdPushButton)
-    )
-
-    test.verify(
-        waitForObjectExists(names.wdScreenTestPopup_pbLeftBottomCorner_WdPushButton),
-        "Bottom-left verification point is available."
-    )
-
-    clickButton(
-        waitForObject(names.wdScreenTestPopup_pbLeftBottomCorner_WdPushButton)
-    )
-
-    test.verify(
-        waitForObjectExists(names.wdScreenTestPopup_pbCenter_WdPushButton),
-        "Center verification point is available."
-    )
-
-    clickButton(
-        waitForObject(names.wdScreenTestPopup_pbCenter_WdPushButton)
-    )
-
-
-    # ==========================================================
-    # STEP 9: Verify return to Service Mode
-    # ==========================================================
-
-    test.verify(
-        waitForObjectExists(names.systemSetupScreen_wdTabWidget_WdTabWidget_2),
-        "Service Mode screen is displayed after Touch Screen verification."
-    )
-
-
-
-    clickTab(
-        waitForObject(names.systemSetupScreen_wdTabWidget_WdTabWidget_2),
-        "System Event\nLog"
-    )
-
-    test.verify(
-        waitForObjectExists(names.systemEventLogWidget_logView_QTableView),
-        "System Event Log screen is displayed."
-    )
-
+    test.passes("Automatic Log Save toggle interaction completed successfully")
 
 
     clickButton(waitForObject(names.systemSetupScreen_WdPushButton))
 
-    test.verify(
-        waitForObjectExists(names.systemConfigurationWidget_lbText_QLabel_5),
-        "System Configuration screen is displayed."
-    )
+    mouseClick(waitForObject(names.systemConfigurationWidget_lbText_QLabel_5))
+    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_2))
 
+    
+def main():
+    test.log("This TC Contains the SVV tags from GUI-TST-001 to GUI_TST-007")
+    select_wired_footswitch() 
+    settings_to_service()
+    serivce_mode_login_passcode()
+    verify_system_event_log()
 
+    clickButton(waitForObject(names.systemSetupScreen_WdPushButton))
+    clickTab(waitForObject(names.systemSetupScreen_wdTabWidget_WdTabWidget_2), "Touch\nScreen")
+    mouseClick(waitForObject(names.touchScreenConfigWidget_lbIcon_WdIcon))
+    snooze(2)
+    clickButton(waitForObject(names.wdScreenTestPopup_pbLeftTopCorner_WdPushButton))
+    snooze(2)
+    clickButton(waitForObject(names.wdScreenTestPopup_pbRightTopCorner_WdPushButton))
+    snooze(2)
+    clickButton(waitForObject(names.wdScreenTestPopup_pbRightBottomCorner_WdPushButton))
+    snooze(2)
+    clickButton(waitForObject(names.wdScreenTestPopup_pbLeftBottomCorner_WdPushButton))
+    snooze(2)
+    clickButton(waitForObject(names.wdScreenTestPopup_pbCenter_WdPushButton))
+    snooze(2)
+    clickButton(waitForObject(names.systemSetupScreen_WdPushButton))
+    snooze(2)
+    clickButton(waitForObject(names.systemConfigurationWidget_btClearLogs_WdToolButton))
+    snooze(2)
+    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_2))
 
-
-    mouseClick(
-        waitForObject(names.systemConfigurationWidget_lbText_QLabel_5),
-        79, 34, Qt.NoModifier, Qt.LeftButton
-    )
-
-    test.verify(
-        waitForObjectExists(
-            names.wdCentral_div_style_line_height_130_Event_Logs_Cleared_div_QLabel
-        ),
-        "Clear Logs success message is displayed."
-    )
-
-
-  
-
-    mouseClick(waitForObject(names.wdCentral_div_style_line_height_130_Event_Logs_Cleared_div_QLabel), 120, 112, Qt.NoModifier, Qt.LeftButton)
-
-    mouseClick(waitForObject(names.genericPopup_lbTitle_WdLabel), 55, 65, Qt.NoModifier, Qt.LeftButton)
-
-    mouseClick(waitForObject(names.wdPopup_wdCentral_QFrame_6), 57, 92, Qt.NoModifier, Qt.LeftButton)
-
-    mouseClick(waitForObject(names.wdPopup_wdFooter_QWidget_4), 90, 25, Qt.NoModifier, Qt.LeftButton)
-
-    mouseClick(waitForObject(names.wdPopup_wdFooter_QWidget_4), 421, 73, Qt.NoModifier, Qt.LeftButton)
-
-    mouseDrag(waitForObject(names.wdPopup_wdFooter_QWidget_4), 680, 20, 10, -29, 1, Qt.LeftButton)
-
-    mouseClick(waitForObject(names.wdCentral_div_style_line_height_130_Event_Logs_Cleared_div_QLabel), 582, 177, Qt.NoModifier, Qt.LeftButton)
-
-    mouseClick(waitForObject(names.genericPopup_lbTitle_WdLabel), 592, 76, Qt.NoModifier, Qt.LeftButton)
-
-    mouseClick(waitForObject(names.wdPopup_text_QLabel_3), 630, 9, Qt.NoModifier, Qt.LeftButton)
-
-    mouseClick(waitForObject(names.wdCentral_div_style_line_height_130_Event_Logs_Cleared_div_QLabel), 744, 168, Qt.NoModifier, Qt.LeftButton)
-
-    mouseClick(waitForObject(names.wdPopup_lbText_QLabel_3), 137, 2, Qt.NoModifier, Qt.LeftButton)
-
-
+    

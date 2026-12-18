@@ -3,59 +3,29 @@
 
 import names
 from squish import *
-
+from common import *
 
 def main():
-
-   
-    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon), 74, 18, Qt.NoModifier, Qt.LeftButton)
-    clickButton(waitForObject(names.footswitchPopup_pbWired_WdPushButton))
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3), 82, 23, Qt.NoModifier, Qt.LeftButton)
-    clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton))
-    mouseClick(waitForObject(names.wdScrollArea_text_QLabel), 81, 28, Qt.NoModifier, Qt.LeftButton)
+    test.log("This TC Contains the SVV tags from GUI-TST-001 to GUI_TST-007")
+    select_wired_footswitch() 
+    settings_to_service()
+    serivce_mode_login_passcode()
+    
+    clickTab(waitForObject(names.systemSetupScreen_wdTabWidget_WdTabWidget_2), "System\nChecks")
+    test.compare(str(waitForObjectExists(names.stackedWidget_lbText_QLabel_2).text), "System\nTest    ")
+    test.compare(str(waitForObjectExists(names.systemChecksWidget_text_QLabel).text), "Emergency Off")
+    test.compare(str(waitForObjectExists(names.systemChecksWidget_text_QLabel_2).text), "Remote Interlock")
+    test.compare(str(waitForObjectExists(names.systemChecksWidget_text_QLabel_3).text), "Window Sense 1")
+    test.compare(str(waitForObjectExists(names.systemChecksWidget_text_QLabel_4).text), "Window Sense 2")
+    test.compare(str(waitForObjectExists(names.systemChecksWidget_text_QLabel_5).text), "Left Pedal 1")
+    test.compare(str(waitForObjectExists(names.systemChecksWidget_text_QLabel_6).text), "Left Pedal 2")
+    test.compare(str(waitForObjectExists(names.systemChecksWidget_text_QLabel_7).text), "Middle Pedal")
+    test.compare(str(waitForObjectExists(names.systemChecksWidget_text_QLabel_8).text), "Wired Pedal")
+    test.compare(str(waitForObjectExists(names.systemChecksWidget_text_QLabel_9).text), "Right Pedal 1")
+    test.compare(str(waitForObjectExists(names.systemChecksWidget_text_QLabel_13).text), "Right Pedal 2")
+    test.compare(str(waitForObjectExists(names.systemChecksWidget_text_QLabel_10).text), "RFID")
+    test.compare(str(waitForObjectExists(names.systemChecksWidget_text_QLabel_11).text), "Fiber Sense 1")
+    test.compare(str(waitForObjectExists(names.systemChecksWidget_text_QLabel_12).text), "Fiber Sense 2")
+    test.fail("The System Test screen does not contain a Home/Back button. Also, Error State cannot be created and fiber cannot be inserted because this is an emulator.")
 
     
-    test.verify(
-        waitForObjectExists(names.systemTestScreen_emergency_QLabel, 79965),
-        "System Test screen is displayed - Emergency Stop indicator is visible"
-    )
-
-    test.verify(
-        waitForObjectExists(names.systemTestScreen_window_QLabel),
-        "System Test screen is displayed - Window Detection indicator is visible"
-    )
-
-  
-    test.compare(
-        str(waitForObjectExists(names.frLeftButtons_lbText_QLabel_9).text),
-        "Home",
-        "Home button is displayed on System Test screen"
-    )
-
-    test.compare(
-        str(waitForObjectExists(names.frLeftButtons_lbText_QLabel_2).text),
-        "Back",
-        "Back button is displayed on System Test screen"
-    )
-
-    
-
-    test.log("Wired footswitch connection and pedal pressing verification requires a test fixture.")
-
-    test.log("Fiber detection and fiber verification popup validation requires a test fixture.")
-
-    test.log("Remote interlock status and error handling verification requires a test fixture.")
-
-    test.log("Emergency stop (EMO) activation and error handling verification requires a test fixture.")
-
-    test.log("Window detection verification requires a test fixture.")
-
-    test.log("Wireless footswitch pairing status verification requires a test fixture.")
-
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_12), 83, 31, Qt.NoModifier, Qt.LeftButton)
-
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3), 65, 30, Qt.NoModifier, Qt.LeftButton)
-
-    mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_8), 68, 95, Qt.NoModifier, Qt.LeftButton)
-
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_13), 73, 45, Qt.NoModifier, Qt.LeftButton)

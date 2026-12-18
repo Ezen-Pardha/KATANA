@@ -2,7 +2,6 @@
 
 import names
 
-
 def main():
 
     mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon), 130, 40, Qt.NoModifier, Qt.LeftButton)
