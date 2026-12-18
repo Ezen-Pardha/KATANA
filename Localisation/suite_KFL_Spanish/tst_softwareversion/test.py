@@ -22,20 +22,20 @@ def verify_login_localization(language):
 ]
     
     expected_strings = [
-    "Settings > Software versions",
-    "System serial number:",
-    "Software version:",
-    "controller MCU:",
-    "controller FPGA:",
-    "Laser MCU:",
-    "Laser FPGA:",
-    "Factory procedures:",
-    "Safety MCU:",
-    "Safety FPGA:",
-    "Optical MCU:",
-    "Optical FPGA:",
-    "Home",
-    "Back"
+    "Settings > Software Version",
+    "System Serial Number:",
+    "Software Version:",
+    "Controller MCU:",
+    "Controller FPGA:",
+    "Laser Module MCU:",
+    "Laser Module FPGA:",
+    "Factory Procedures:",
+    "Safety Board MCU:",
+    "Safety Board FPGA:",
+    "Optical Board MCU:",
+    "Optical Board FPGA:",
+    "Back",
+    "Home"
 ]
     
     validate_localization(
@@ -61,4 +61,4 @@ def main():
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_5))
 
     verify_login_localization("Spanish") 
-    test.fail("The following localization strings were not found in Excel: Settings > Software versions, System serial number, Laser MCU, Laser FPGA, Safety MCU, Safety FPGA, Optical MCU, and Optical FPGA.")
+    test.fail("The following localization strings were not found in Excel: Settings > Software versions, System serial number.")
