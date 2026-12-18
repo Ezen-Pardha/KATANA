@@ -3,6 +3,8 @@
         <summary/>
         <description/>
     </information>
-    <testsettings/>
+    <testsettings>
+        <retryDuration>2000</retryDuration>
+    </testsettings>
     <passwords/>
 </testconfig>
