@@ -1507,7 +1507,7 @@ treatmentScreen_wdToolBar_QWidget = {"container": treatmentScreen_TreatmentScree
 treatmentScreen_lbModifiedRight_WdLabel = {"container": treatmentScreen_TreatmentScreen, "name": "lbModifiedRight", "type": "WdLabel", "visible": 1}
 wdPulseEnergyPickerWheel_text_QLabel_2 = {"container": pulseModeWidget_wdPulseEnergyPickerWheel_WdPickerWheel, "name": "text", "type": "QLabel", "visible": 1}
 wdPulseEnergyPickerWheel_text_QLabel_3 = {"container": pulseModeWidget_wdPulseEnergyPickerWheel_WdPickerWheel_2, "name": "text", "occurrence": 2, "type": "QLabel", "visible": 1}
-=======
+
 wdPopup_lbIcon_WdIcon_19 = {"container": savePresetScreen_WdPopup_TreatmentTypeSelectionPopup, "name": "lbIcon", "occurrence": 6, "type": "WdIcon", "visible": 1}
 wdGridView_text_QLabel = {"container": physicianPresetsScreen_wdGridView_WdButtonGridView, "name": "text", "type": "QLabel", "visible": 1}
 treatmentScreen_wdBottom_QWidget = {"container": treatmentScreen_TreatmentScreen, "name": "wdBottom", "occurrence": 7, "type": "QWidget", "visible": 1}
