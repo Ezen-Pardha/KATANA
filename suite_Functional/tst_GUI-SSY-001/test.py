@@ -135,23 +135,6 @@ def main():
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_24), 74, 22, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_11), 215, 15, Qt.NoModifier, Qt.LeftButton)
 
-
-    # mouseClick(waitForObject(names.frBody_bar_WdProgressBar_2), 13, 14, Qt.NoModifier, Qt.LeftButton)
-    # mouseClick(waitForObject(names.frBody_bar_WdProgressBar_2), 31, 13, Qt.NoModifier, Qt.LeftButton)
-    # mouseClick(waitForObject(names.frBody_bar_WdProgressBar_2), 40, 11, Qt.NoModifier, Qt.LeftButton)
-    # mouseClick(waitForObject(names.frBody_bar_WdProgressBar_2), 62, 11, Qt.NoModifier, Qt.LeftButton)
-    # mouseClick(waitForObject(names.frBody_bar_WdProgressBar_2), 65, 16, Qt.NoModifier, Qt.LeftButton)
-    # mouseClick(waitForObject(names.frBody_bar_WdProgressBar_2), 92, 11, Qt.NoModifier, Qt.LeftButton)
-    # mouseClick(waitForObject(names.frBody_bar_WdProgressBar_2), 88, 12, Qt.NoModifier, Qt.LeftButton)
-    # mouseClick(waitForObject(names.frBody_bar_WdProgressBar_2), 132, 7, Qt.NoModifier, Qt.LeftButton)
-    # mouseClick(waitForObject(names.frBody_bar_WdProgressBar_2), 179, 9, Qt.NoModifier, Qt.LeftButton)
-    # mouseClick(waitForObject(names.frBody_bar_WdProgressBar_2), 222, 9, Qt.NoModifier, Qt.LeftButton)
-    # mouseClick(waitForObject(names.frBody_bar_WdProgressBar_2), 281, 13, Qt.NoModifier, Qt.LeftButton)
-    # mouseClick(waitForObject(names.frBody_bar_WdProgressBar_2), 323, 12, Qt.NoModifier, Qt.LeftButton)
-    # mouseClick(waitForObject(names.frBody_bar_WdProgressBar_2), 370, 11, Qt.NoModifier, Qt.LeftButton)
-    # mouseClick(waitForObject(names.frBody_bar_WdProgressBar_2), 386, 9, Qt.NoModifier, Qt.LeftButton)
-
-
     for i in range(5):
         clickButton(waitForObject(names.userSettingsWidget_btIncrease_WdPushButton_2))
     
