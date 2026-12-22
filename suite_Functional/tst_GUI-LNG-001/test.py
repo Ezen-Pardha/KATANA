@@ -17,7 +17,8 @@ def main():
         test.fail("Main Settings screen is not displayed.")
     clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton))
     mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_4), 168, 104, Qt.NoModifier, Qt.LeftButton)
-    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_13).text)
+
+    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_23).text)
 
     if Object == "Settings > Language":
         test.passes("Language page is displayed and verified.")

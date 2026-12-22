@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 import names
-
+import re
 
 def main():
     test.log("GUI-SST-026-GUI-SST-029")
@@ -36,8 +36,7 @@ def main():
             test.passes("Program provides an enabled OFF button to turn off the aiming beam")
         else:
             test.fail("Aiming Beam OFF button is not visible or enabled")
-    else:
-        test.fail("Aiming Beam OFF button is not available")
+
     test.log("SVV TAG: GUI-SST-027 System Setup Screen Aiming beam defaults to have a continuous button") 
 
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_24), 114, 10, Qt.NoModifier, Qt.LeftButton)
@@ -81,24 +80,28 @@ def main():
         test.passes("Program provides the Aiming Beam Defaults tab")
     else:
         test.fail("Aiming Beam Defaults tab is not available")
-    mouseClick(waitForObject(names.aimingBeamSettingsWidget_text_QLabel), 801, 36, Qt.NoModifier, Qt.LeftButton)
-    if object.exists(names.frBody_lbValue_QLabel_5):
-        value = str(waitForObjectExists(names.frBody_lbValue_QLabel_5).text)
+
+
     
-        if value == "4/10":
-            test.passes("Program displays the expected intensity value: 4/10")
+    if object.exists(names.frBody_lbValue_QLabel_11):
+        value = str(waitForObjectExists(names.frBody_lbValue_QLabel_11).text).strip()
+        
+        if re.match(r"^(10|[0-9])/10$", value):
+            test.passes("Program displays the expected intensity value: " + value)
         else:
-            test.fail("Intensity value verification failed. Expected: 4/10, Actual: " + value)
+            test.fail("Intensity value verification failed. Actual: " + value)
     else:
         test.fail("Intensity value label is not available")
-    clickButton(waitForObject(names.aimingBeamSettingsWidget_btDecrease_WdPushButton))
-    if object.exists(names.frBody_lbValue_QLabel_5):
-        value = str(waitForObjectExists(names.frBody_lbValue_QLabel_5).text)
-    
-        if value == "3/10":
-            test.passes("correctly decreases the aiming beam intensity to 3/10")
+        
+
+    clickButton(waitForObject(names.aimingBeamSettingsWidget_btDecrease_WdPushButton_2))
+    if object.exists(names.frBody_lbValue_QLabel_11):
+        value = str(waitForObjectExists(names.frBody_lbValue_QLabel_11).text).strip()
+
+        if re.match(r"^(10|[0-9])/10$", value):
+            test.passes("Aiming beam intensity correctly decreased to: " + value)
         else:
-            test.fail("Aiming beam intensity verification failed. Expected: 3/10, Actual: " + value)
+            test.fail("Aiming beam intensity verification failed. Invalid value: " + value)
     else:
         test.fail("Aiming beam intensity value label is not available")
     

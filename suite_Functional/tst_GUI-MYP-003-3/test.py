@@ -5,7 +5,7 @@ import names
 
 
 def get_dominant_color(widget):
-    # Capture the widget image
+
     image_pixmap = grabWidget(widget)
     image = image_pixmap.toImage()
 
@@ -13,8 +13,6 @@ def get_dominant_color(widget):
     image_height = image.height
 
     image_colors = {}
-
-    # Identify colored pixels
     for x in range(image_width):
         for y in range(image_height):
             pixel = image.pixel(x, y)
@@ -32,7 +30,7 @@ def get_dominant_color(widget):
     if not image_colors:
         return None
 
-    # Return the most frequently occurring colored pixel
+
     dominant_color = max(image_colors, key=image_colors.get)
 
     return dominant_color
@@ -40,7 +38,6 @@ def get_dominant_color(widget):
 
 def main():
 
-    # Step 1: Select Wired footswitch
     mouseClick(
         waitForObject(names.wdPopup_lbIcon_WdIcon),
         75, 14,
@@ -52,7 +49,7 @@ def main():
         waitForObject(names.footswitchPopup_pbWired_WdPushButton)
     )
 
-    # Step 2: Verify BPH button on Home Screen
+
     bph_button = waitForObject(
         names.homeScreen_btBph_WdToolButton
     )
@@ -62,14 +59,14 @@ def main():
         "btBph"
     )
 
-    # Step 3: Capture BPH button colour
+
     image_color = get_dominant_color(bph_button)
 
     if image_color is None:
         test.fail("No colored pixels found in BPH button image")
         return
 
-    # Step 4: Navigate to Factory Preset Selection screen
+  
     mouseClick(
         waitForObject(names.homeScreen_lbIcon_WdIcon_3),
         128, 64,
@@ -77,7 +74,7 @@ def main():
         Qt.LeftButton
     )
 
-    # Step 5: Verify Enucleation text
+
     text_object = waitForObject(
         names.wdScrollArea_lbText_WdOutlinedLabel
     )
@@ -87,14 +84,13 @@ def main():
         "Enucleation"
     )
 
-    # Step 6: Capture Enucleation text colour
+ 
     text_color = get_dominant_color(text_object)
 
     if text_color is None:
         test.fail("No colored pixels found in Enucleation text")
         return
 
-    # Step 7: Compare BPH image and Enucleation text colours
     if image_color == text_color:
 
         test.passes(

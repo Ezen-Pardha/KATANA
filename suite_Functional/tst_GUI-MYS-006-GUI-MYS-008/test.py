@@ -16,8 +16,9 @@ def main():
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_13))
     test.compare(str(waitForObjectExists(names.wdPopup_text_QLabel_6).text), "Restore to Defaults?")
     test.compare(str(waitForObjectExists(names.wdCentral_div_style_line_height_130_System_Settings_defaults_will_be_restored_Do_you_wish_to_continue_div_QLabel).text), "<div style=\"line-height:130%\">System Settings defaults will be restored. Do you wish to continue?</div>")
-    test.compare(str(waitForObjectExists(names.wdPopup_lbText_QLabel_21).text), "No")
-    test.compare(str(waitForObjectExists(names.wdPopup_lbText_QLabel_20).text), "Yes")
+
+    test.compare(str(waitForObjectExists(names.wdPopup_lbText_QLabel_25).text), "No")
+    test.compare(str(waitForObjectExists(names.wdPopup_lbText_QLabel_19).text), "Yes")
     mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_18))
     clickTab(waitForObject(names.userPreferensesScreen_wdTabWidget_WdTabWidget), "Aiming Beam\nDefaults")
     test.compare(str(waitForObjectExists(names.wdRadioButtons_lbText_QLabel_2).text), "Continuous")
@@ -26,7 +27,8 @@ def main():
     test.compare(str(waitForObjectExists(names.wdPopup_lbTitle_WdLabel_3).text), "Restore to Defaults?")
     test.compare(str(waitForObjectExists(names.wdCentral_div_style_line_height_130_Aiming_Beam_defaults_will_be_restored_Do_you_wish_to_continue_div_QLabel).text), "<div style=\"line-height:130%\">Aiming Beam defaults will be restored. Do you wish to continue?</div>")
     test.compare(str(waitForObjectExists(names.wdPopup_lbText_QLabel_21).text), "No")
-    test.compare(str(waitForObjectExists(names.wdPopup_lbText_QLabel_20).text), "Yes")
+    test.compare(str(waitForObjectExists(names.wdPopup_lbText_QLabel_19).text), "Yes")
+
     mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_18))
     clickTab(waitForObject(names.userPreferensesScreen_wdTabWidget_WdTabWidget), "Emission Tone\nSettings")
     mouseClick(waitForObject(names.wdLeftToneButtons_lbText_QLabel))
