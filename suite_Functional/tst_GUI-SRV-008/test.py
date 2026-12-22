@@ -31,12 +31,10 @@ def verify_fiber_mfg_date_configuration():
 
 def verify_fiber_mfg_date_reset_to_na():
 
-    mouseClick(waitForObject(names.wdPopup_lbText_QLabel_6))
-    test.compare(str(waitForObjectExists(names.systemConfigurationWidget_text_QLabel_7).objectName), 
-                 "text")
-    test.compare(str(waitForObjectExists(names.systemConfigurationWidget_text_QLabel_7).text), 
-                 "N/A")
- 
+    mouseClick(waitForObject(names.systemConfigurationWidget_lbText_QLabel_3))
+    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_4))
+    test.compare(str(waitForObjectExists(names.systemConfigurationWidget_text_QLabel_6).text), "N/A")
+
  
 def verify_date_popup_open_close():
     mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_4))

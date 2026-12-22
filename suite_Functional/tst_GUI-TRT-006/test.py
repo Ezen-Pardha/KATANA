@@ -26,7 +26,7 @@ def verify_pulse_modes():
 
     mouseClick(waitForObject(names.pulseModeWidget_lbIcon_WdIcon))
     mouseClick(waitForObject(names.wdCentral_lbIcon_WdIcon))
-
+    
     test.compare(str(waitForObjectExists(names.wdCentral_titleLabel_QLabel).objectName), 
                  "titleLabel")
     test.compare(str(waitForObjectExists(names.wdCentral_titleLabel_QLabel).text), 

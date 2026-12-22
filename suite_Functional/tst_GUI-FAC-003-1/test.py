@@ -12,8 +12,6 @@ def main():
     mouseClick(waitForObject(names.homeScreen_lbPhysician_QLabel), 327, 23, Qt.NoModifier, Qt.LeftButton)
 
     snooze(2)
-
-    # Capture Lithotripsy image
     image_object = waitForObject(names.homeScreen_btLithotripsy_WdToolButton)
 
     image_pixmap = grabWidget(image_object)
@@ -36,7 +34,7 @@ def main():
 
             if alpha > 200:
 
-                # Ignore neutral background colors
+              
                 if max(red, green, blue) - min(red, green, blue) > 40:
 
                     rgb = (red, green, blue)
@@ -51,12 +49,11 @@ def main():
     test.log("IMAGE FOREGROUND RGB: " + str(image_color))
     test.log("IMAGE COLOR PIXEL COUNT: " + str(image_colors[image_color]))
 
-    # Navigate to text screen
+
     clickButton(image_object)
 
     snooze(2)
 
-    # Capture text
     text_object = waitForObject(names.wdScrollArea_lbText_WdOutlinedLabel)
 
     text_pixmap = grabWidget(text_object)
@@ -79,7 +76,7 @@ def main():
 
             if alpha > 200:
 
-                # Ignore neutral background colors
+              
                 if max(red, green, blue) - min(red, green, blue) > 40:
 
                     rgb = (red, green, blue)
@@ -94,7 +91,7 @@ def main():
     test.log("TEXT FOREGROUND RGB: " + str(text_color))
     test.log("TEXT COLOR PIXEL COUNT: " + str(text_colors[text_color]))
 
-    # Compare image and text colors
+
     test.log("Comparing image and text colors...")
 
     if image_color == text_color:

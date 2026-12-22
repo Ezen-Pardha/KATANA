@@ -101,11 +101,14 @@ def main():
     clickButton(waitForObject(names.keyboardPopup_1_KeyButton))
     mouseClick(waitForObject(names.keyboardPopup_lbIcon_WdIcon), 56, 34, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_6), 162, 3, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdCentral_lbText_QLabel_4), 154, 39, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdPopup_lbText_QLabel_12), 100, 9, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_4), 25, 15, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_5), 228, 14, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_5), 228, 14, Qt.NoModifier, Qt.LeftButton)
+    
+    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_19), 126, 81, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.wdPopup_lbText_QLabel_17), 50, 10, Qt.NoModifier, Qt.LeftButton)
+    
+    mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_13), 87, 8, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_8), 298, 8, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_8), 298, 8, Qt.NoModifier, Qt.LeftButton)
+
     mouseClick(waitForObject(names.summaryPresetScreen_lbText_QLabel), 229, 49, Qt.NoModifier, Qt.LeftButton)
     clickButton(waitForObject(names.keyboardPopup_btNumbersAlphabet_WdPushButton))
     clickButton(waitForObject(names.keyboardPopup_p_KeyButton))
