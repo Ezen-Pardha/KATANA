@@ -1,63 +1,28 @@
-
 # -*- coding: utf-8 -*-
-
 import names
-
+from common import *
 
 def main():
+    test.log("This TC Contains SVV tags GUI-WPP-001 to GUI-WPP-004")
+    select_wired_footswitch()
+    settings_to_wireless_footswitch()
 
-   
-    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon), 47, 19, Qt.NoModifier, Qt.LeftButton)
-    clickButton(waitForObject(names.footswitchPopup_pbWired_WdPushButton))
-    mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_2, 30348), 98, 8, Qt.NoModifier, Qt.LeftButton)
-
-    
-    test.compare(str(waitForObjectExists(names.wdScrollArea_lbText_WdLabel_3).text),"Wireless Pedal","Verify Settings screen displays: Wireless Pedal")
-
-
-    mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_7), 108, 4, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.homeScreen_HomeScreen), 546, 359, Qt.NoModifier, Qt.LeftButton)
-
-   
-    test.compare(
-        waitForObjectExists(names.homeScreen_HomeScreen).visible,
-        True,
-        "Verify application navigates to Home screen"
-    )
-
-  
-    mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_2), 36, 1, Qt.NoModifier, Qt.LeftButton)
-
-    test.compare(
-        str(waitForObjectExists(names.wdScrollArea_lbText_WdLabel_3).text),
-        "Wireless Pedal",
-        "Verify Wireless Pedal option is displayed in Settings"
-    )
-
-  
-    mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_3), 169, 87, Qt.NoModifier, Qt.LeftButton)
-
- 
+    test.compare(str(waitForObjectExists(names.wdTitleBar_text_QLabel_15).text), "Settings > Wireless Footswitch")
+    mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_18))
+    test.compare(str(waitForObjectExists(names.wdTitleBar_text_QLabel_2).text), "Settings")
+    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_3))
+    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_10))
+    test.compare(str(waitForObjectExists(names.wdTitleBar_text_QLabel_5).text), "Home")
+    mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_2))
+    mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_3))
     clickButton(waitForObject(names.wirelessPedalPairingScreen_pbContinue_QToolButton))
+    test.compare(str(waitForObjectExists(names.wirelessPedalPairingScreen_lbStepInstructionText_QLabel).text), "<p style=\"line-height:120%;font-size:25pt;\">With button on back of wireless<br/>footswitch facing the console:</p><ul style=\"list-style-type:disc;\"><li><p style=\"line-height:120%;font-size:25pt;\">Press and hold the button<br/>between 3 and 6 seconds</p></li></ul>")
+    test.compare(str(waitForObjectExists(names.wirelessPedalPairingScreen_lbAdditionalText_QLabel).text), "<ul style=\"list-style-type:disc;\"><li><p style=\"font-size:25pt;\">Release the button</p></li><li><p style=\"font-size:25pt;\">Press Continue</p></li></ul>")
+    test.compare(str(waitForObjectExists(names.wirelessPedalPairingScreen_pbContinue_QToolButton).text), "Continue")
     clickButton(waitForObject(names.wirelessPedalPairingScreen_pbContinue_QToolButton))
-
-    
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3), 48, 2, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_3), 76, 34, Qt.NoModifier, Qt.LeftButton)
-
-   
-    test.compare(
-        str(waitForObjectExists(names.wirelessPedalPairingScreen_lbStepInstructionText_QLabel).text),
-        "Wireless footswitch is paired successfully!",
-        "Verify paired-successfully message"
-    )
-
-    
-    test.compare(
-        str(waitForObjectExists(names.wirelessPedalPairingScreen_pbContinue_QToolButton).text),
-        "Unpair Wireless Footswitch",
-        "Verify Unpair Wireless Footswitch button"
-    )
-
-   
+    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3))
+    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_3))
+    test.compare(str(waitForObjectExists(names.wirelessPedalPairingScreen_lbStepInstructionText_QLabel).text), "Wireless footswitch is paired successfully!")
+    test.compare(str(waitForObjectExists(names.wirelessPedalPairingScreen_pbContinue_QToolButton).text), "Unpair Wireless Footswitch")
     clickButton(waitForObject(names.wirelessPedalPairingScreen_pbContinue_QToolButton))
+    test.compare(str(waitForObjectExists(names.wdTitleBar_text_QLabel_15).text), "Settings > Wireless Footswitch")

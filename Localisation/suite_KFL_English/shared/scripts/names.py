@@ -676,3 +676,6 @@ wdScrollArea_item_3_WdPhysicianViewItem = {"container": physicianEditScreen_WdSc
 wdScrollArea_item_5_WdPhysicianViewItem = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "item_5", "type": "WdPhysicianViewItem", "visible": 1}
 frRightButtons_lbIcon_WdIcon_13 = {"container": wdToolBar_frRightButtons_QFrame_2, "name": "lbIcon", "type": "WdIcon", "visible": 1}
 wdPopup_wdBottom_QWidget_2 = {"container": wdPopup_GenericPopup, "name": "wdBottom", "occurrence": 2, "type": "QWidget", "visible": 1}
+wdCentral_div_style_line_height_130_Desea_eliminar_los_m_dicos_seleccionados_div_QLabel = {"container": wdPopup_wdCentral_QFrame_5, "text": "<div style=\"line-height:130%\">¿Desea eliminar los médicos seleccionados?</div>", "type": "QLabel", "unnamed": 1, "visible": 1}
+wdPopup_wdCentral_QFrame_11 = {"container": wdPopup_GenericPopup_2, "name": "wdCentral", "type": "QFrame", "visible": 1}
+wdCentral_div_style_line_height_130_Do_you_want_to_delete_the_selected_physicians_div_QLabel_2 = {"container": wdPopup_wdCentral_QFrame_11, "text": "<div style=\"line-height:130%\">Do you want to delete the selected physicians?</div>", "type": "QLabel", "unnamed": 1, "visible": 1}
