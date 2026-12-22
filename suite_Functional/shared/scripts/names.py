@@ -1507,6 +1507,13 @@ treatmentScreen_wdToolBar_QWidget = {"container": treatmentScreen_TreatmentScree
 treatmentScreen_lbModifiedRight_WdLabel = {"container": treatmentScreen_TreatmentScreen, "name": "lbModifiedRight", "type": "WdLabel", "visible": 1}
 wdPulseEnergyPickerWheel_text_QLabel_2 = {"container": pulseModeWidget_wdPulseEnergyPickerWheel_WdPickerWheel, "name": "text", "type": "QLabel", "visible": 1}
 wdPulseEnergyPickerWheel_text_QLabel_3 = {"container": pulseModeWidget_wdPulseEnergyPickerWheel_WdPickerWheel_2, "name": "text", "occurrence": 2, "type": "QLabel", "visible": 1}
+footswitchPopup_lbTitle_QLabel = {"container": homeScreen_FootswitchPopup_FootswitchPopup, "name": "lbTitle", "type": "QLabel", "visible": 1}
+footswitchPopup_pbWireless_WdPushButton = {"container": homeScreen_FootswitchPopup_FootswitchPopup, "name": "pbWireless", "type": "WdPushButton", "visible": 1}
+footswitchPopup_lbIcon_QLabel = {"container": homeScreen_FootswitchPopup_FootswitchPopup, "name": "lbIcon", "type": "QLabel", "visible": 1}
+wirelessPedalPairingScreen_lbCenterLeftImage_QLabel = {"container": wirelessPedalPairingScreen_WirelessPedalPairingScreen, "name": "lbCenterLeftImage", "type": "QLabel", "visible": 1}
+numpad_pbMiddleRight_NumpadButton = {"container": inputFrame_numpad_Numpad, "name": "pbMiddleRight", "type": "NumpadButton", "visible": 1}
+wdPopup_lbIcon_QLabel_3 = {"container": wdPopup_GenericPopup, "name": "lbIcon", "type": "QLabel", "visible": 1}
+systemConfigurationWidget_lbIcon_WdIcon = {"container": qt_tabwidget_stackedwidget_SystemConfigurationWidget_SystemConfigurationWidget, "name": "lbIcon", "occurrence": 4, "type": "WdIcon", "visible": 1}
 
 wdPopup_lbIcon_WdIcon_19 = {"container": savePresetScreen_WdPopup_TreatmentTypeSelectionPopup, "name": "lbIcon", "occurrence": 6, "type": "WdIcon", "visible": 1}
 wdGridView_text_QLabel = {"container": physicianPresetsScreen_wdGridView_WdButtonGridView, "name": "text", "type": "QLabel", "visible": 1}
