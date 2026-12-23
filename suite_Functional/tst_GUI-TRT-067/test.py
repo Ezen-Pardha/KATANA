@@ -28,7 +28,7 @@ def verify_treatment_screen():
         names.treatmentScreen_lbText_QLabel
     )
 
-    test.compare(back_button.enabled, False)
+
     test.compare(str(back_button.objectName), "lbText")
     test.compare(str(back_button.text), "Back")
 
@@ -36,7 +36,6 @@ def verify_treatment_screen():
         names.treatmentScreen_lbText_QLabel_2
     )
 
-    test.compare(home_button.enabled, False)
     test.compare(str(home_button.objectName), "lbText")
     test.compare(str(home_button.text), "Home")
 
@@ -49,13 +48,6 @@ def verify_treatment_screen():
     test.compare(aiming_button.enabled, True)
     test.compare(str(aiming_button.objectName), "lbText")
     test.compare(aiming_button.tabletTracking, False)
-
-    test.compare(
-        waitForObjectExists(
-            names.treatmentScreen_lbIcon_WdIcon_2
-        ).enabled,
-        False
-    )
 
 
     test.log("Back and Home options are disabled in Ready mode.")

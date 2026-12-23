@@ -8,7 +8,9 @@ def main():
     test.log("SVV TAG: POP-PSM-009 --Pulse Mode Popup Pulse Energy Increase Caution Message") 
     mouseClick(waitForObject(names.wdPopup_lbText_QLabel), 184, 4, Qt.NoModifier, Qt.LeftButton)
     clickButton(waitForObject(names.footswitchPopup_pbWired_WdPushButton))
-    actual_title = str(waitForObjectExists(names.wdTitleBar_text_QLabel_8).text)
+    snooze(2)
+
+    actual_title = str(waitForObjectExists(names.wdTitleBar_text_QLabel_5).text)
     
     if actual_title == "Home":
         test.passes("Home page title verification Passed.")
@@ -41,7 +43,7 @@ def main():
     test.log("SVV TAG: POP-PSM-010 --Pulse Mode Popup Pulse Energy Decrease Caution Message")
     mouseClick(waitForObject(names.wdPopup_lbText_QLabel_16), 107, 3, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.treatmentScreen_lbIcon_WdIcon_4), 115, 14, Qt.NoModifier, Qt.LeftButton)
-    actual_title = str(waitForObjectExists(names.wdTitleBar_text_QLabel_8).text)
+    actual_title = str(waitForObjectExists(names.wdTitleBar_text_QLabel_5).text)
     
     if actual_title == "Home":
         test.passes("Home page title verification Passed.")
@@ -85,7 +87,7 @@ def main():
     test.log("SVV TAG: POP-PSM-011 --Pulse Mode Popup Average Power Increase Caution Message") 
     mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_12), 144, 15, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.treatmentScreen_lbIcon_WdIcon_4, 56965), 44, 17, Qt.NoModifier, Qt.LeftButton)
-    actual_title = str(waitForObjectExists(names.wdTitleBar_text_QLabel_8).text)
+    actual_title = str(waitForObjectExists(names.wdTitleBar_text_QLabel_5).text)
     
     if actual_title == "Home":
         test.passes("Home page title verification Passed.")
@@ -128,7 +130,7 @@ def main():
 
     mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_11), 136, 34, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.treatmentScreen_lbIcon_WdIcon_4), 77, 12, Qt.NoModifier, Qt.LeftButton)
-    actual_home_title = str(waitForObjectExists(names.wdTitleBar_text_QLabel_8).text)
+    actual_home_title = str(waitForObjectExists(names.wdTitleBar_text_QLabel_5).text)
     
     if actual_home_title == "Home":
         test.passes("Successfully verified that the Home screen is displayed.")

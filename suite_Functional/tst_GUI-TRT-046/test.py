@@ -3,7 +3,7 @@
 import names
 from common import *
 def verify_aiming_beam_settings():
-    mouseClick(waitForObject(names.treatmentScreen_lbIcon_WdIcon_3))
+    mouseClick(waitForObject(names.treatmentScreen_lbText_QLabel_3))
 
     test.compare(
         waitForObjectExists(names.wdPopup_wdHeader_QWidget_2).enabled,
@@ -13,6 +13,7 @@ def verify_aiming_beam_settings():
         str(waitForObjectExists(names.wdPopup_wdHeader_QWidget_2).objectName),
         "wdHeader"
     )
+
     test.compare(
         str(waitForObjectExists(names.wdPopup_text_QLabel_3).objectName),
         "text"
@@ -51,6 +52,7 @@ def main():
     test.log( "This TC contains the SVV tag from GUI-TRT-046 to GUI-TRT-048.")
     select_wired_footswitch()
     navigate_to_lithotripsy_renal_stone()
+
     verify_aiming_beam_settings()
     test.passes("Aiming Beam settings verified successfully.")
 

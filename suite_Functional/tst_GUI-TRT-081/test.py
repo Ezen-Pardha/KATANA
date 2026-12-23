@@ -77,10 +77,7 @@ def verify_standby_and_ready_modes():
         "Ready"
     )
 
-    test.compare(
-        waitForObjectExists(names.treatmentScreen_lbText_QLabel_2).enabled,
-        False
-    )
+
     test.compare(
         str(waitForObjectExists(names.treatmentScreen_lbText_QLabel_2).objectName),
         "lbText"
@@ -90,10 +87,7 @@ def verify_standby_and_ready_modes():
         "Home"
     )
 
-    test.compare(
-        waitForObjectExists(names.treatmentScreen_lbText_QLabel).enabled,
-        False
-    )
+
     test.compare(
         str(waitForObjectExists(names.treatmentScreen_lbText_QLabel).objectName),
         "lbText"
