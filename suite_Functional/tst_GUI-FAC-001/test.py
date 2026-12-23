@@ -261,8 +261,10 @@ def main():
     )
 
     test.log("SVV TAG:GUI-FAC-002 Factory Presets Screen Back Button")
-    mouseClick(waitForObject(names.treatmentScreen_lbIcon_WdIcon_2), 119, 23, Qt.NoModifier, Qt.LeftButton)   
-    mouseClick(waitForObject(names.homeScreen_lbIcon_WdIcon), 321, 58, Qt.NoModifier, Qt.LeftButton) 
+    mouseClick(waitForObject(names.treatmentScreen_lbIcon_WdIcon_2), 119, 23, Qt.NoModifier, Qt.LeftButton) 
+
+    mouseClick(waitForObject(names.treatmentScreen_lbIcon_WdIcon_4), 85, 40, Qt.NoModifier, Qt.LeftButton)
+
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon), 154, 15, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.homeScreen_lbText_QLabel_2), 221, 1, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon), 142, 16, Qt.NoModifier, Qt.LeftButton)

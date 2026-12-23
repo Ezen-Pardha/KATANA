@@ -31,21 +31,17 @@ def main():
 
     mouseClick(waitForObject(names.keyboardPopup_lbIcon_WdIcon), 112, 30, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_5), 123, 13, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_11), 18, 28, Qt.NoModifier, Qt.LeftButton)
+
+    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_24), 41, 10, Qt.NoModifier, Qt.LeftButton)
+   
 
     sendEvent("QMoveEvent", waitForObject(names.o_ScreenSwitcher), 11, -66, 1298, 220)
 
     """Verify My Preferences screen"""
-    preference_text = str(
-        waitForObjectExists(names.frRightButtons_lbText_QLabel_9).text
-    )
+    test.compare(str(waitForObjectExists(names.frRightButtons_lbText_QLabel_11).text), "My Preferences")
+    
+    mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_11))
 
-    if preference_text == "My Preferences":
-        test.passes("Successfully navigated to the My Preferences screen.")
-    else:
-        test.fail("Failed to navigate to My Preferences screen. Actual text: %s" % preference_text)
-
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_8), 183, 24, Qt.NoModifier, Qt.LeftButton)
 
     """Increase brightness by 10 clicks (assuming 5% per click)"""
     for i in range(10):
@@ -57,8 +53,10 @@ def main():
         )
         snooze(0.2)
 
+
+
     brightness_max = str(
-        waitForObjectExists(names.frBody_lbValue_QLabel).text
+        waitForObjectExists(names.frBody_lbValue_QLabel_7).text
     ).replace("%", "").strip()
 
     if brightness_max == "100":
@@ -77,9 +75,10 @@ def main():
             Qt.LeftButton
         )
         snooze(0.2) 
-
+ 
+   
     brightness_min = str(
-        waitForObjectExists(names.frBody_lbValue_QLabel).text
+        waitForObjectExists(names.frBody_lbValue_QLabel_7).text
     ).replace("%", "").strip()
 
     if brightness_min == "10":
@@ -106,10 +105,7 @@ def main():
                    x, y, Qt.NoModifier, Qt.LeftButton)
     
     """Verify brightness is 100%"""
-    test.compare(
-        str(waitForObjectExists(names.frBody_lbValue_QLabel).text),
-        "100"
-    )
+    test.compare(str(waitForObjectExists(names.frBody_lbValue_QLabel_7).text), "100")
     test.passes("Screen brightness successfully increased to 100% using picker wheel")
     
     """Decrease screen brightness to 10%"""
@@ -126,38 +122,28 @@ def main():
                    x, y, Qt.NoModifier, Qt.LeftButton)
     
     """Verify brightness is 10%"""
-    test.compare(
-        str(waitForObjectExists(names.frBody_lbValue_QLabel).text),
-        "10"
-    )
+
+    test.compare(str(waitForObjectExists(names.frBody_lbValue_QLabel_7).text), "10")
+
     test.passes("Screen brightness successfully decreased to 10% using picker wheel")
     test.log("SVV TAG: GUI-SSY-002 System Settings Volume Adjustment")
     
     """Navigate to User Settings"""
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_12), 69, 0, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_10), 70, 20, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_6), 70, 20, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.homeScreen_lbIcon_WdIcon_4), 437, 98, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_11), 45, 30, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_8), 78, 32, Qt.NoModifier, Qt.LeftButton)
-    
-    """Select Volume settings"""
-    mouseClick(waitForObject(names.userSettingsWidget_WdLabel, 151609), 662, 40, Qt.NoModifier, Qt.LeftButton)
-    
-    for i in range(4):
-        mouseClick(waitForObject(names.userSettingsWidget_WdLabel), 663, 40, Qt.NoModifier, Qt.LeftButton)
+
+    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_31), 130, 17, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.homeScreen_lbText_QLabel_4), 333, 32, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_24), 74, 22, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_11), 215, 15, Qt.NoModifier, Qt.LeftButton)
+
+    for i in range(5):
+        clickButton(waitForObject(names.userSettingsWidget_btIncrease_WdPushButton_2))
     
     """Verify Volume settings"""
-    test.compare(
-        str(waitForObjectExists(names.userSettingsWidget_WdLabel).text),
-        "Volume"
-    )
+    test.compare(str(waitForObjectExists(names.userSettingsWidget_text_QLabel_2).text), "Volume")
     
     """Verify initial volume is 100%"""
-    test.compare(
-        str(waitForObjectExists(names.frBody_lbValue_QLabel_2).text),
-        "100"
-    )
+    test.compare(str(waitForObjectExists(names.frBody_lbValue_QLabel_8).text), "100")
+    
     test.passes("Volume successfully increased to 100%")
     
     """Decrease volume from 100% to 25%"""
@@ -165,10 +151,8 @@ def main():
         clickButton(waitForObject(names.userSettingsWidget_btDecrease_WdPushButton_2))
     
     """Verify volume is 25%"""
-    test.compare(
-        str(waitForObjectExists(names.frBody_lbValue_QLabel_2).text),
-        "25"
-    )
+    test.compare(str(waitForObjectExists(names.frBody_lbValue_QLabel_8).text), "25")
+    
     test.passes("Volume successfully decreased to 25%")
     
     """Increase volume to 100%"""
@@ -186,10 +170,9 @@ def main():
                    x, y, Qt.NoModifier, Qt.LeftButton)
     
     """Verify volume is 100%"""
-    test.compare(
-        str(waitForObjectExists(names.frBody_lbValue_QLabel_2).text),
-        "100"
-    )
+
+    test.compare(str(waitForObjectExists(names.frBody_lbValue_QLabel_8).text), "100")
+
     test.passes("Volume successfully increased to 100%")
     
     """Decrease volume to 25%"""
@@ -206,18 +189,17 @@ def main():
                    x, y, Qt.NoModifier, Qt.LeftButton)
     
     """Verify volume is 25%"""
-    test.compare(
-        str(waitForObjectExists(names.frBody_lbValue_QLabel_2).text),
-        "25"
-    )
-    test.passes("Volume successfully decreased to 25%")
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_12), 152, 34, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_10), 151, 35, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_6), 151, 35, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3), 30, 32, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_4), 222, 99, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_5), 52, 89, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_10), 117, 4, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdPopup_lbText_QLabel_8), 81, 0, Qt.NoModifier, Qt.LeftButton)
     
+    test.compare(str(waitForObjectExists(names.frBody_lbValue_QLabel_8).text), "25")
+
+    
+    test.passes("Volume successfully decreased to 25%")
+
+    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_15))
+    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_17))
+    mouseClick(waitForObject(names.frRightButtons_lbText_QLabel))
+    mouseClick(waitForObject(names.wdScrollArea_lbIcon_QLabel_8))
+    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_11))
+    mouseClick(waitForObject(names.wdPopup_lbText_QLabel_19))
+
         

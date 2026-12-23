@@ -24,8 +24,10 @@ def main():
         test.passes("Settings > System Setup screen is displayed and verified successfully")
     else:
         test.fail("Screen verification failed. Expected: Settings > System Setup, Actual: " + actual_title)
-    test.compare(waitForObjectExists(names.system_Settings_TabItem).text, "System\nSettings")
-    actual_text = str(waitForObjectExists(names.system_Settings_TabItem).text)
+        
+    test.compare(waitForObjectExists(names.system_Settings_TabItem_2).text, "System\nSettings")
+
+    actual_text = str(waitForObjectExists(names.system_Settings_TabItem_2).text)
 
     if actual_text == "System\nSettings":
         test.passes("Program successfully updates the view to System Settings")
@@ -45,9 +47,12 @@ def main():
         
     
     clickTab(waitForObject(names.systemSetupScreen_wdTabWidget_WdTabWidget), "Aiming Beam\nDefaults")
-    test.compare(str(waitForObjectExists(names.aimingBeamSettingsWidget_text_QLabel).text), "Intensity")
-    test.compare(waitForObjectExists(names.aiming_Beam_Defaults_TabItem).text, "Aiming Beam\nDefaults")
-    actual_text = str(waitForObjectExists(names.aiming_Beam_Defaults_TabItem).text)
+
+    test.compare(str(waitForObjectExists(names.aimingBeamSettingsWidget_text_QLabel_2).text), "Intensity")
+
+    test.compare(waitForObjectExists(names.aiming_Beam_Defaults_TabItem_2).text, "Aiming Beam\nDefaults")
+
+    actual_text = str(waitForObjectExists(names.aiming_Beam_Defaults_TabItem_2).text)
 
     if actual_text == "Aiming Beam\nDefaults":
         test.passes("Program successfully updates the view to Aiming Beam Defaults")
@@ -58,10 +63,12 @@ def main():
     mouseClick(waitForObject(names.settingsScreen_wdTitleBar_WdTitleBar), 787, 34, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_2), 214, 24, Qt.NoModifier, Qt.LeftButton)
     clickTab(waitForObject(names.systemSetupScreen_wdTabWidget_WdTabWidget), "Emission Tone\nSettings")
-    test.compare(waitForObjectExists(names.emission_Tone_Settings_TabItem).text, "Emission Tone\nSettings")
-    test.compare(str(waitForObjectExists(names.emissionToneSettingsWidget_text_QLabel).text), "Left")
-    test.compare(str(waitForObjectExists(names.emissionToneSettingsWidget_text_QLabel_2).text), "Right")
-    actual_text = str(waitForObjectExists(names.emission_Tone_Settings_TabItem).text)
+
+    test.compare(waitForObjectExists(names.emission_Tone_Settings_TabItem_2).text, "Emission Tone\nSettings")
+    test.compare(str(waitForObjectExists(names.emissionToneSettingsWidget_text_QLabel_9).text), "Left")
+    test.compare(str(waitForObjectExists(names.emissionToneSettingsWidget_text_QLabel_10).text), "Right")
+
+    actual_text = str(waitForObjectExists(names.emission_Tone_Settings_TabItem_2).text)
     
     if actual_text == "Emission Tone\nSettings":
         test.passes("Program successfully updates the view to Emission Tone Settings")

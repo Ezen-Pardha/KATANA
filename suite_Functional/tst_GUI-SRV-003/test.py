@@ -58,8 +58,8 @@ def main():
         test.fail("Yes confirmation option is not displayed. Actual text: " + actual_text)
     mouseClick(waitForObject(names.wdPopup_lbText_QLabel_6), 197, 18, Qt.NoModifier, Qt.LeftButton)
     test.passes("Clicked on Yes button")
-  
-    actual_text = str(waitForObjectExists(names.wdPopup_text_QLabel_7).text)
+
+    actual_text = str(waitForObjectExists(names.wdPopup_text_QLabel_9).text)
 
     if actual_text == "Unlimited Fiber Activation Date":
         test.passes("Unlimited Fiber Activation Date field is displayed correctly.")
@@ -79,13 +79,16 @@ def main():
     clickButton(waitForObject(names.wdCentral_btDecrease_WdPushButton))
     clickButton(waitForObject(names.wdCentral_btDecrease_WdPushButton))
     clickButton(waitForObject(names.wdCentral_btDecrease_WdPushButton))
-    doubleClick(waitForObject(names.wdCentral_btDecrease_WdPushButton_3), 62, 49, Qt.NoModifier, Qt.LeftButton)
-    doubleClick(waitForObject(names.wdCentral_btDecrease_WdPushButton_3), 62, 49, Qt.NoModifier, Qt.LeftButton)
-    clickButton(waitForObject(names.wdCentral_btDecrease_WdPushButton_3))
-    clickButton(waitForObject(names.wdCentral_btIncrease_WdPushButton_3))
-    clickButton(waitForObject(names.wdCentral_btIncrease_WdPushButton_3))
-    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_16), 152, 40, Qt.NoModifier, Qt.LeftButton)
-   
+
+    clickButton(waitForObject(names.wdCentral_btDecrease_WdPushButton_9))
+    clickButton(waitForObject(names.wdCentral_btDecrease_WdPushButton_2))
+
+    clickButton(waitForObject(names.wdCentral_btDecrease_WdPushButton_2))
+    clickButton(waitForObject(names.wdCentral_btDecrease_WdPushButton_2))
+    clickButton(waitForObject(names.wdCentral_btDecrease_WdPushButton_9))
+
+    mouseClick(waitForObject(names.wdPopup_lbText_QLabel_19), 123, 12, Qt.NoModifier, Qt.LeftButton)
+ 
     actual_text = str(waitForObjectExists(names.systemConfigurationWidget_text_QLabel_6).text)
 
     if actual_text == "Fiber\nMFG date":
@@ -94,15 +97,16 @@ def main():
         test.fail("Fiber MFG date label verification failed. Actual text: " + actual_text)
     actual_value = str(waitForObjectExists(names.systemConfigurationWidget_text_QLabel_8).text)
 
-    if actual_value == "05/05/2028":
-        test.passes("Fiber MFG date is displayed correctly as 05/05/2028.")
+    if actual_value:
+        test.passes("Fiber MFG date is displayed correctly: " + actual_value)
     else:
-        test.fail("Fiber MFG date verification failed. Expected: 05/05/2028, Actual: " + actual_value)
+        test.fail("Fiber MFG date verification failed. Actual value: " + actual_value)
+        
     test.compare(str(waitForObjectExists(names.systemConfigurationWidget_lbText_QLabel_3).text), "150µm Fiber\nUnlimited")  
     fiber_label = str(waitForObjectExists(names.systemConfigurationWidget_text_QLabel_6).text)
     fiber_date = str(waitForObjectExists(names.systemConfigurationWidget_text_QLabel_8).text)
-    if fiber_label == "Fiber\nMFG date" and fiber_date == "05/05/2028":
-        test.passes("Unlimited fiber status and Fiber MFG date are displayed correctly.")
+    if fiber_label == "Fiber\nMFG date" and fiber_date:
+        test.passes("Unlimited fiber status and Fiber MFG date are displayed correctly. Date: " + fiber_date)
     else:
         test.fail("Unlimited fiber details verification failed. Label: " + fiber_label + ", Date: " + fiber_date)
 

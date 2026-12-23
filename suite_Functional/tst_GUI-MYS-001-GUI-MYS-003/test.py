@@ -17,9 +17,10 @@ def main():
     clickTab(waitForObject(names.userPreferensesScreen_wdTabWidget_WdTabWidget), "Aiming Beam\nDefaults")
     test.compare(waitForObjectExists(names.aiming_Beam_Defaults_TabItem).text, "Aiming Beam\nDefaults")
     test.compare(str(waitForObjectExists(names.aimingBeamSettingsWidget_text_QLabel).text), "Intensity")
-    test.compare(str(waitForObjectExists(names.wdRadioButtons_lbText_QLabel_2).text), "OFF")
-    test.compare(str(waitForObjectExists(names.wdRadioButtons_lbText_QLabel_3).text), "Blink")
-    test.compare(str(waitForObjectExists(names.wdRadioButtons_lbText_QLabel_4).text), "Continuous")
+
+    test.compare(str(waitForObjectExists(names.wdRadioButtons_lbText_QLabel_4).text), "OFF")
+    test.compare(str(waitForObjectExists(names.wdRadioButtons_lbText_QLabel_2).text), "Blink")
+    test.compare(str(waitForObjectExists(names.wdRadioButtons_lbText_QLabel_3).text), "Continuous")
     clickTab(waitForObject(names.userPreferensesScreen_wdTabWidget_WdTabWidget), "Emission Tone\nSettings")
     test.compare(waitForObjectExists(names.emission_Tone_Settings_TabItem).text, "Emission Tone\nSettings")
     test.compare(str(waitForObjectExists(names.emissionToneSettingsWidget_text_QLabel).text), "Left")
@@ -27,7 +28,8 @@ def main():
     test.compare(str(waitForObjectExists(names.emissionToneSettingsWidget_text_QLabel_6).text), "Tone\nFrequency")
     test.compare(str(waitForObjectExists(names.emissionToneSettingsWidget_text_QLabel_8).text), "Tone\nPitch")
     test.compare(str(waitForObjectExists(names.wdLeftToneButtons_On_WdToolButton).text), "On")
-    test.compare(str(waitForObjectExists(names.wdLeftToneButtons_lbText_QLabel).text), "Off")
+    test.compare(str(waitForObjectExists(names.wdLeftToneButtons_lbText_QLabel_4).text), "Off")
+
     test.compare(str(waitForObjectExists(names.emissionToneSettingsWidget_text_QLabel_2).text), "Right")
     test.compare(str(waitForObjectExists(names.emissionToneSettingsWidget_text_QLabel_5).text), "Auto Tone\nFrequency")
     test.compare(str(waitForObjectExists(names.emissionToneSettingsWidget_text_QLabel_7).text), "Tone\nFrequency")
