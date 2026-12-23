@@ -438,7 +438,7 @@ def main():
     clickButton(waitForObject(names.keyboardPopup_9_KeyButton))
     mouseClick(waitForObject(names.keyboardPopup_lbText_QLabel), 44, 24, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_wdBottom_QWidget), 90, 47, Qt.NoModifier, Qt.LeftButton)
-    verify_login_localization("English")
+    verify_login_localization("Swedish")
     mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_2), 128, 39, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_5), 108, 25, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdScrollArea_lbIcon_QLabel_2), 56, 45, Qt.NoModifier, Qt.LeftButton)
