@@ -32,8 +32,9 @@ def main():
         test.passes("Reset Counters settings page is displayed successfully.")
     else:
         test.fail("Reset Counters settings page verification failed. Actual: " + actual_value)
+        
 
-    mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_21), 144, 18, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_22), 130, 1, Qt.NoModifier, Qt.LeftButton)
 
     actual_value = str(waitForObjectExists(names.wdTitleBar_text_QLabel_2).text)
     test.compare(actual_value, "Settings")
@@ -85,16 +86,19 @@ def main():
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel), 23, 30, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.resetCountersScreen_lbText_QLabel, 39279), 336, 26, Qt.NoModifier, Qt.LeftButton)
     
-    actual_value = str(waitForObjectExists(names.wdTitleBar_text_QLabel_11).text)
+    mouseClick(waitForObject(names.wdPopup_lbText_QLabel_19), 166, 13, Qt.NoModifier, Qt.LeftButton)
+    
+    
+    actual_value = str(waitForObjectExists(names.wdTitleBar_text_QLabel_22).text)
 
     if actual_value == "Settings > Reset Counters":
         test.passes("Reset Counters settings page is displayed successfully.")
     else:
         test.fail("Reset Counters settings page verification failed.")
 
-    mouseClick(waitForObject(names.wdPopup_text_QLabel_6), 612, 25, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.resetCountersScreen_lbText_QLabel), 298, 8, Qt.NoModifier, Qt.LeftButton)
 
-    popup_title = str(waitForObjectExists(names.wdPopup_text_QLabel_6).text)
+    popup_title = str(waitForObjectExists(names.wdPopup_text_QLabel_10).text)
     test.compare(popup_title, "Reset Counters")
 
     popup_message = str(waitForObjectExists(names.wdCentral_div_style_line_height_130_Do_you_want_to_reset_div_QLabel).text)
@@ -103,9 +107,12 @@ def main():
         test.passes("Reset confirmation popup is displayed successfully.")
     else:
         test.fail("Reset confirmation popup is not displayed. Actual: " + popup_message)
+        
+        
 
-    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_11), 119, 10, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_16), 152, 14, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_20), 61, 35, Qt.NoModifier, Qt.LeftButton)
+
+    mouseClick(waitForObject(names.frLeftButtons_wdBottom_QWidget_6), 117, 46, Qt.NoModifier, Qt.LeftButton)
 
     test.log("SVV TAG:GUI-RSC-004 Reset counter to display total energy")
 
@@ -118,7 +125,7 @@ def main():
 
     mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_16), 57, 36, Qt.NoModifier, Qt.LeftButton)
 
-    actual_value = str(waitForObjectExists(names.wdTitleBar_text_QLabel_11).text)
+    actual_value = str(waitForObjectExists(names.wdTitleBar_text_QLabel_22).text)
 
     if actual_value == "Settings > Reset Counters":
         test.passes("Reset Counters settings page is displayed successfully.")
@@ -136,9 +143,9 @@ def main():
         test.fail("Reset Counters Total Energy verification failed. Label: " + total_energy_label + ", Value: " + total_energy_value)
 
     reset_energy = total_energy_label + " " + total_energy_value
-
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_16), 136, 18, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_15), 72, 4, Qt.NoModifier, Qt.LeftButton)
+    
+    mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_22), 160, 6, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_7), 160, 6, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.homeScreen_lbIcon_WdIcon_5), 292, 40, Qt.NoModifier, Qt.LeftButton)
 
     actual_value = str(waitForObjectExists(names.wdTitleBar_text_QLabel).text)
@@ -193,8 +200,9 @@ def main():
         test.fail("Settings main page is not displayed.")
 
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel), 80, 3, Qt.NoModifier, Qt.LeftButton)
-
-    actual_value = str(waitForObjectExists(names.wdTitleBar_text_QLabel_11).text)
+    
+    
+    actual_value = str(waitForObjectExists(names.wdTitleBar_text_QLabel_22).text)
 
     if actual_value == "Settings > Reset Counters":
         test.passes("Reset Counters settings page is displayed successfully.")
@@ -209,12 +217,12 @@ def main():
         test.passes("Reset confirmation popup is displayed successfully.")
     else:
         test.fail("Reset confirmation popup is not displayed.")
+    
 
-    yes_value = str(waitForObjectExists(names.wdPopup_lbText_QLabel_15).text)
+    yes_value = str(waitForObjectExists(names.wdPopup_lbText_QLabel_19).text)
     test.compare(yes_value, "Yes")
-
-    mouseClick(waitForObject(names.wdPopup_lbText_QLabel_15), 72, 17, Qt.NoModifier, Qt.LeftButton)
-
+    
+    mouseClick(waitForObject(names.wdPopup_lbText_QLabel_19), 43, 10, Qt.NoModifier, Qt.LeftButton)
     total_energy = str(waitForObjectExists(names.resetCountersScreen_text_QLabel_2).text)
     total_laser_time = str(waitForObjectExists(names.resetCountersScreen_text_QLabel_4).text)
 
@@ -227,9 +235,8 @@ def main():
         test.fail("Reset verification failed. Total Energy: " + total_energy + ", Total Laser Time: " + total_laser_time)
 
     test.log("SVV TAG:GUI-RSC-007 Reset Counters Screen Popup Message No Button")
-
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_16), 131, 18, Qt.NoModifier, Qt.LeftButton)
-
+    
+    mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_22), 92, 28, Qt.NoModifier, Qt.LeftButton)
     actual_value = str(waitForObjectExists(names.wdTitleBar_text_QLabel_2).text)
 
     if actual_value == "Settings":
@@ -238,8 +245,8 @@ def main():
         test.fail("Settings main page is not displayed.")
 
     clickButton(waitForObject(names.wdScrollArea_item_5_WdButtonGridViewItem))
-
-    actual_value = str(waitForObjectExists(names.wdTitleBar_text_QLabel_11).text)
+    
+    actual_value = str(waitForObjectExists(names.wdTitleBar_text_QLabel_22).text)
 
     if actual_value == "Settings > Reset Counters":
         test.passes("Reset Counters settings page is displayed successfully.")
@@ -254,8 +261,9 @@ def main():
         test.passes("Reset confirmation popup is displayed successfully.")
     else:
         test.fail("Reset confirmation popup is not displayed.")
+        
 
-    no_value = str(waitForObjectExists(names.wdPopup_lbText_QLabel_17).text)
+    no_value = str(waitForObjectExists(names.wdPopup_lbText_QLabel_25).text)
     test.compare(no_value, "No")
 
     if no_value == "No":
@@ -266,8 +274,6 @@ def main():
 
     energy_before = str(waitForObjectExists(names.resetCountersScreen_text_QLabel_2).text)
     laser_time_before = str(waitForObjectExists(names.resetCountersScreen_text_QLabel_4).text)
-
-    mouseDrag(waitForObject(names.wdPopup_lbIcon_WdIcon_11), 99, 20, -5, -9, 1, Qt.LeftButton)
 
     energy_after = str(waitForObjectExists(names.resetCountersScreen_text_QLabel_2).text)
     laser_time_after = str(waitForObjectExists(names.resetCountersScreen_text_QLabel_4).text)

@@ -13,15 +13,8 @@ def verify_aiming_beam_settings():
         str(waitForObjectExists(names.wdPopup_wdHeader_QWidget_2).objectName),
         "wdHeader"
     )
-
-    test.compare(
-        str(waitForObjectExists(names.wdPopup_text_QLabel_3).objectName),
-        "text"
-    )
-    test.compare(
-        str(waitForObjectExists(names.wdPopup_text_QLabel_3).text),
-        "Aiming Beam"
-    )
+    
+    test.compare(str(waitForObjectExists(names.wdPopup_text_QLabel_7).text), "Aiming Beam")
 
     test.compare(
         str(waitForObjectExists(names.wdCentral_text_QLabel_2).objectName),
@@ -43,10 +36,9 @@ def verify_aiming_beam_settings():
         str(waitForObjectExists(names.wdRadioButtons_Continuous_WdToolButton).text),
         "Continuous"
     )
-    mouseClick(waitForObject(names.wdRadioButtons_lbText_QLabel))
-    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_7))
 
-    
+    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_16))
+
 
 def main():
     test.log( "This TC contains the SVV tag from GUI-TRT-046 to GUI-TRT-048.")
