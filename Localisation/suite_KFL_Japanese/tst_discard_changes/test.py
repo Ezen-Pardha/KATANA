@@ -6,7 +6,7 @@ def verify_login_localization(language):
 
     objects = [
     waitForObjectExists(names.wdPopup_text_QLabel_7),   
-    waitForObjectExists(names.wdCentral_div_style_line_height_130_Eliminare_le_modifiche_div_QLabel),
+    waitForObjectExists(names.wdCentral_div_style_line_height_130_div_QLabel_11),
     waitForObjectExists(names.wdPopup_lbText_QLabel_3),
     waitForObjectExists(names.wdPopup_lbText_QLabel_18)
 ]
@@ -31,7 +31,8 @@ def main():
     test.log("Home>>Settings>>Add Preset>> HomeButtom")
     select_wired_footswitch()
     settings_to_languages()
-    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_13))
+    clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton_2))
+    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_12), 115, 34, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_7))
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_9))
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_10))
@@ -49,7 +50,7 @@ def main():
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_12))
 
 
-    verify_login_localization("Italian")
+    verify_login_localization("Japanese")
     
     
     
