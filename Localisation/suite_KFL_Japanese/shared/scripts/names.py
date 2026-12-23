@@ -787,3 +787,5 @@ wdCentral_div_style_line_height_130_div_QLabel_6 = {"container": wdPopup_wdCentr
 wdCentral_div_style_line_height_130_div_QLabel_7 = {"container": wdPopup_wdCentral_QFrame_7, "text": "<div style=\"line-height:130%\">入力した名前はすでに存在します。別の名前を入力してください。</div>", "type": "QLabel", "unnamed": 1, "visible": 1}
 wdCentral_div_style_line_height_130_div_QLabel_8 = {"container": wdPopup_wdCentral_QFrame_9, "text": "<div style=\"line-height:130%\">選択したプリセットを削除してよろしいですか？</div>", "type": "QLabel", "unnamed": 1, "visible": 1}
 wdCentral_div_style_line_height_130_div_QLabel_9 = {"container": wdPopup_wdCentral_QFrame_11, "text": "<div style=\"line-height:130%\">選択した医師を削除してよろしいですか？</div>", "type": "QLabel", "unnamed": 1, "visible": 1}
+wdCentral_div_style_line_height_130_div_QLabel_10 = {"container": wdPopup_wdCentral_QFrame_10, "text": "<div style=\"line-height:130%\">システムからログオフしてもよろしいですか?</div>", "type": "QLabel", "unnamed": 1, "visible": 1}
+wdCentral_div_style_line_height_130_div_QLabel_11 = {"container": wdPopup_wdCentral_QFrame_7, "text": "<div style=\"line-height:130%\">変更を破棄してもよろしいですか？</div>", "type": "QLabel", "unnamed": 1, "visible": 1}

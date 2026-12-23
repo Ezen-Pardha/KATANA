@@ -7,7 +7,7 @@ def verify_login_localization(language):
 
     objects = [
     waitForObjectExists(names.wdPopup_text_QLabel),
-    waitForObjectExists(names.wdCentral_div_style_line_height_130_Disconnettersi_dal_sistema_div_QLabel),
+    waitForObjectExists(names.wdCentral_div_style_line_height_130_div_QLabel_10),
     waitForObjectExists(names.wdPopup_lbText_QLabel_19),
     waitForObjectExists(names.wdPopup_lbText_QLabel_4)
 ]
