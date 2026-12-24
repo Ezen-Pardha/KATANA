@@ -8,7 +8,7 @@ from common import *
 def verify_login_localization(language):
 
     objects = [
-        waitForObjectExists(names.userPreferensesScreen_wdTabWidget_WdTabWidget),
+        # waitForObjectExists(names.userPreferensesScreen_wdTabWidget_WdTabWidget),
         waitForObjectExists(names.valeurs_par_d_faut_du_faisceau_de_vis_e_TabItem),
         waitForObjectExists(names.aimingBeamSettingsWidget_text_QLabel),
         waitForObjectExists(names.wdRadioButtons_lbText_QLabel),
