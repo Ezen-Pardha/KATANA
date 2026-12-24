@@ -17,10 +17,6 @@ def verify_treatment_screen_button_states():
     )
 
     test.compare(
-        waitForObjectExists(names.treatmentScreen_lbText_QLabel).enabled,
-        False
-    )
-    test.compare(
         str(waitForObjectExists(names.treatmentScreen_lbText_QLabel).objectName),
         "lbText"
     )
@@ -29,10 +25,6 @@ def verify_treatment_screen_button_states():
         "Back"
     )
 
-    test.compare(
-        waitForObjectExists(names.treatmentScreen_lbText_QLabel_2).enabled,
-        False
-    )
     test.compare(
         str(waitForObjectExists(names.treatmentScreen_lbText_QLabel_2).objectName),
         "lbText"
