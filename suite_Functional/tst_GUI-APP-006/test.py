@@ -24,8 +24,10 @@ def main():
     mouseClick(waitForObject(names.keyboardPopup_lbIcon_WdIcon), 49, 24, Qt.NoModifier, Qt.LeftButton)
     clickButton(waitForObject(names.frLeftButtons_Cancel_left_WdToolButton))
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_5), 300, 19, Qt.NoModifier, Qt.LeftButton)
-    test.compare(str(waitForObjectExists(names.wdTitleBar_text_QLabel_9).text), "Settings > Add/Edit Preset")
-    actual_screen = str(waitForObjectExists(names.wdTitleBar_text_QLabel_9).text).strip()
+
+    test.compare(str(waitForObjectExists(names.wdTitleBar_text_QLabel_24).text), "Settings > Add/Edit Preset")
+    
+    actual_screen = str(waitForObjectExists(names.wdTitleBar_text_QLabel_24).text).strip()
 
     if actual_screen == "Settings > Add/Edit Preset":
         test.passes("Program successfully displays the Add/Edit Presets screen")
@@ -37,10 +39,11 @@ def main():
         test.passes("Program successfully displays the Add Preset screen")
     else:
         test.fail("Add Preset screen verification failed. Expected: Physician List, Actual: " + actual_screen)
-    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_15), 158, 35, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.presetEditScreen_wdViewBackground_QWidget), 1279, 116, Qt.NoModifier, Qt.LeftButton)
-    actual_button = str(waitForObjectExists(
-    names.frRightButtons_lbText_QLabel_7).text).strip()
+        
+
+    clickButton(waitForObject(names.wdScrollArea_item_1_WdPhysicianViewItem))
+    
+    actual_button = str(waitForObjectExists(names.frRightButtons_lbText_QLabel_13).text)
 
     if actual_button == "Add":
         test.passes("Add button is displayed successfully on the screen")
@@ -57,12 +60,16 @@ def main():
     type(waitForObject(names.keyboardPopup_wdEdit_WdLineEdit), "Test1")
     mouseClick(waitForObject(names.keyboardPopup_lbIcon_WdIcon), 22, 41, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_6), 152, 7, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdCentral_lbText_QLabel_3), 175, 24, Qt.NoModifier, Qt.LeftButton)
-    snooze(3)
-    mouseClick(waitForObject(names.wdPopup_lbText_QLabel_12), 108, 4, Qt.NoModifier, Qt.LeftButton)
+
+    mouseClick(waitForObject(names.wdCentral_lbIcon_WdIcon_10), 160, 81, Qt.NoModifier, Qt.LeftButton)
+    snooze(2)
+    mouseClick(waitForObject(names.wdPopup_lbText_QLabel_17), 110, 21, Qt.NoModifier, Qt.LeftButton)
+
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_4, 110065), 135, 10, Qt.NoModifier, Qt.LeftButton)
-    test.compare(str(waitForObjectExists(names.wdTitleBar_text_QLabel_9).text), "Settings > Add/Edit Preset")
-    actual_screen = str(waitForObjectExists(names.wdTitleBar_text_QLabel_9).text).strip()
+    
+    test.compare(str(waitForObjectExists(names.wdTitleBar_text_QLabel_24).text), "Settings > Add/Edit Preset")
+
+    actual_screen = str(waitForObjectExists(names.wdTitleBar_text_QLabel_24).text)
 
     if actual_screen == "Settings > Add/Edit Preset":
         test.passes("Program successfully displays the Add/Edit Presets screen")
@@ -74,12 +81,14 @@ def main():
         test.passes("Program successfully displays the Add Preset screen")
     else:
         test.fail("Add Preset screen verification failed. Expected: Physician List, Actual: " + actual_screen)
-    mouseClick(waitForObject(names.wdScrollArea_gridHolder_QWidget_5), 873, 283, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_15), 216, 11, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_12, 52050), 262, 88, Qt.NoModifier, Qt.LeftButton)
-    test.compare(str(waitForObjectExists(names.frRightButtons_lbText_QLabel_11).text), "Edit")
-    actual_button = str(waitForObjectExists(
-    names.frRightButtons_lbText_QLabel_11).text).strip()
+        
+
+    mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_13), 86, 8, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_4), 170, 25, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_14), 116, 34, Qt.NoModifier, Qt.LeftButton)
+    test.compare(str(waitForObjectExists(names.frRightButtons_lbText_QLabel_16).text), "Edit")
+    
+    actual_button = str(waitForObjectExists(names.frRightButtons_lbText_QLabel_16).text)
 
     if actual_button == "Edit":
         test.passes("Edit button is displayed successfully on the screen")
@@ -87,40 +96,35 @@ def main():
         test.fail("Edit button verification failed. Expected: Add, Actual: " + actual_button)
         
     test.log("SVV TAG: GUI-APP-008 Add/Edit Presets Screen Edit Button Enabled")
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_4), 72, 11, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_14), 72, 11, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_5), 120, 19, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_15), 34, 42, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_12, 60300), 335, 85, Qt.NoModifier, Qt.LeftButton)
+    
+    mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_3), 110, 14, Qt.NoModifier, Qt.LeftButton)
+    
+    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_32), 155, 32, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.homeScreen_lbText_QLabel_4), 384, 30, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_24), 35, 5, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_8), 119, 41, Qt.NoModifier, Qt.LeftButton)
     test.compare(str(waitForObjectExists(names.wdTitleBar_text_QLabel_19).text), "Settings > Add/Edit Preset")
-    actual_screen = str(waitForObjectExists(names.wdTitleBar_text_QLabel_19).text).strip()
-
+    actual_screen = str(waitForObjectExists(names.wdTitleBar_text_QLabel_19).text)
     if actual_screen == "Settings > Add/Edit Preset":
         test.passes("Program successfully displays the Add/Edit Presets screen")
     else:
         test.fail("Add/Edit Presets screen verification failed. Expected: Settings > Add/Edit Preset, Actual: " + actual_screen)
-    test.compare(str(waitForObjectExists(names.frRightButtons_lbText_QLabel_11).text), "Edit")
-    actual_button = str(waitForObjectExists(
-    names.frRightButtons_lbText_QLabel_11).text).strip()
+        
+    mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_7), 222, 26, Qt.NoModifier, Qt.LeftButton)
+    test.compare(str(waitForObjectExists(names.frRightButtons_lbText_QLabel_10).text), "Edit")
+
+    actual_button = str(waitForObjectExists(names.frRightButtons_lbText_QLabel_10).text)
 
     if actual_button == "Edit":
         test.passes("Edit button is displayed successfully on the screen")
     else:
         test.fail("Edit button verification failed. Expected: Add, Actual: " + actual_button)
-    mouseClick(waitForObject(names.wdScrollArea_gridHolder_QWidget_3), 689, 54, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_12), 347, 28, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_4), 78, 31, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_5), 308, 32, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_5), 306, 32, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.summaryPresetScreen_lbText_QLabel), 283, 71, Qt.NoModifier, Qt.LeftButton)
-    clickButton(waitForObject(names.keyboardPopup_btNumbersAlphabet_WdPushButton))
-    clickButton(waitForObject(names.keyboardPopup_a_KeyButton_2))
-    clickButton(waitForObject(names.keyboardPopup_T_KeyButton))
-    clickButton(waitForObject(names.keyboardPopup_e_KeyButton))
-    clickButton(waitForObject(names.keyboardPopup_s_KeyButton))
-    clickButton(waitForObject(names.keyboardPopup_t_KeyButton))
-    clickButton(waitForObject(names.keyboardPopup_btNumbersAlphabet_WdPushButton))
-    clickButton(waitForObject(names.keyboardPopup_2_KeyButton))
+
+    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_10), 68, 19, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_8), 154, 7, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_8), 154, 7, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.summaryPresetScreen_lbText_QLabel), 233, 75, Qt.NoModifier, Qt.LeftButton)
+    
     mouseClick(waitForObject(names.keyboardPopup_lbIcon_WdIcon), 55, 21, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_6), 185, 30, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdCentral_lbText_QLabel_3), 188, 17, Qt.NoModifier, Qt.LeftButton)

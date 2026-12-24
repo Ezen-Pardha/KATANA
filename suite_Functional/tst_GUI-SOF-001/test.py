@@ -16,8 +16,10 @@ def main():
     else:
         test.fail("Settings screen is not displayed.")
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_5), 206, 24, Qt.NoModifier, Qt.LeftButton)
-    test.compare(str(waitForObjectExists(names.wdTitleBar_text_QLabel_14).text), "Settings > Software Version")
-    if str(waitForObjectExists(names.wdTitleBar_text_QLabel_14).text) == "Settings > Software Version":
+
+    test.compare(str(waitForObjectExists(names.wdTitleBar_text_QLabel_26).text), "Settings > Software Version")
+
+    if str(waitForObjectExists(names.wdTitleBar_text_QLabel_26).text) == "Settings > Software Version":
         test.passes("Software Version screen is displayed successfully.")
     else:
         test.fail("Software Version screen is not displayed.")
@@ -65,21 +67,25 @@ def main():
     else:
         test.fail("Settings screen title is not displayed correctly")
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_5), 203, 40, Qt.NoModifier, Qt.LeftButton)
-    test.compare(str(waitForObjectExists(names.wdTitleBar_text_QLabel_14).text), "Settings > Software Version")
-    if str(waitForObjectExists(names.wdTitleBar_text_QLabel_14).text) == "Settings > Software Version":
+
+    test.compare(str(waitForObjectExists(names.wdTitleBar_text_QLabel_26).text), "Settings > Software Version")
+    if str(waitForObjectExists(names.wdTitleBar_text_QLabel_26).text) == "Settings > Software Version":
         test.passes("Software Version screen title is displayed correctly")
     else:
         test.fail("Software Version screen title is not displayed correctly")
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_18), 60, 13, Qt.NoModifier, Qt.LeftButton)
+        
+    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_27))
+    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_32))
+  
     
-    if str(waitForObjectExists(names.wdTitleBar_text_QLabel_8).text) == "Home":
+    if str(waitForObjectExists(names.wdTitleBar_text_QLabel_5).text) == "Home":
         test.passes("successfully navigates to the Home screen")
     else:
         test.fail("failed to navigate to the Home screen")
 
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3), 126, 5, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_5), 226, 29, Qt.NoModifier, Qt.LeftButton)
-    if str(waitForObjectExists(names.wdTitleBar_text_QLabel_14).text) == "Settings > Software Version":
+    if str(waitForObjectExists(names.wdTitleBar_text_QLabel_26).text) == "Settings > Software Version":
         test.passes("Settings > Software Version screen is displayed correctly")
     else:
         test.fail("Settings > Software Version screen title is incorrect")
@@ -103,7 +109,3 @@ def verify_version(label_object, version_object, expected_label, expected_versio
                   expected_label + " " + expected_version +
                   ", Actual: " + label + " " + version)
     
-    
-        
-   
-            

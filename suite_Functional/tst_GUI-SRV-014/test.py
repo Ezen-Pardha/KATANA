@@ -46,8 +46,10 @@ def main():
                , 211, 17, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_3), 49, 9, Qt.NoModifier, Qt.LeftButton)
     
+    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_3), 49, 9, Qt.NoModifier, Qt.LeftButton)
+
     serivce_mode_login_passcode()  
-    test.breakpoint()
+   
     snooze(3)
     clickTab(waitForObject(names.systemSetupScreen_wdTabWidget_WdTabWidget_2, 383824), "RFID\nConfiguration")
 
