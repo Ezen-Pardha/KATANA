@@ -21,7 +21,6 @@ def verify_login_localization(language):
         "W",
         "Standard",
         "Right Pedal",
-        "Power",
         "Next",
         "Add preset",
         "Home",

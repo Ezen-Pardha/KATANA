@@ -14,12 +14,12 @@ def main():
 
     mouseClick(waitForObject(names.stackedWidget_lbText_QLabel_2))
     snooze(65)
-
-    test.compare(str(waitForObjectExists(names.wdPopup_text_QLabel_7).text), "System Test")
-    test.compare(str(waitForObjectExists(names.wdPopup_lbText_QLabel_20).text), "OK")
+    
+    test.compare(str(waitForObjectExists(names.wdPopup_text_QLabel_10).text), "System Test")
+    test.compare(str(waitForObjectExists(names.wdPopup_lbText_QLabel_25).text), "OK")
 
     test.compare(
-        str(waitForObjectExists(names.wdCentral_div_style_line_height_130_System_Test_Timeout_div_QLabel).text)
+        str(waitForObjectExists(names.wdCentral_div_style_line_height_130_System_Test_Timeout_div_QLabel_2).text)
         .replace('<div style="line-height:130%">', '')
         .replace('</div>', '')
         .strip(),

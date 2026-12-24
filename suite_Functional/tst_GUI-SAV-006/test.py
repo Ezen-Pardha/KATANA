@@ -48,4 +48,4 @@ def main():
     snooze(2)
     test.compare(str(waitForObjectExists(names.wdPopup_lbText_QLabel_9).text), "OK")
     snooze(2)
-    testpasses("Save Preset And cheking th edefault checking mode while we are saving the preset")
+    test.passes("Save Preset And cheking th edefault checking mode while we are saving the preset")

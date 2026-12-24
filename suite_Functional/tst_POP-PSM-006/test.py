@@ -8,7 +8,8 @@ def main():
     test.log("SVV TAG: POP-PSM-006 --Pulse Mode Popup Banner Title")
     mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon, 30951), 201, 31, Qt.NoModifier, Qt.LeftButton)
     clickButton(waitForObject(names.footswitchPopup_pbWired_WdPushButton))
-    actual_title = str(waitForObjectExists(names.wdTitleBar_text_QLabel_8).text)
+
+    actual_title = str(waitForObjectExists(names.wdTitleBar_text_QLabel_5).text)
     
     if actual_title == "Home":
         test.passes("Home page title verification Passed.")
@@ -29,7 +30,8 @@ def main():
     mouseClick(waitForObject(names.pulseModeWidget_lbIcon_WdIcon_2, 343099), 114, 38, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdCentral_lbIcon_WdIcon_3), 104, 63, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_10), 30, 4, Qt.NoModifier, Qt.LeftButton)
-    actual_left = str(waitForObjectExists(names.treatmentScreen_lbSide_WdLabel).text)
+    actual_left = str(waitForObjectExists(names.treatmentScreen_text_QLabel_6).text)
+    
     if actual_left == "Left":
         test.passes("Left side label verification Passed.")
     else:
@@ -56,7 +58,10 @@ def main():
     test.log("SVV TAG: POP-PSM-007 --Pulse Mode Popup OK Button")
 
     mouseClick(waitForObject(names.treatmentScreen_lbIcon_WdIcon_4), 89, 10, Qt.NoModifier, Qt.LeftButton)
-    actual_title = str(waitForObjectExists(names.wdTitleBar_text_QLabel_8).text)
+
+    test.compare(str(waitForObjectExists(names.wdTitleBar_text_QLabel_5).text), "Home")
+
+    actual_title = str(waitForObjectExists(names.wdTitleBar_text_QLabel_5).text)
 
     setWindowState(waitForObject(names.o_ScreenSwitcher), WindowState.Minimize)
     
@@ -101,7 +106,8 @@ def main():
     test.log("SVV TAG: POP-PSM-008 --Pulse Mode Popup Cancel Button")   
     setWindowState(waitForObject(names.o_ScreenSwitcher), WindowState.Normal)
     mouseClick(waitForObject(names.treatmentScreen_lbIcon_WdIcon_4, 54081), 122, 7, Qt.NoModifier, Qt.LeftButton)
-    actual_title = str(waitForObjectExists(names.wdTitleBar_text_QLabel_8).text)
+
+    actual_title = str(waitForObjectExists(names.wdTitleBar_text_QLabel_5).text)
     if actual_title == "Home":
         test.passes("Home page title verification Passed.")
     else:

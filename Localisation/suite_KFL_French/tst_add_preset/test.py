@@ -37,9 +37,9 @@ def main():
     test.log("Home>>Settings>>Add Preset")
     select_wired_footswitch()
     settings_to_languages()
-    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_11), 168, 27, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_7), 74, 27, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_9), 89, 32, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_11))
+    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_7))
+    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_9))
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_10))
     
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3))
