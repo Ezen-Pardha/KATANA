@@ -44,6 +44,7 @@ def main():
     mouseClick(waitForObject(names.wdPopup_lbText_QLabel_19))
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_8)
                , 211, 17, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_3), 49, 9, Qt.NoModifier, Qt.LeftButton)
     
     serivce_mode_login_passcode()  
     test.breakpoint()
