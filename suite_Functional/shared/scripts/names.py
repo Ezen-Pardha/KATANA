@@ -1589,3 +1589,15 @@ wdScrollArea_text_QLabel_16 = {"container": presetEditScreen_WdScrollArea_WdPres
 wdScrollArea_text_QLabel_17 = {"container": presetEditScreen_WdScrollArea_WdPresetView, "name": "text", "occurrence": 6, "type": "QLabel", "visible": 1}
 wdScrollArea_lbText_WdLabel_12 = {"container": presetEditScreen_WdScrollArea_WdPresetView, "name": "lbText", "occurrence": 4, "type": "WdLabel", "visible": 1}
 
+wdCentral_wdBottom_QWidget_4 = {"container": wdPopup_wdCentral_QFrame_12, "name": "wdBottom", "occurrence": 3, "type": "QWidget", "visible": 1}
+wdPopup_text_QLabel_10 = {"container": wdPopup_WdPopup, "name": "text", "type": "QLabel", "visible": 1}
+wdCentral_div_style_line_height_130_System_Test_Timeout_div_QLabel_2 = {"container": wdPopup_wdCentral_QFrame_12, "text": "<div style=\"line-height:130%\">System Test Timeout.</div>", "type": "QLabel", "unnamed": 1, "visible": 1}
+frLeftButtons_lbText_QLabel_22 = {"container": wdToolBar_frLeftButtons_QFrame_23, "name": "lbText", "type": "QLabel", "visible": 1}
+wdPopup_lbIcon_WdIcon_20 = {"container": resetCountersScreen_WdPopup_WdPopup, "name": "lbIcon", "occurrence": 2, "type": "WdIcon", "visible": 1}
+frLeftButtons_wdBottom_QWidget_6 = {"container": wdToolBar_frLeftButtons_QFrame_23, "name": "wdBottom", "type": "QWidget", "visible": 1}
+frLeftButtons_lbIcon_WdIcon_33 = {"container": wdToolBar_frLeftButtons_QFrame_10, "name": "lbIcon", "type": "WdIcon", "visible": 1}
+wdTitleBar_text_QLabel_24 = {"container": physicianToEditPresetScreen_wdTitleBar_WdTitleBar, "name": "text", "type": "QLabel", "visible": 1}
+wdTitleBar_text_QLabel_25 = {"container": physicianEditScreen_wdTitleBar_WdTitleBar, "name": "text", "type": "QLabel", "visible": 1}
+frLeftButtons_lbIcon_WdIcon_34 = {"container": wdToolBar_frLeftButtons_QFrame_23, "name": "lbIcon", "type": "WdIcon", "visible": 1}
+wdTitleBar_text_QLabel_26 = {"container": softwareVersionScreen_wdTitleBar_WdTitleBar, "name": "text", "type": "QLabel", "visible": 1}
+wdTitleBar_text_QLabel_27 = {"container": systemTestScreen_wdTitleBar_WdTitleBar, "name": "text", "type": "QLabel", "visible": 1}

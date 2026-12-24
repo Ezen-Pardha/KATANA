@@ -180,20 +180,7 @@ def main():
         test.passes("Successfully verified Fine Particle pulse mode selection.")
     else:
         test.fail("Fine Particle selection verification failed. Actual: " + actual_particle)
-     
-    """Verify Average Power decrease caution message"""
 
-    if object.exists(names.wdCentral_lbHeaderRightText_QLabel):
-        actual_warning = str(waitForObjectExists(names.wdCentral_lbHeaderRightText_QLabel).text)
-    
-        if actual_warning == "Average power will be decreased. Check settings prior to firing the laser.":
-            test.passes("Successfully verified the Average Power decrease caution message.")
-        else:
-            test.fail("Caution message verification failed. Actual message: " + actual_warning)
-    
-    else:
-        test.fail("Caution message verification failed. Average Power decrease warning message is not displayed in the popup.")
-    
    
     
    

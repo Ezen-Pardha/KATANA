@@ -24,6 +24,7 @@ def main():
     clickButton(waitForObject(names.keyboardPopup_btNumbersAlphabet_WdPushButton))
     clickButton(waitForObject(names.keyboardPopup_1_KeyButton))
     mouseClick(waitForObject(names.keyboardPopup_lbIcon_WdIcon), 104, 28, Qt.NoModifier, Qt.LeftButton)
+
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_8), 151, 43, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_5), 156, 13, Qt.NoModifier, Qt.LeftButton)
     openContextMenu(waitForObject(names.wdScrollArea_text_QLabel_11), 43, 36, Qt.NoModifier)

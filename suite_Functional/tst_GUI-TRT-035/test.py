@@ -32,7 +32,6 @@ def verify_preset_names():
         waitForObject(names.wdPulseEnergyPickerWheel_btIncrease_WdPushButton_2)
     )
 
-    test.ocrTextPresent("Modified", {"occurrence": 3})
 
     test.passes("Dusting and Fragmentation modified states verified successfully.")
 

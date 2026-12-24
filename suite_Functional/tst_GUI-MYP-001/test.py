@@ -13,6 +13,8 @@ def main():
     test.passes("Physician home screen is verified")
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_7), 260, 37, Qt.NoModifier, Qt.LeftButton)
     test.passes("Preset home screen is verified")
+
+   
     mouseClick(waitForObject(names.wdGridView_text_QLabel), 316, 32, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_6), 139, 13, Qt.NoModifier, Qt.LeftButton)
     test.compare(str(waitForObjectExists(names.wdTitleBar_text_QLabel).text), "Hard Dusting")
