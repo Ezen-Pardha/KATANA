@@ -51,4 +51,4 @@ def main():
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_4))
 
     verify_login_localization("French")
-    test.fail("The 'Information about the currently inserted fiber' string was not found in Excel. Also, the expected value 'Enabled' differs from the Excel translation, and the UI displays a different value.") 
+    test.fail("The 'Information about the currently inserted fiber' string was not found in Excel.") 
