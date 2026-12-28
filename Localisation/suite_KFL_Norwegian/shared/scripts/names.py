@@ -740,3 +740,65 @@ innstillinger_for_emisjonstoner_TabItem = {"container": userPreferensesScreen_Ta
 importer_eksporter_TabItem = {"container": systemSetupScreen_TabBarCustom_2, "text": "Importer/eksporter", "type": "TabItem"}
 standardinnstillinger_for_siktestr_le_TabItem = {"container": userPreferensesScreen_TabBarCustom, "text": "Standardinnstillinger for\nsiktestråle", "type": "TabItem"}
 systeminnstillinger_TabItem = {"container": userPreferensesScreen_TabBarCustom, "text": "Systeminnstillinger", "type": "TabItem"}
+
+# Additional object definitions from origin/main
+
+dato_Klokkeslett_HeaderViewItem = {"container": tvLog_QHeaderView, "text": "Dato\nKlokkeslett", "type": "HeaderViewItem", "visible": True}
+
+dato_Klokkeslett_HeaderViewItem_2 = {"container": tvLog_QHeaderView_2, "text": "Dato\nKlokkeslett", "type": "HeaderViewItem", "visible": True}
+
+effekt_W_HeaderViewItem = {"container": tvLog_QHeaderView, "text": "Effekt\n W", "type": "HeaderViewItem", "visible": True}
+
+feil_Kode_HeaderViewItem = {"container": tvLog_QHeaderView_2, "text": "Feil-\nKode", "type": "HeaderViewItem", "visible": True}
+
+feilbeskrivelse_HeaderViewItem = {"container": tvLog_QHeaderView_2, "text": "Feilbeskrivelse", "type": "HeaderViewItem", "visible": True}
+
+fiber_LOT_nummer_HeaderViewItem = {"container": tvLog_QHeaderView, "text": "Fiber LOT-nummer", "type": "HeaderViewItem", "visible": True}
+
+fiberanvendelse_HeaderViewItem = {"container": tvLog_QHeaderView, "text": "Fiberanvendelse", "type": "HeaderViewItem", "visible": True}
+
+fiberst_rrelse_HeaderViewItem = {"container": tvLog_QHeaderView, "text": "Fiberstørrelse", "type": "HeaderViewItem", "visible": True}
+
+frLeftButtons_wdBottom_QWidget = {"container": wdToolBar_frLeftButtons_QFrame_6, "name": "wdBottom", "type": "QWidget", "visible": 1}
+
+individualPresetScreen_wdTitleBar_WdTitleBar = {"container": individualPresetScreen_IndividualPresetScreen, "name": "wdTitleBar", "type": "WdTitleBar", "visible": 1}
+
+pulseModeWidget_lbUnit_QLabel = {"container": treatmentScreen_PulseModeWidget_PulseModeWidget, "name": "lbUnit", "type": "QLabel", "visible": 1}
+
+pulseModeWidget_lbUnit_QLabel_2 = {"container": treatmentScreen_PulseModeWidget_PulseModeWidget_2, "name": "lbUnit", "type": "QLabel", "visible": 1}
+
+pulser_totalt_HeaderViewItem = {"container": tvLog_QHeaderView, "text": "Pulser\n totalt", "type": "HeaderViewItem", "visible": True}
+
+pulsmodus_HeaderViewItem = {"container": tvLog_QHeaderView, "text": "Pulsmodus", "type": "HeaderViewItem", "visible": True}
+
+toppeffekt_HeaderViewItem = {"container": tvLog_QHeaderView, "text": "Toppeffekt", "type": "HeaderViewItem", "visible": True}
+
+total_energi_kJ_HeaderViewItem = {"container": tvLog_QHeaderView, "text": "Total energi\n kJ", "type": "HeaderViewItem", "visible": True}
+
+total_lasertid_mm_ss_HeaderViewItem = {"container": tvLog_QHeaderView, "text": "Total lasertid\n mm:ss", "type": "HeaderViewItem", "visible": True}
+
+total_lasertid_mm_ss_HeaderViewItem_2 = {"container": tvLog_QHeaderView, "occurrence": 2, "text": "Total lasertid\n mm:ss", "type": "HeaderViewItem", "visible": True}
+
+tvLog_0_2_QModelIndex = {"column": 2, "container": wdLogView_tvLog_QTableView_2, "row": 0, "type": "QModelIndex"}
+
+wdCentral_div_style_line_height_130_Bekreft_at_du_vil_deaktivere_siktestr_le_div_QLabel = {"container": wdPopup_wdCentral_QFrame_7, "text": "<div style=\"line-height:130%\">Bekreft at du vil deaktivere siktestråle.</div>", "type": "QLabel", "unnamed": 1, "visible": 1}
+
+wdCentral_div_style_line_height_130_Eksport_mislyktes_Kontroller_at_USB_enheten_er_satt_inn_i_systemet_div_QLabel = {"container": wdPopup_wdCentral_QFrame_8, "text": "<div style=\"line-height:130%\">Eksport mislyktes. Kontroller at USB-enheten er satt inn i systemet.</div>", "type": "QLabel", "unnamed": 1, "visible": 1}
+
+wdCentral_div_style_line_height_130_Er_du_sikker_p_at_du_vil_logge_av_systemet_div_QLabel = {"container": wdPopup_wdCentral_QFrame_2, "text": "<div style=\"line-height:130%\">Er du sikker på at du vil logge av systemet?</div>", "type": "QLabel", "unnamed": 1, "visible": 1}
+
+wdCentral_div_style_line_height_130_Koble_til_USB_pinnen_og_trykk_OK_div_QLabel = {"container": wdPopup_wdCentral_QFrame_8, "text": "<div style=\"line-height:130%\">Koble til USB-pinnen og trykk OK.</div>", "type": "QLabel", "unnamed": 1, "visible": 1}
+
+wdCentral_div_style_line_height_130_Standard_systeminnstillinger_vil_bli_gjenopprettet_nsker_du_fortsette_div_QLabel = {"container": wdPopup_wdCentral_QFrame_5, "text": "<div style=\"line-height:130%\">Standard systeminnstillinger vil bli gjenopprettet. Ønsker du å fortsette?</div>", "type": "QLabel", "unnamed": 1, "visible": 1}
+
+wdPopup_GenericPopup_2 = {"name": "WdPopup", "occurrence": 2, "type": "GenericPopup", "visible": 1, "window": o_ScreenSwitcher}
+
+wdPopup_wdBottom_QWidget_2 = {"container": wdPopup_GenericPopup, "name": "wdBottom", "occurrence": 2, "type": "QWidget", "visible": 1}
+
+wdScrollArea_btUpArrow_WdPushButton_2 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "btUpArrow", "type": "WdPushButton", "visible": 1}
+
+wdScrollArea_item_1_WdPhysicianViewItem_2 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "item_1", "type": "WdPhysicianViewItem", "visible": 1}
+
+wdScrollArea_item_3_WdPhysicianViewItem = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "item_3", "type": "WdPhysicianViewItem", "visible": 1}
+
+wdScrollArea_item_5_WdPhysicianViewItem = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "item_5", "type": "WdPhysicianViewItem", "visible": 1}
