@@ -15,7 +15,7 @@ def verify_login_localization(language):
     waitForObjectExists(names.wdScrollArea_text_QLabel),
     waitForObjectExists(names.frLeftButtons_lbText_QLabel_7)
 ]
-    
+
     expected_strings = [
     "Settings",
     "Choose topic for specific settings:",
@@ -34,7 +34,7 @@ def verify_login_localization(language):
         language,
         EXCEL_PATH
     )
-    
+
 
 def main():
     test.log("Home>>Settings")
@@ -45,4 +45,4 @@ def main():
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_7), 244, 35, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_5), 117, 25, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_9), 124, 44, Qt.NoModifier, Qt.LeftButton)
-    verify_login_localization("Greece") 
+    verify_login_localization("Greece")

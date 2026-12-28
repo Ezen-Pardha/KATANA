@@ -55,4 +55,3 @@ def main():
     clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton))
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_6), 269, 19, Qt.NoModifier, Qt.LeftButton)
     verify_login_localization("Greece")
-    

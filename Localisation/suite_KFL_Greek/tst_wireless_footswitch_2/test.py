@@ -21,7 +21,7 @@ def verify_login_localization(language):
     "Back",
     "Home"
 ]
-    
+
     validate_localization(
         objects,
         "WireLess FootSwitch",
@@ -49,6 +49,3 @@ def main():
     mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_3), 169, 110, Qt.NoModifier, Qt.LeftButton)
     verify_login_localization("Greece")
     test.fail("Settings > Wireless Footswitch is not present in Excel")
-                        
-                        
-                        

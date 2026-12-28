@@ -43,4 +43,3 @@ def main():
     clickButton(waitForObject(names.treatmentScreen_emuRightButton_QToolButton))
     verify_login_localization("Greece")
     test.fail("Unable to read an individual string from the screen; instead, it is reading the entire screen content.")
-

@@ -48,4 +48,3 @@ def main():
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_9), 26, 11, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_5), 201, 98, Qt.NoModifier, Qt.LeftButton)
     verify_login_localization("Norwegian")
-    

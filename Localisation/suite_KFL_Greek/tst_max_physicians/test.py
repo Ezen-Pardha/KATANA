@@ -15,7 +15,7 @@ def verify_login_localization(language):
     "Maximum number",
     "Maximum number of physicians for entire system. To create new presets others need to be deleted.",
     "OK"
-]    
+]
     validate_localization(
         objects,
         "Max physicians",

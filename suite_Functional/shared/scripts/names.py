@@ -837,8 +837,6 @@ savePresetScreen_wdParameters_QWidget = {"container": savePresetScreen_SavePrese
 wdScrollArea_text_QLabel_7 = {"container": individualPresetScreen_WdScrollArea_WdPhysicianView, "name": "text", "type": "QLabel", "visible": 1}
 wdToolBar_frLeftButtons_QFrame_12 = {"container": physicianPresetsScreen_wdToolBar_WdToolBar, "name": "frLeftButtons", "type": "QFrame", "visible": 1}
 frLeftButtons_lbText_QLabel_7 = {"container": wdToolBar_frLeftButtons_QFrame_12, "name": "lbText", "type": "QLabel", "visible": 1}
-
-
 wdScrollArea_lbText_WdLabel_16 = {"container": settingsScreen_WdScrollArea_WdButtonGridView, "name": "lbText", "occurrence": 6, "type": "WdLabel", "visible": 1}
 frLeftButtons_lbIcon_WdIcon_26 = {"container": wdToolBar_frLeftButtons_QFrame_15, "name": "lbIcon", "occurrence": 2, "type": "WdIcon", "visible": 1}
 resetCountersScreen_lbText_QLabel = {"container": resetCountersScreen_ResetCountersScreen, "name": "lbText", "type": "QLabel", "visible": 1}
@@ -1589,6 +1587,41 @@ wdScrollArea_text_QLabel_16 = {"container": presetEditScreen_WdScrollArea_WdPres
 wdScrollArea_text_QLabel_17 = {"container": presetEditScreen_WdScrollArea_WdPresetView, "name": "text", "occurrence": 6, "type": "QLabel", "visible": 1}
 wdScrollArea_lbText_WdLabel_12 = {"container": presetEditScreen_WdScrollArea_WdPresetView, "name": "lbText", "occurrence": 4, "type": "WdLabel", "visible": 1}
 
+keyboardPopup_controlButtons_QWidget = {"container": keyboardPopup_KeyboardPopup, "name": "controlButtons", "type": "QWidget", "visible": 1}
+wdPopup_wdFooter_QWidget_8 = {"container": summaryPresetScreen_WdPopup_TreatmentTypeSelectionPopup, "name": "wdFooter", "type": "QWidget", "visible": 1}
+wdPopup_text_QLabel_10 = {"container": summaryPresetScreen_WdPopup_TreatmentTypeSelectionPopup, "name": "text", "type": "QLabel", "visible": 1}
+wdPopup_text_QLabel_11 = {"container": presetEditScreen_WdPopup_WdPopup, "name": "text", "type": "QLabel", "visible": 1}
+keyboardPopup_wdHeader_QWidget = {"container": keyboardPopup_KeyboardPopup, "name": "wdHeader", "type": "QWidget", "visible": 1}
+wdScrollArea_lbText_WdLabel_20 = {"container": physicianToEditPresetScreen_WdScrollArea_WdPhysicianView, "name": "lbText", "type": "WdLabel", "visible": 1}
+frLeftButtons_lbText_QLabel_22 = {"container": wdToolBar_frLeftButtons_QFrame_13, "name": "lbText", "occurrence": 2, "type": "QLabel", "visible": 1}
+wdPopup_wdCentral_QFrame_12 = {"container": presetEditScreen_WdPopup_WdPopup, "name": "wdCentral", "type": "QFrame", "visible": 1}
+wdScrollArea_item_1_WdPhysicianViewItem_2 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "item_1", "type": "WdPhysicianViewItem", "visible": 1}
+physicianEditScreen_text_QLabel = {"container": physicianEditScreen_PhysicianEditScreen, "name": "text", "occurrence": 5, "type": "QLabel", "visible": 1}
+keyboardPopup_lbIcon_QLabel = {"container": keyboardPopup_KeyboardPopup, "name": "lbIcon", "type": "QLabel", "visible": 1}
+frLeftButtons_wdBottom_QWidget_4 = {"container": wdToolBar_frLeftButtons_QFrame_6, "name": "wdBottom", "type": "QWidget", "visible": 1}
+keyboardPopup_lbTitle_WdLabel = {"container": keyboardPopup_KeyboardPopup, "name": "lbTitle", "type": "WdLabel", "visible": 1}
+wdScrollArea_lbText_WdLabel_21 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "lbText", "occurrence": 3, "type": "WdLabel", "visible": 1}
+frRightButtons_lbIcon_WdIcon_15 = {"container": wdToolBar_frRightButtons_QFrame_2, "name": "lbIcon", "occurrence": 3, "type": "WdIcon", "visible": 1}
+wdScrollArea_text_QLabel_24 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "text", "occurrence": 3, "type": "QLabel", "visible": 1}
+frRightButtons_lbText_QLabel_16 = {"container": wdToolBar_frRightButtons_QFrame_2, "name": "lbText", "occurrence": 3, "type": "QLabel", "visible": 1}
+wdScrollArea_lbIcon_QLabel_14 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "lbIcon", "occurrence": 3, "type": "QLabel", "visible": 1}
+wdScrollArea_text_QLabel_25 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "text", "occurrence": 5, "type": "QLabel", "visible": 1}
+wdPopup_lnFooter_QFrame_2 = {"container": wdPopup_GenericPopup, "name": "lnFooter", "type": "QFrame", "visible": 1}
+wdScrollArea_lbIcon_QLabel_15 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "lbIcon", "occurrence": 4, "type": "QLabel", "visible": 1}
+keyboardPopup_text_QLabel = {"container": keyboardPopup_KeyboardPopup, "name": "text", "type": "QLabel", "visible": 1}
+keyboardPopup_wdBottom_QWidget_2 = {"container": keyboardPopup_KeyboardPopup, "name": "wdBottom", "type": "QWidget", "visible": 1}
+frRightButtons_Edit_right_WdToolButton = {"container": wdToolBar_frRightButtons_QFrame_2, "name": "Edit_right", "type": "WdToolButton", "visible": 1}
+frRightButtons_wdBottom_QWidget_9 = {"container": wdToolBar_frRightButtons_QFrame_2, "name": "wdBottom", "type": "QWidget", "visible": 1}
+savePresetScreen_presetNameWidget_QWidget = {"container": savePresetScreen_SavePresetScreen, "name": "presetNameWidget", "type": "QWidget", "visible": 1}
+frLeftButtons_lbText_QLabel_23 = {"container": wdToolBar_frLeftButtons_QFrame_5, "name": "lbText", "occurrence": 2, "type": "QLabel", "visible": 1}
+wdPopup_btAccept_WdToolButton_4 = {"container": savePresetScreen_WdPopup_TreatmentTypeSelectionPopup, "name": "btAccept", "type": "WdToolButton", "visible": 1}
+wdTitleBar_icPictogram_QLabel_3 = {"container": presetEditScreen_wdTitleBar_WdTitleBar, "name": "icPictogram", "type": "QLabel", "visible": 1}
+wdScrollArea_item_0_WdPhysicianViewItem = {"container": individualPresetScreen_WdScrollArea_WdPhysicianView, "name": "item_0", "type": "WdPhysicianViewItem", "visible": 1}
+wdGridView_lbIcon_QLabel = {"container": physicianPresetsScreen_wdGridView_WdButtonGridView, "name": "lbIcon", "type": "QLabel", "visible": 1}
+wdScrollArea_item_1_WdButtonGridViewItem = {"container": settingsScreen_WdScrollArea_WdButtonGridView, "name": "item_1", "type": "WdButtonGridViewItem", "visible": 1}
+wdCentral_frBody_QFrame_6 = {"container": wdPopup_wdCentral_QFrame_5, "name": "frBody", "occurrence": 4, "type": "QFrame", "visible": 1}
+frBody_lbValue_QLabel_7 = {"container": wdCentral_frBody_QFrame_6, "name": "lbValue", "type": "QLabel", "visible": 1}
+
 wdCentral_wdBottom_QWidget_4 = {"container": wdPopup_wdCentral_QFrame_12, "name": "wdBottom", "occurrence": 3, "type": "QWidget", "visible": 1}
 wdPopup_text_QLabel_10 = {"container": wdPopup_WdPopup, "name": "text", "type": "QLabel", "visible": 1}
 wdCentral_div_style_line_height_130_System_Test_Timeout_div_QLabel_2 = {"container": wdPopup_wdCentral_QFrame_12, "text": "<div style=\"line-height:130%\">System Test Timeout.</div>", "type": "QLabel", "unnamed": 1, "visible": 1}
@@ -1614,3 +1647,4 @@ frRightButtons_lbText_QLabel_16 = {"container": wdToolBar_frRightButtons_QFrame_
 wdPopup_wdFooter_QWidget_8 = {"container": wdPopup_LogoffPopup, "name": "wdFooter", "type": "QWidget", "visible": 1}
 wdPopup_wdBottom_QWidget_7 = {"container": wdPopup_LogoffPopup, "name": "wdBottom", "type": "QWidget", "visible": 1}
 frRightButtons_lbText_QLabel_17 = {"container": wdToolBar_frRightButtons_QFrame_12, "name": "lbText", "type": "QLabel", "visible": 1}
+

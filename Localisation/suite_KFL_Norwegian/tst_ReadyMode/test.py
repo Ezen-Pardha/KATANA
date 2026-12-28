@@ -13,7 +13,7 @@ def verify_login_localization(language):
         waitForObjectExists(names.treatmentScreen_totalEnergy_QLabel),
         waitForObjectExists(names.treatmentScreen_totalLaserTime_QLabel),
         waitForObjectExists(names.treatmentScreen_lbText_QLabel_2)
-        
+
     ]
 
     expected_strings = [

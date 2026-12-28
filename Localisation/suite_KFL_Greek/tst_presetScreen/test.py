@@ -13,7 +13,7 @@ def verify_login_localization(language):
         waitForObjectExists(names.wdScrollArea_text_QLabel_8),
         waitForObjectExists(names.frLeftButtons_lbText_QLabel_4),
         waitForObjectExists(names.frRightButtons_lbText_QLabel)
-           
+
     ]
 
     expected_strings = [
@@ -22,7 +22,7 @@ def verify_login_localization(language):
         "Please select a physician",
         "Back",
         "Add/Edit Physician"
-        
+
     ]
 
     validate_localization(

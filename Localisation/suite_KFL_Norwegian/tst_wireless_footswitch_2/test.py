@@ -7,7 +7,7 @@ from common import *
 def verify_login_localization(language):
 
     objects = [
-    waitForObjectExists(names.wdTitleBar_text_QLabel_15),
+    waitForObjectExists(names.wdTitleBar_text_QLabel_14),
     waitForObjectExists(names.wirelessPedalPairingScreen_lbStepInstructionText_QLabel),
     waitForObjectExists(names.wirelessPedalPairingScreen_pbContinue_QToolButton),
     waitForObjectExists(names.frLeftButtons_lbText_QLabel_18),
@@ -36,14 +36,21 @@ def main():
     test.log("Home>>Settings>>Wireless FootSwitch")
 
     select_wired_footswitch()
-    mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_2), 111, 13, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_3), 57, 15, Qt.NoModifier, Qt.LeftButton)
+    settings_to_languages()
+    clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton_2))
+    clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton_2))
+    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_12))
+    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_7))
+    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_9))
+    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_10))
+    mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_2))
+    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_3))
     clickButton(waitForObject(names.wirelessPedalPairingScreen_pbContinue_QToolButton))
+
     clickButton(waitForObject(names.wirelessPedalPairingScreen_pbContinue_QToolButton))
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3), 59, 29, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_3), 33, 10, Qt.NoModifier, Qt.LeftButton)
-    verify_login_localization("English")
+    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3))
+    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_3))
+    
+    verify_login_localization("Norwegian")
     test.fail("Settings > Wireless Footswitch is not present in Excel")
-                        
-                        
-                        
+                         

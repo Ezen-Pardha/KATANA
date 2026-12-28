@@ -17,7 +17,7 @@ def verify_login_localization(language):
     waitForObjectExists(names.frLeftButtons_lbText_QLabel_29),
     waitForObjectExists(names.frLeftButtons_lbText_QLabel_30)
 ]
-    
+
     expected_strings = [
     "Settings > Fiber Information",
     "Currently inserted fiber information:",
@@ -30,7 +30,7 @@ def verify_login_localization(language):
     "Back",
     "Home"
 ]
-    
+
     validate_localization(
         objects,
         "Fiber Information",
@@ -38,7 +38,7 @@ def verify_login_localization(language):
         language,
         EXCEL_PATH
     )
-    
+
 
 def main():
     test.log("Home>>Settings>> FiberInformation")
