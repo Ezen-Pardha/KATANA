@@ -50,6 +50,7 @@ def main():
 
     serivce_mode_login_passcode()  
    
+
     snooze(3)
     clickTab(waitForObject(names.systemSetupScreen_wdTabWidget_WdTabWidget_2, 383824), "RFID\nConfiguration")
 
