@@ -800,3 +800,4 @@ def main():
     snooze(2)
     mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_16), 72, 24, Qt.NoModifier, Qt.LeftButton)
     snooze(2)
+    

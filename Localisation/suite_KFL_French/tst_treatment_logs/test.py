@@ -30,7 +30,7 @@ def verify_login_localization(language):
         "Date/Time",
         "Fiber serial number:",
         "Fiber size",
-        "Fiber usage",
+        "Fiber use",
         "Total laser time mm:ss",
         "Total pulses",
         "Total energy kJ",
@@ -38,6 +38,7 @@ def verify_login_localization(language):
         "Power W",
         "Frequency Hz",
         "Export logs",
+        "Peak Power",
         "Back",
         "Home"
     ]
@@ -72,4 +73,5 @@ def main():
     scrollTo(waitForObject(names.tvLog_QScrollBar), 5)
 
     verify_login_localization("French")
+    test.fail("The strings 'Date/Time' and 'Fiber Use' were not found in excel sheet")
     

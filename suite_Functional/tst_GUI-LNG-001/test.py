@@ -17,18 +17,22 @@ def main():
         test.fail("Main Settings screen is not displayed.")
     clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton))
     mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_4), 168, 104, Qt.NoModifier, Qt.LeftButton)
-    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_13).text)
+
+    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_23).text)
 
     if Object == "Settings > Language":
         test.passes("Language page is displayed and verified.")
     else:
         test.fail("Language page is not displayed.")
      
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_22), 130, 5, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_15), 135, 7, Qt.NoModifier, Qt.LeftButton)
     
     test.log("SVV TAG: GUI-LNG-002 Page Navigation Buttons on the Language Selection Screen.")
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3), 86, 17, Qt.NoModifier, Qt.LeftButton)
+
+    clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton_4))
+    clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton_4))
+    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_22), 147, 45, Qt.NoModifier, Qt.LeftButton)
+
+    
     Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_2).text)
     
     if Object == "Settings":
@@ -36,7 +40,9 @@ def main():
     else:
         test.fail("Main Settings screen is not displayed.")
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_6), 199, 27, Qt.NoModifier, Qt.LeftButton)
-    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_13).text)
+
+
+    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_23).text)
 
     if Object == "Settings > Language":
         test.passes("Language page is displayed and verified.")

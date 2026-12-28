@@ -23,12 +23,14 @@ def main():
     clickButton(waitForObject(names.numpad_pbBottomMiddle_NumpadButton))
     clickButton(waitForObject(names.numpad_pbBottomRight_NumpadButton))
     clickButton(waitForObject(names.numpad_pbMiddleLeft_NumpadButton))
-    test.compare(str(waitForObjectExists(names.wdTitleBar_text_QLabel_8).text), "Home")
+
+    test.compare(str(waitForObjectExists(names.wdTitleBar_text_QLabel_5).text), "Home")
+
 
     mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_5))
     test.compare(str(waitForObjectExists(names.wdPopup_text_QLabel).text), "Log off")
     test.compare(
-    str(waitForObjectExists(names.wdCentral_div_style_line_height_130_Are_you_sure_you_want_to_log_off_the_system_div_QLabel).text)
+    str(waitForObjectExists(names.wdCentral_div_style_line_height_130_Are_you_sure_you_want_to_log_off_the_system_div_QLabel_2).text)
     .replace('<div style="line-height:130%">', '')
     .replace('</div>', '')
     .strip(),

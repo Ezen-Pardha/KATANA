@@ -10,23 +10,22 @@ def main():
     clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton))
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_3), 198, 24, Qt.NoModifier, Qt.LeftButton)
     serivce_mode_login_passcode()
-    # 1. Verify Service Mode
+    """Verify Service mode"""
     actual_title = str(waitForObjectExists(names.wdTitleBar_text_QLabel_3).text)
     
     if actual_title == "Service":
         test.passes("Program successfully enters Service Mode.")
     else:
         test.fail("Service Mode entry verification failed. Actual title: " + actual_title)
-    
-    # 2. Verify failed system tests are marked
+
+    """Verify Failed System tests are marked"""
 
     clickTab(waitForObject(names.systemSetupScreen_wdTabWidget_WdTabWidget_2), "System\nChecks")
     clickButton(waitForObject(names.stackedWidget_btSystemTest_WdToolButton))
 
     snooze(60)
 
-    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_14), 89, 19, Qt.NoModifier, Qt.LeftButton)
-    
+    mouseClick(waitForObject(names.wdPopup_lbText_QLabel_25))
     
     failed_test_indicators = [
         names.systemChecksWidget_lbRight_QLabel_2,

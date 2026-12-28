@@ -19,7 +19,7 @@ EXCEL_PATH = os.path.abspath(
 )
 
 
-LANGUAGE = "japanese"
+LANGUAGE = "Japanese"
 
 
 

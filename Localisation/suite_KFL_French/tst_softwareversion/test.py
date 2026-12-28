@@ -61,4 +61,4 @@ def main():
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_5))
 
     verify_login_localization("French") 
-    test.fail("The following localization strings were not found in Excel: Settings > Software versions, System serial number.")
+    test.fail("The String 'System Serial Number' was not found in the Excel Sheet.")

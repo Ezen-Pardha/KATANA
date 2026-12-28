@@ -43,21 +43,27 @@ def main():
         test.passes("Change Critical System Configuration confirmation popup is displayed correctly.")
     else:
         test.fail("Change Critical System Configuration confirmation popup verification failed.")
-    
-    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_16), 69, 6, Qt.NoModifier, Qt.LeftButton)
+
+
+    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_4), 78, 40, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_8), 182, 17, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_15), 98, 2, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_7, 35664), 116, 5, Qt.NoModifier, Qt.LeftButton)
-    test.compare(str(waitForObjectExists(names.wdPopup_lbTitle_WdLabel_2).text), "Log off")
-    actual_title = str(waitForObjectExists(names.wdPopup_lbTitle_WdLabel_2).text)
+    mouseClick(waitForObject(names.frLeftButtons_wdBottom_QWidget_5), 121, 46, Qt.NoModifier, Qt.LeftButton)
+
+    test.compare(str(waitForObjectExists(names.frLeftButtons_lbText_QLabel_5).text), "Log off")
+
+    actual_title = str(waitForObjectExists(names.frLeftButtons_lbText_QLabel_5).text)
 
     if actual_title == "Log off":
         test.passes("Log off confirmation popup is displayed correctly.")
     else:
         test.fail("Log off popup verification failed. Actual title: " + actual_title)
-    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_16), 107, 41, Qt.NoModifier, Qt.LeftButton)  
+
+    mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_5), 129, 21, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.wdPopup_lbText_QLabel_19), 89, 0, Qt.NoModifier, Qt.LeftButton)  
+
     test.compare(str(waitForObjectExists(names.header_text_QLabel).text), "LOGIN")
     actual_title = str(waitForObjectExists(names.header_text_QLabel).text)
+    snooze(2)
     clickButton(waitForObject(names.numpad_pbBottomLeft_NumpadButton))
     clickButton(waitForObject(names.numpad_pbBottomMiddle_NumpadButton))
     clickButton(waitForObject(names.numpad_pbBottomRight_NumpadButton))

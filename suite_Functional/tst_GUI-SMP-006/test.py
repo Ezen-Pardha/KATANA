@@ -39,10 +39,8 @@ def verify_system_configuration():
         "btSetDateTime")
     test.compare(str(waitForObjectExists(names.systemConfigurationWidget_text_QLabel_4).text),
         "Date:")
-    test.compare(str(waitForObjectExists(names.systemConfigurationWidget_btDemoModeActive_WdToolButton).objectName),
-        "btDemoModeActive")
-    test.compare(str(waitForObjectExists(names.systemConfigurationWidget_btDemoModeActive_WdToolButton).text),
-        "Demo Mode\nActive")
+
+    test.compare(str(waitForObjectExists(names.systemConfigurationWidget_lbText_QLabel_6).text), "Demo Mode\nInactive")
 
     test.compare(str(waitForObjectExists(names.systemConfigurationWidget_text_QLabel_5).objectName),
         "text")

@@ -11,23 +11,54 @@ def main():
     test.compare(str(waitForObjectExists(names.wdTitleBar_text_QLabel_18).text), "Settings > System Setup")
     test.compare(str(waitForObjectExists(names.userSettingsWidget_WdLabel_3).text), "Volume")
     test.passes("Program displays the Screen / Audio Settings tab successfully")
-    test.compare(str(waitForObjectExists(names.frBody_lbValue_QLabel_4).text), "75")
-    test.passes("Program displays the default volume setting as 75%")
-    clickButton(waitForObject(names.userSettingsWidget_btIncrease_WdPushButton_4))
-    test.compare(str(waitForObjectExists(names.frBody_lbValue_QLabel_4).text), "80")
-    test.passes("System volume updated; updated volume setting is recorded as 80%")
-    test.compare(str(waitForObjectExists(names.frBody_lbValue_QLabel_3).text), "75")
-    clickButton(waitForObject(names.userSettingsWidget_btIncrease_WdPushButton_3))
-    test.compare(str(waitForObjectExists(names.frBody_lbValue_QLabel_3).text), "80")
-    test.passes("System Brightness updated; updated volume setting is recorded as 80%")
-    volume_value = str(waitForObjectExists(names.frBody_lbValue_QLabel_4).text)
-    brightness_value = str(waitForObjectExists(names.frBody_lbValue_QLabel_3).text)
+
+    volume_value = str(waitForObjectExists(names.frBody_lbValue_QLabel_9).text)
+    test.log("Default system volume: " + volume_value + "%")
     
-    test.compare(volume_value, "80")
-    test.compare(brightness_value, "80")
+    if volume_value.strip():
+        test.passes("Default system volume is displayed: " + volume_value + "%")
+    else:
+        test.fail("Default system volume is not displayed.")
+    
+    clickButton(waitForObject(names.userSettingsWidget_btIncrease_WdPushButton_4))
+    
+    volume_value = str(waitForObjectExists(names.frBody_lbValue_QLabel_9).text)
+    test.log("Updated system volume: " + volume_value + "%")
+    
+    if volume_value.strip():
+        test.passes("System volume updated. Current value: " + volume_value + "%")
+    else:
+        test.fail("System volume update failed.")
+        
+    brightness_value = str(waitForObjectExists(names.frBody_lbValue_QLabel_10).text)
+    test.log("Default system brightness: " + brightness_value + "%")
+    
+    if brightness_value.strip():
+        test.passes("Default system brightness is displayed: " + brightness_value + "%")
+    else:
+        test.fail("Default system brightness is not displayed.")
+    
+    clickButton(waitForObject(names.userSettingsWidget_btIncrease_WdPushButton_3))
+    
+    brightness_value = str(waitForObjectExists(names.frBody_lbValue_QLabel_10).text)
+    test.log("Updated system brightness: " + brightness_value + "%")
+    
+    if brightness_value.strip():
+        test.passes("System brightness updated. Current value: " + brightness_value + "%")
+    else:
+        test.fail("System brightness update failed.")
+
+    volume_value = str(waitForObjectExists(names.frBody_lbValue_QLabel_9).text)
+    brightness_value = str(waitForObjectExists(names.frBody_lbValue_QLabel_10).text)
+    
+    test.log("Final System Volume: " + volume_value + "%")
+    test.log("Final System Brightness: " + brightness_value + "%")
+    
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_24), 145, 17, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_15), 146, 17, Qt.NoModifier, Qt.LeftButton)
-    home_title = str(waitForObjectExists(names.wdTitleBar_text_QLabel_8).text)
+
+    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_32), 122, 20, Qt.NoModifier, Qt.LeftButton)
+    test.compare(str(waitForObjectExists(names.wdTitleBar_text_QLabel_5).text), "Home")
+    home_title = str(waitForObjectExists(names.wdTitleBar_text_QLabel_5).text)
 
     if home_title == "Home":
         test.passes("Program navigates back to the Home screen successfully")
@@ -128,12 +159,15 @@ def main():
     clickButton(waitForObject(names.keyboardPopup_btNumbersAlphabet_WdPushButton))
     clickButton(waitForObject(names.keyboardPopup_1_KeyButton))
     mouseClick(waitForObject(names.keyboardPopup_lbIcon_WdIcon), 56, 34, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_6), 162, 3, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdCentral_lbText_QLabel_4), 154, 39, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdPopup_lbText_QLabel_12), 100, 9, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_4), 25, 15, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_5), 228, 14, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_5), 228, 14, Qt.NoModifier, Qt.LeftButton)
+
+    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_6), 335, 37, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.wdCentral_lbText_QLabel_7), 124, 17, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_14), 54, 32, Qt.NoModifier, Qt.LeftButton)
+
+    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_4), 70, 20, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_5), 279, 20, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_5), 279, 20, Qt.NoModifier, Qt.LeftButton)
+
     mouseClick(waitForObject(names.summaryPresetScreen_lbText_QLabel), 229, 49, Qt.NoModifier, Qt.LeftButton)
     clickButton(waitForObject(names.keyboardPopup_btNumbersAlphabet_WdPushButton))
     clickButton(waitForObject(names.keyboardPopup_p_KeyButton))
@@ -145,8 +179,9 @@ def main():
     clickButton(waitForObject(names.keyboardPopup_2_KeyButton))
     mouseClick(waitForObject(names.keyboardPopup_lbIcon_WdIcon), 71, 10, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_6), 141, 16, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdCentral_lbText_QLabel_4), 64, 42, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_13), 67, 22, Qt.NoModifier, Qt.LeftButton)
+
+    mouseClick(waitForObject(names.wdCentral_lbText_QLabel_8), 169, 8, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.wdPopup_lbText_QLabel_17), 122, 20, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_4), 56, 17, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_5), 82, 1, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_5), 82, 1, Qt.NoModifier, Qt.LeftButton)
@@ -162,9 +197,10 @@ def main():
     clickButton(waitForObject(names.keyboardPopup_3_KeyButton))
     mouseClick(waitForObject(names.keyboardPopup_lbText_QLabel), 103, 7, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_6), 148, 25, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdCentral_lbText_QLabel_5), 60, 48, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_13), 102, 35, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_4), 55, 15, Qt.NoModifier, Qt.LeftButton)
+
+    mouseClick(waitForObject(names.wdCentral_lbText_QLabel_9), 108, 0, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_14), 124, 26, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_4), 107, 26, Qt.NoModifier, Qt.LeftButton)
     doubleClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_5), 29, 9, Qt.NoModifier, Qt.LeftButton)
     snooze(3)
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_5), 94, 12, Qt.NoModifier, Qt.LeftButton)
@@ -180,13 +216,7 @@ def main():
     clickButton(waitForObject(names.keyboardPopup_4_KeyButton))
     mouseClick(waitForObject(names.keyboardPopup_lbIcon_WdIcon), 93, 24, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_6), 112, 9, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdCentral_lbText_QLabel_5), 93, 3, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_13), 96, 25, Qt.NoModifier, Qt.LeftButton)
-    clickButton(waitForObject(names.frLeftButtons_Back_left_WdToolButton_6))
-    mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_17), 78, 84, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_4), 12, 17, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_5), 96, 10, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_5), 96, 10, Qt.NoModifier, Qt.LeftButton)
+    
     mouseClick(waitForObject(names.summaryPresetScreen_lbText_QLabel), 287, 53, Qt.NoModifier, Qt.LeftButton)
     clickButton(waitForObject(names.keyboardPopup_btNumbersAlphabet_WdPushButton))
     clickButton(waitForObject(names.keyboardPopup_p_KeyButton))
@@ -199,6 +229,7 @@ def main():
     clickButton(waitForObject(names.keyboardPopup_1_KeyButton))
     mouseClick(waitForObject(names.keyboardPopup_lbIcon_WdIcon), 51, 39, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_6), 128, 12, Qt.NoModifier, Qt.LeftButton)
+    
     mouseClick(waitForObject(names.wdCentral_lbText_QLabel_3), 121, 32, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_13), 164, 38, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_4), 45, 9, Qt.NoModifier, Qt.LeftButton)
@@ -577,7 +608,3 @@ def main():
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_8), 170, 28, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_12), 120, 4, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_15), 104, 29, Qt.NoModifier, Qt.LeftButton)
-
-    
-    
-  

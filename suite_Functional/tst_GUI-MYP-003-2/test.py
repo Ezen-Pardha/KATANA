@@ -5,7 +5,6 @@ import names
 
 def main():
 
-    # Navigate to HomeScreen
     mouseClick(
         waitForObject(names.wdPopup_lbIcon_WdIcon),
         54, 26, Qt.NoModifier, Qt.LeftButton
@@ -17,7 +16,6 @@ def main():
     
     snooze(2)
     
-    # Verify Soft Tissue button exists
     if object.exists(names.homeScreen_btSoftTissue_WdToolButton):
     
         image_object = waitForObject(
@@ -33,7 +31,6 @@ def main():
 
     snooze(2)
 
-    # Capture Soft Tissue image
     image_object = waitForObject(
         names.homeScreen_btSoftTissue_WdToolButton
     )
@@ -58,7 +55,6 @@ def main():
 
             if alpha > 200:
 
-                # Ignore neutral background colors
                 if max(red, green, blue) - min(red, green, blue) > 40:
 
                     rgb = (red, green, blue)
@@ -74,7 +70,6 @@ def main():
     test.log("SOFT TISSUE IMAGE FOREGROUND RGB: " + str(image_color))
     test.log("IMAGE COLOR PIXEL COUNT: " + str(image_colors[image_color]))
 
-    # Navigate to Soft Tissue text screen
 
     mouseClick(waitForObject(names.homeScreen_lbText_QLabel_2), 360, 3, Qt.NoModifier, Qt.LeftButton)
     test.compare(str(waitForObjectExists(names.wdScrollArea_lbText_WdOutlinedLabel).text), "Ablate / Excise")
@@ -91,7 +86,7 @@ def main():
 
     snooze(2)
 
-    # Verify Soft Tissue text
+
     text_object = waitForObject(
         names.wdScrollArea_lbText_WdOutlinedLabel
     )
@@ -101,7 +96,6 @@ def main():
         "Ablate / Excise"
     )
 
-    # Capture Soft Tissue text
     text_pixmap = grabWidget(text_object)
     text_image = text_pixmap.toImage()
 
@@ -122,7 +116,7 @@ def main():
 
             if alpha > 200:
 
-                # Ignore neutral background colors
+
                 if max(red, green, blue) - min(red, green, blue) > 40:
 
                     rgb = (red, green, blue)
@@ -138,7 +132,6 @@ def main():
     test.log("SOFT TISSUE TEXT FOREGROUND RGB: " + str(text_color))
     test.log("TEXT COLOR PIXEL COUNT: " + str(text_colors[text_color]))
 
-    # Compare image and text colors
     test.log("Comparing Soft Tissue image and text colors...")
 
     if image_color == text_color:

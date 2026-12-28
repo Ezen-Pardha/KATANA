@@ -27,7 +27,10 @@ def main():
         test.passes("Treatment Logs page is displayed and verified.")
     else:
         test.fail("Treatment Logs page is not displayed.")
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_13), 164, 15, Qt.NoModifier, Qt.LeftButton)  
+
+    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_33), 94, 8, Qt.NoModifier, Qt.LeftButton)
+
+
     test.log("SVV TAG: GUI-SET-002 Settings Screen Provides Back Button")
     
     Object = str(waitForObjectExists(names.frLeftButtons_lbText_QLabel_7).text)
@@ -37,7 +40,8 @@ def main():
         mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_7), 96, 5, Qt.NoModifier, Qt.LeftButton)
     else:
         test.fail("Back button is not available in Treatment Logs screen.")
-    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_8).text)
+
+    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_5).text)
     if Object == "Home":
         test.passes("Home page is displayed and verified.")
     else:
@@ -54,17 +58,19 @@ def main():
         test.fail("Settings main page is not displayed.")
     
     mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_2, 47985), 109, 95, Qt.NoModifier, Qt.LeftButton)
+    
 
-    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_9).text)
+    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_24).text)
 
     if Object == "Settings > Add/Edit Preset":
         test.passes("Add/Edit Preset screen is displayed and verified.")
     else:
         test.fail("Add/Edit Preset screen is not displayed.")
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_14), 154, 13, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_15), 148, 8, Qt.NoModifier, Qt.LeftButton)    
+    
+    mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_13), 116, 31, Qt.NoModifier, Qt.LeftButton)
+   
     test.log("SVV TAG: GUI-SET-004 Settings Screen Provides Add / Edit Physicians Button")
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3), 54, 10, Qt.NoModifier, Qt.LeftButton)
+
     Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_2).text)
 
     if Object == "Settings":
@@ -72,9 +78,10 @@ def main():
     else:
         test.fail("Settings main page is not displayed.")
 
+
     mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_4), 217, 39, Qt.NoModifier, Qt.LeftButton)
     
-    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_10).text)
+    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_25).text)
 
     if Object == "Settings > Add/Edit Physicians":
         test.passes("Add/Edit Physician page is displayed and verified.")
@@ -83,8 +90,7 @@ def main():
         
     test.log("SVV TAG: GUI-SET-005 Settings Screen Provides Reset Counters Button")
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_5), 158, 1, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_15), 90, 24, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3), 36, 10, Qt.NoModifier, Qt.LeftButton)
+
     Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_2).text)
 
     if Object == "Settings":
@@ -93,7 +99,8 @@ def main():
         test.fail("Settings main page is not displayed.")
 
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel), 109, 22, Qt.NoModifier, Qt.LeftButton)
-    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_11).text)
+
+    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_22).text)
 
     if Object == "Settings > Reset Counters":
         test.passes("Reset Counters page is displayed and verified.")
@@ -102,9 +109,8 @@ def main():
         
     test.log("SVV TAG: GUI-SET-006 Settings Screen Provides Wireless Pedal Button")
     
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_16), 152, 7, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_15), 152, 7, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3), 39, 13, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_34), 116, 13, Qt.NoModifier, Qt.LeftButton)
+
     Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_2).text)
 
     if Object == "Settings":
@@ -112,18 +118,17 @@ def main():
     else:
         test.fail("Settings main page is not displayed.")
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_3), 95, 15, Qt.NoModifier, Qt.LeftButton)
-    
-    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_12).text)
+
+    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_15).text)
 
     if Object == "Settings > Wireless Footswitch":
         test.passes("Wireless Footswitch page is displayed and verified.")
     else:
         test.fail("Wireless Footswitch page is not displayed.")
 
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_17), 139, 10, Qt.NoModifier, Qt.LeftButton)
-        
+    mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_18), 81, 30, Qt.NoModifier, Qt.LeftButton)
+     
     test.log("SVV TAG: GUI-SET-007 Settings Screen Provides Language Button")
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3), 28, 5, Qt.NoModifier, Qt.LeftButton)
     Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_2).text)
 
     if Object == "Settings":
@@ -141,7 +146,7 @@ def main():
         test.fail("Page navigation is incorrect. Expected 2/2, but found: " + Object)
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_6), 232, 10, Qt.NoModifier, Qt.LeftButton)
     
-    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_13).text)
+    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_23).text)
 
     if Object == "Settings > Language":
         test.passes("Language page is displayed and verified.")
@@ -166,7 +171,8 @@ def main():
         test.fail("Page navigation is incorrect. Expected 2/2, but found: " + Object)
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_5), 218, 9, Qt.NoModifier, Qt.LeftButton)
     
-    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_14).text)
+    
+    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_26).text)
 
     if Object == "Settings > Software Version":
         test.passes("Software Version page is displayed and verified.")
@@ -175,8 +181,8 @@ def main():
    
     test.log("SVV TAG: GUI-SET-009 Settings Screen Provides Service Button")
 
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_18), 74, 4, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3), 65, 9, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_27), 103, 33, Qt.NoModifier, Qt.LeftButton)
+    
     Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_2).text)
 
     if Object == "Settings":
@@ -199,11 +205,10 @@ def main():
         test.fail("Service Login Screen is not displayed.")
     
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_19), 71, 10, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_15), 71, 10, Qt.NoModifier, Qt.LeftButton)
+
 
     test.log("SVV TAG: GUI-SET-0010 Settings Screen Provides Service Button")
     """Step 1: Select Settings button"""
-    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3), 28, 5, Qt.NoModifier, Qt.LeftButton)
     
     """Verify main Settings screen"""
     Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_2).text)
@@ -248,7 +253,8 @@ def main():
     else:
         test.fail("Second page of Settings main menu is not displayed.")
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel), 319, 32, Qt.NoModifier, Qt.LeftButton)
-    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_15).text)
+
+    Object = str(waitForObjectExists(names.wdTitleBar_text_QLabel_27).text)
     
     if Object == "Settings > System Test":
         test.passes("System Test screen is displayed.")

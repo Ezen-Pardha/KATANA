@@ -31,28 +31,27 @@ def verify_fiber_mfg_date_configuration():
 
 def verify_fiber_mfg_date_reset_to_na():
 
-    mouseClick(waitForObject(names.wdPopup_lbText_QLabel_6))
-    test.compare(str(waitForObjectExists(names.systemConfigurationWidget_text_QLabel_7).objectName), 
-                 "text")
-    test.compare(str(waitForObjectExists(names.systemConfigurationWidget_text_QLabel_7).text), 
-                 "N/A")
- 
+    mouseClick(waitForObject(names.systemConfigurationWidget_lbText_QLabel_3))
+    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_4))
+    test.compare(str(waitForObjectExists(names.systemConfigurationWidget_text_QLabel_6).text), "N/A")
+
  
 def verify_date_popup_open_close():
-    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_4))
-    mouseClick(waitForObject(names.systemConfigurationWidget_lbText_QLabel_3))
+    
+    mouseClick(waitForObject(names.systemConfigurationWidget_lbText_QLabel_4))
 
     test.compare(waitForObjectExists(names.wdTitleBar_text_QLabel_3).visible, True)
     test.log("Date popup appeared successfully.")
 
-    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_4))
-    test.compare(waitForObjectExists(names.wdTitleBar_text_QLabel_3).visible, False)
+   
+    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_8))
+    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_2))
     test.log("Date popup closed successfully.")
+    
+    mouseClick(waitForObject(names.systemConfigurationWidget_lbText_QLabel_3))
+    mouseClick(waitForObject(names.wdPopup_lbText_QLabel_19))
+    mouseClick(waitForObject(names.wdPopup_lbText_QLabel_19))
 
-    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_5))
-
-    mouseClick(waitForObject(names.systemConfigurationWidget_lbText_QLabel_2))
-    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_4))
 
     clickButton(waitForObject(names.systemConfigurationWidget_btFiber200Full_WdToolButton))
 

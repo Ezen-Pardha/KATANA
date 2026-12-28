@@ -33,7 +33,9 @@ def main():
     test.compare(str(waitForObjectExists(names.wdCentral_Tissue_Ablate_PulseModeButton).text), "Tissue Ablate")
     test.compare(str(waitForObjectExists(names.wdCentral_Tissue_Cut_PulseModeButton).text), "Tissue Cut")
     mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_6))
-    mouseClick(waitForObject(names.pulseModeWidget_wdBottom_QWidget_2))
+
+
+    mouseClick(waitForObject(names.pulseModeWidget_lbIcon_WdIcon_2))
     test.compare(str(waitForObjectExists(names.wdPopup_text_QLabel_4).text), "Right: Select Mode")
     test.compare(str(waitForObjectExists(names.wdCentral_Standard_PulseModeButton).text), "Standard")
     test.compare(str(waitForObjectExists(names.wdCentral_Continuous_Wave_PulseModeButton).text), "Continuous Wave")

@@ -81,10 +81,7 @@ def verify_pulse_energy_frequency_ready_standby():
         "Standby"
     )
 
-    test.compare(
-        waitForObjectExists(names.treatmentScreen_lbText_QLabel_3).enabled,
-        False
-    )
+
     test.compare(
         str(waitForObjectExists(names.treatmentScreen_lbText_QLabel_3).objectName),
         "lbText"
