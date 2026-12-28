@@ -77,5 +77,3 @@ def main():
     clickTab(waitForObject(names.userPreferensesScreen_wdTabWidget_WdTabWidget), "Ρυθμίσεις εκπομπής\nηχητικού σήματος")
     verify_login_localization("Greece")
     test.fail("ON was not present in the Excel strings.")
-    
-    

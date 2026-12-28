@@ -4,7 +4,7 @@ import names
 from common import *
 
 def verify_login_localization(language):
- 
+
     objects = [
         waitForObjectExists(names.o_TabItem),
         waitForObjectExists(names.o_TabItem_2),

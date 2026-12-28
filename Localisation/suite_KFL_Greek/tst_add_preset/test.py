@@ -14,7 +14,7 @@ def verify_login_localization(language):
     waitForObjectExists(names.wdPopup_lbText_QLabel_14),
     waitForObjectExists(names.wdPopup_lbText_QLabel_15)
 ]
-    
+
     expected_strings = [
     "Select Treatment Type",
     "Lithotripsy",
@@ -24,7 +24,7 @@ def verify_login_localization(language):
     "Cancel",
     "OK"
 ]
-    
+
     validate_localization(
         objects,
         "Add Preset",
@@ -32,7 +32,7 @@ def verify_login_localization(language):
         language,
         EXCEL_PATH
     )
-    
+
 
 def main():
     test.log("Home>>Settings>>Add Preset")
@@ -54,5 +54,4 @@ def main():
     clickButton(waitForObject(names.keyboardPopup_KeyButton_5))
     mouseClick(waitForObject(names.keyboardPopup_lbIcon_WdIcon), 63, 39, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_6), 179, 32, Qt.NoModifier, Qt.LeftButton)
-    verify_login_localization("Greece") 
-
+    verify_login_localization("Greece")

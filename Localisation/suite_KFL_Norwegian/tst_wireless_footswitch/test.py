@@ -7,7 +7,7 @@ from common import *
 def verify_login_localization(language):
 
     objects = [
-        waitForObjectExists(names.wdTitleBar_text_QLabel_15),
+        waitForObjectExists(names.wdTitleBar_text_QLabel_14),
         waitForObjectExists(names.wirelessPedalPairingScreen_lbStepInstructionText_QLabel),
         waitForObjectExists(names.wirelessPedalPairingScreen_pbContinue_QToolButton),
         waitForObjectExists(names.frLeftButtons_lbText_QLabel_18),
@@ -15,9 +15,9 @@ def verify_login_localization(language):
     ]
 
     expected_strings = [
-        "Settings > Wireless Footswitch",
         "Wireless footswitch not paired. To pair, hold it in the upside down within 1 foot of the console front panel and press \"Continue\".",
         "Continue",
+        "Settings > Wireless Footswitch",
         "Back",
         "Home"
     ]
@@ -36,10 +36,18 @@ def main():
     test.log("Home>>Settings>>Wireless FootSwitch")
 
     select_wired_footswitch()
-    mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_2), 111, 13, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_3), 57, 15, Qt.NoModifier, Qt.LeftButton)
-    verify_login_localization("English")
-    test.fail("Settings > Wireless Footswitch string is not present in Excel")
+    settings_to_languages()
+    clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton_2))
+    clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton_2))
+    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_12))
+    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_7))
+    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_9))
+    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_10))
+    mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_2))
+    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_3))
+
+    verify_login_localization("Norwegian")
+    test.fail("Settings>Wireless FootSwitch is not present in Excel")
                         
                         
                         

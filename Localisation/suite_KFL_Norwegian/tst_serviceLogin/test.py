@@ -8,12 +8,12 @@ def verify_login_localization(language):
     waitForObjectExists(names.header_text_QLabel),
     waitForObjectExists(names.frLeftButtons_lbText_QLabel_9)
 ]
-    
+
     expected_strings = [
     "SERVICE LOGIN",
     "Back"
 ]
-    
+
     validate_localization(
         objects,
         "Service Login",
@@ -21,7 +21,7 @@ def verify_login_localization(language):
         language,
         EXCEL_PATH
     )
-    
+
 
 def main():
     test.log("Home>>Settings>> Service Login")
@@ -36,4 +36,4 @@ def main():
     mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_2), 109, 8, Qt.NoModifier, Qt.LeftButton)
     clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton))
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_3), 88, 9, Qt.NoModifier, Qt.LeftButton)
-    verify_login_localization("Norwegian") 
+    verify_login_localization("Norwegian")

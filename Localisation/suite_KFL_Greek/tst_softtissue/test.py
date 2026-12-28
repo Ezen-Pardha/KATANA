@@ -12,7 +12,7 @@ def verify_login_localization(language):
     waitForObjectExists(names.wdScrollArea_lbText_WdOutlinedLabel_2),
     waitForObjectExists(names.frLeftButtons_lbText_QLabel)
 ]
-    
+
     expected_strings = [
     "Set Up Treatment",
     "Soft tissue",
@@ -28,7 +28,7 @@ def verify_login_localization(language):
         language,
         EXCEL_PATH
     )
-    
+
 
 def main():
     test.log("Home>>Soft Tissue")
@@ -41,4 +41,4 @@ def main():
     mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_6), 65, 3, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_7), 65, 3, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.homeScreen_lbText_QLabel_2), 257, 5, Qt.NoModifier, Qt.LeftButton)
-    verify_login_localization("Greece") 
+    verify_login_localization("Greece")

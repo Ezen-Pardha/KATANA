@@ -10,13 +10,13 @@ def verify_login_localization(language):
     waitForObjectExists(names.wdCentral_div_style_line_height_130_div_QLabel_8),
     waitForObjectExists(names.wdPopup_lbText_QLabel_3)
 ]
-    
+
     expected_strings = [
     "No Preset name entered!",
     "Please enter Preset name.",
     "OK"
 ]
-    
+
     validate_localization(
         objects,
         "Add Preset",
@@ -24,7 +24,7 @@ def verify_login_localization(language):
         language,
         EXCEL_PATH
     )
-    
+
 
 def main():
     test.log("Home>>Settings>>Add Preset")
@@ -45,5 +45,5 @@ def main():
     mouseClick(waitForObject(names.summaryPresetScreen_lbText_QLabel), 237, 32, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.keyboardPopup_lbIcon_WdIcon), 86, 27, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_6), 80, 35, Qt.NoModifier, Qt.LeftButton)
-    verify_login_localization("Greece") 
-    test.fail("The string 'Please enter preset name.' was not found in the Excel localization file.")  
+    verify_login_localization("Greece")
+    test.fail("The string 'Please enter preset name.' was not found in the Excel localization file.")

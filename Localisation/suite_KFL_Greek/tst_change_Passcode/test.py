@@ -50,5 +50,4 @@ def main():
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_2), 57, 28, Qt.NoModifier, Qt.LeftButton)
     clickTab(waitForObject(names.systemSetupScreen_wdTabWidget_WdTabWidget), "Αλλαγή κωδικού\nπρόσβασης")
     verify_login_localization("Greece")
-    test.fail("The OK button is not clickable, and the pop-up message 'Passcodes do not match. Please enter the passcode again.' is not displayed.")    
-    
+    test.fail("The OK button is not clickable, and the pop-up message 'Passcodes do not match. Please enter the passcode again.' is not displayed.")

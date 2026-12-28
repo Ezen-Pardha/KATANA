@@ -43,4 +43,4 @@ def main():
     mouseClick(waitForObject(names.treatmentScreen_lbText_QLabel_3), 86, 1, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdPopup_wdBottom_QWidget_3), 81, 43, Qt.NoModifier, Qt.LeftButton)
     verify_login_localization("Greece")
-    test.fail("Please Confirm that you would like to turn off the aiming beam string was not found in Excel.")   
+    test.fail("Please Confirm that you would like to turn off the aiming beam string was not found in Excel.")

@@ -14,7 +14,7 @@ def verify_login_localization(language):
     waitForObjectExists(names.frRightButtons_lbText_QLabel_3),
     waitForObjectExists(names.frRightButtons_lbText_QLabel_13)
 ]
-    
+
     expected_strings = [
     "Settings > Add/edit physicians",
     "Select to edit physician",
@@ -25,7 +25,7 @@ def verify_login_localization(language):
     "Add",
     "Edit"
 ]
-    
+
     validate_localization(
         objects,
         "Add/Edit Physician",
@@ -33,7 +33,7 @@ def verify_login_localization(language):
         language,
         EXCEL_PATH
     )
-    
+
 
 def main():
     test.log("Home>>Settings>>Add/Edit Physician")

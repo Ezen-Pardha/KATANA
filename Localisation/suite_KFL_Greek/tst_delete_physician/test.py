@@ -10,7 +10,7 @@ def verify_login_localization(language):
     waitForObjectExists(names.wdPopup_lbText_QLabel_3),
     waitForObjectExists(names.wdPopup_lbText_QLabel_11)
 ]
-    
+
     expected_strings = [
     "Delete Physicians?",
     "Do you want to delete the selected physicians?",
@@ -24,7 +24,7 @@ def verify_login_localization(language):
         language,
         EXCEL_PATH
     )
-    
+
 
 def main():
     test.log("Home>>Settings>>Delete Physician")

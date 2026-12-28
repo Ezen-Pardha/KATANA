@@ -21,7 +21,7 @@ def verify_login_localization(language):
     waitForObjectExists(names.frLeftButtons_lbText_QLabel_27),
     waitForObjectExists(names.frLeftButtons_lbText_QLabel_28)
 ]
-    
+
     expected_strings = [
     "Settings > Software Version",
     "System Serial Number:",
@@ -38,7 +38,7 @@ def verify_login_localization(language):
     "Back",
     "Home"
 ]
-    
+
     validate_localization(
         objects,
         "Software Version",
@@ -46,7 +46,7 @@ def verify_login_localization(language):
         language,
         EXCEL_PATH
     )
-    
+
 
 def main():
     test.log("Home>>Settings>> Software version")
@@ -61,5 +61,5 @@ def main():
     mouseClick(waitForObject(names.frRightButtons_wdBottom_QWidget_2), 64, 44, Qt.NoModifier, Qt.LeftButton)
     clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton))
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_5), 118, 27, Qt.NoModifier, Qt.LeftButton)
-    verify_login_localization("Greece") 
+    verify_login_localization("Greece")
     test.fail("The System Serial Number string is not found in excel")

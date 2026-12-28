@@ -9,13 +9,13 @@ def verify_login_localization(language):
     waitForObjectExists(names.wdCentral_div_style_line_height_130_The_name_of_the_preset_already_exists_please_choose_another_name_div_QLabel),
     waitForObjectExists(names.wdPopup_lbText_QLabel_3)
 ]
-    
+
     expected_strings = [
     "Preset name exists!",
     "The name of the preset already exists, please choose another name.",
     "OK"
 ]
-    
+
     validate_localization(
         objects,
         "Preset Exists",
@@ -23,7 +23,7 @@ def verify_login_localization(language):
         language,
         EXCEL_PATH
     )
-    
+
 
 def main():
     test.log("Home>>Settings>>Add Preset")
@@ -60,4 +60,3 @@ def main():
     mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_6), 131, 10, Qt.NoModifier, Qt.LeftButton)
     verify_login_localization("Norwegian")
     test.fail("The string 'The name of the preset already exists, please choose another name.' was not found in Excel")
-    

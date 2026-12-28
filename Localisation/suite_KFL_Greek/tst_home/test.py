@@ -6,7 +6,7 @@ from common import *
 def verify_login_localization(language):
 
     objects = [
-        
+
         waitForObjectExists(names.wdTitleBar_text_QLabel_4),
         waitForObjectExists(names.homeScreen_lbPhysician_QLabel),
         waitForObjectExists(names.homeScreen_lbText_QLabel_4),
@@ -17,7 +17,7 @@ def verify_login_localization(language):
         waitForObjectExists(names.homeScreen_lbText_QLabel_5),
         waitForObjectExists(names.frLeftButtons_lbText_QLabel_5),
         waitForObjectExists(names.frRightButtons_lbText_QLabel_2)
-         
+
     ]
 
     expected_strings = [
@@ -40,7 +40,7 @@ def verify_login_localization(language):
         language,
         EXCEL_PATH
     )
-    
+
 def main():
     select_wired_footswitch()
     settings_to_languages()
@@ -51,5 +51,3 @@ def main():
     mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_6), 65, 3, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_7), 65, 3, Qt.NoModifier, Qt.LeftButton)
     verify_login_localization("Greece")
-
-    

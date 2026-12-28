@@ -14,7 +14,7 @@ def verify_login_localization(language):
 
     objects = [
         waitForObjectExists(names.wdPopup_text_QLabel_3),
-        waitForObjectExists(names.wdCentral_div_style_line_height_130_div_QLabel_2), 
+        waitForObjectExists(names.wdCentral_div_style_line_height_130_div_QLabel_2),
         waitForObjectExists(names.wdPopup_lbText_QLabel_6),
         waitForObjectExists(names.wdPopup_lbText_QLabel_7)
     ]
@@ -56,4 +56,3 @@ def main():
     clickTab(waitForObject(names.userPreferensesScreen_wdTabWidget_WdTabWidget), "Προεπιλογές δέσμης\nστόχευσης")
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_8), 195, 37, Qt.NoModifier, Qt.LeftButton)
     verify_login_localization("Greece")
-

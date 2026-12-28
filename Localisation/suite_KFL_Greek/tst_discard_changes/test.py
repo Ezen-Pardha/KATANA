@@ -10,14 +10,14 @@ def verify_login_localization(language):
     waitForObjectExists(names.wdPopup_lbText_QLabel_3),
     waitForObjectExists(names.wdPopup_lbText_QLabel_11)
 ]
-    
+
     expected_strings = [
     "Discard changes?",
     "Do you want to discard the changes?",
     "No",
     "Yes"
 ]
-    
+
     validate_localization(
         objects,
         "Discard Changes",
@@ -25,7 +25,7 @@ def verify_login_localization(language):
         language,
         EXCEL_PATH
     )
-    
+
 
 def main():
     test.log("Home>>Settings>>Add Preset>> HomeButtom")
@@ -48,6 +48,3 @@ def main():
     mouseClick(waitForObject(names.keyboardPopup_lbText_QLabel), 66, 12, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_10), 66, 29, Qt.NoModifier, Qt.LeftButton)
     verify_login_localization("Greece")
-    
-    
-    
