@@ -74,10 +74,6 @@ def main():
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_10))
     mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_2))
     clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton))
-    mouseClick(waitForObject(names.wdScrollArea_text_QLabel))
-    test.compare(str(waitForObjectExists(names.wdTitleBar_text_QLabel_22).text), "Ajustes > Prueba del sistema")    
+    mouseClick(waitForObject(names.wdScrollArea_text_QLabel))  
     verify_login_localization("Spanish") 
     test.fail("Strings item, state, pedal(wired), connected, pedal (wireless), not connected, window, detected, emergency off, released, middle button are not found in excel")
-    
-    
-    

@@ -56,9 +56,7 @@ def main():
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_9))
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_10))
     mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_2))
-    
     clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton))
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_5))
-
     verify_login_localization("Spanish") 
-    test.fail("The following localization strings were not found in Excel: Settings > Software versions, System serial number.")
+    test.fail("The System Serial Number string is not found in excel")

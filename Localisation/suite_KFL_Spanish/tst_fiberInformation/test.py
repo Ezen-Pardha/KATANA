@@ -9,18 +9,19 @@ def verify_login_localization(language):
     waitForObjectExists(names.fiberInfoScreen_lbTitle_QLabel),
     waitForObjectExists(names.fiberInfoScreen_text_QLabel),
     waitForObjectExists(names.fiberInfoScreen_text_QLabel_2),
-    waitForObjectExists(names.fiberInfoScreen_text_QLabel_2),
     waitForObjectExists(names.fiberInfoScreen_text_QLabel_3),
     waitForObjectExists(names.fiberInfoScreen_text_QLabel_4),
     waitForObjectExists(names.fiberInfoScreen_text_QLabel_5),
+    waitForObjectExists(names.fiberInfoScreen_text_QLabel_6),
     waitForObjectExists(names.frLeftButtons_lbText_QLabel_29),
     waitForObjectExists(names.frLeftButtons_lbText_QLabel_30)
 ]
     
     expected_strings = [
     "Settings > Fiber information",
-    "currently inserted fiber:",
+    "Currently inserted fiber information:",
     "Fiber core diameter:",
+    "microns",
     "Fiber parameter restriction:",
     "enabled",
     "fiber uses remaining:",
@@ -49,6 +50,5 @@ def main():
     mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_2))
     clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton))
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_4))
-
     verify_login_localization("Spanish")
-    test.fail("The 'Information about the currently inserted fiber' string was not found in Excel. Also, the expected value 'Enabled' differs from the Excel translation, and the UI displays a different value.") 
+    test.fail("The expected value 'Enabled' differs from the Excel translation, and the UI displays a different value.") 

@@ -53,7 +53,6 @@ def main():
     mouseClick(waitForObject(names.homeScreen_lbIcon_WdIcon_4))
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_8))
     mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_6))
-
     clickTab(waitForObject(names.userPreferensesScreen_wdTabWidget_WdTabWidget),
               "Haz de orientación \npredeterminado")
 
@@ -61,35 +60,4 @@ def main():
         names.haz_de_orientaci_n_predeterminado_TabItem
     ).text)
 
-    test.compare(" ".join(actual.split()),
-        "Haz de orientación predeterminado"
-    )
-
-    test.compare(str(waitForObjectExists(names.aimingBeamSettingsWidget_text_QLabel).text),
-        "Intensidad"
-    )
-
-    test.compare(str(waitForObjectExists(names.wdRadioButtons_lbText_QLabel).text),
-        "APAGADO"
-    )
-
-    test.compare(str(waitForObjectExists(names.wdRadioButtons_lbText_QLabel_2).text),
-        "Intermitente"
-    )
-
-    test.compare(str(waitForObjectExists(names.wdRadioButtons_lbText_QLabel_3).text),
-        "Continuo"
-    )
-
-    test.compare(str(waitForObjectExists(names.frRightButtons_lbText_QLabel_8).text),
-        "Restablecer valores predeterminados"
-    )
-
-    test.compare(str(waitForObjectExists(names.frLeftButtons_lbText_QLabel_11).text),
-        "Atrás"
-    )
-
-    test.compare(str(waitForObjectExists(names.frLeftButtons_lbText_QLabel_10).text),
-        "Inicio"
-    )
     verify_login_localization("Spanish")
