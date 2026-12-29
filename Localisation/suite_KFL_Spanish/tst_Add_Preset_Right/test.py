@@ -22,7 +22,7 @@ def verify_login_localization(language):
         "W",
         "Standard",
         "Right Pedal",
-        "Power",
+        "Peak Power",
         "Next",
         "Add preset",
         "Home",
@@ -52,9 +52,3 @@ def main():
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_5))
     verify_login_localization("Spanish")
     test.fail("Unable to Read Values Because Of Q _Property ")
-    
-    
-    
-    
-    
-    

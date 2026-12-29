@@ -48,7 +48,6 @@ def main():
 
     select_wired_footswitch()
     settings_to_languages()
-
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_7))
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_7))
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_9))
@@ -56,49 +55,5 @@ def main():
     mouseClick(waitForObject(names.homeScreen_lbIcon_WdIcon_4))
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_8))
     mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_6))
-
-    test.compare(" ".join(str(waitForObjectExists(names.ajustes_del_sistema_TabItem).text).split()),
-        "Ajustes del sistema"
-    )
-
-    test.compare(" ".join(str(waitForObjectExists(names.haz_de_orientaci_n_predeterminado_TabItem).text).split()),
-        "Haz de orientación predeterminado"
-    )
-
-    test.compare(" ".join(str(waitForObjectExists(names.ajustes_del_tono_de_emisi_n_TabItem).text).split()),
-        "Ajustes del tono de emisión"
-    )
-    test.compare(str(waitForObjectExists(names.userSettingsWidget_text_QLabel).text),
-        "Brillo"
-    )
-
-    test.compare(str(waitForObjectExists(names.userSettingsWidget_text_QLabel_2).text),
-        "Volumen"
-    )
-
-    test.compare(str(waitForObjectExists(names.userSettingsWidget_text_QLabel_3).text),
-                 "Clics en pantalla"
-    )
-
-    test.compare(str(waitForObjectExists(names.sbScreenClickButtons_lbText_QLabel).text),
-        "Desactivado"
-    )
-
-    test.compare(str(waitForObjectExists(names.sbScreenClickButtons_lbText_QLabel_2).text),
-        "Activado"
-    )
-
-    test.compare(str(waitForObjectExists(names.frRightButtons_lbText_QLabel_8).text),
-        "Restablecer valores predeterminados"
-    )
-
-    test.compare(str(waitForObjectExists(names.frLeftButtons_lbText_QLabel_10).text),
-        "Inicio"
-    )
-
-    test.compare(str(waitForObjectExists(names.frLeftButtons_lbText_QLabel_11).text),
-        "Atrás"
-    )
-
-
     verify_login_localization("Spanish")
+    test.fail("No localized string found for Default > My Preferences")

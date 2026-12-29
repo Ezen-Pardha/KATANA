@@ -20,7 +20,7 @@ def verify_login_localization(language):
     
     validate_localization(
         objects,
-        "Deleet Preset",
+        "Delete Preset",
         expected_strings,
         language,
         EXCEL_PATH
@@ -39,9 +39,6 @@ def main():
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3), 80, 41, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_5), 142, 10, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_15), 198, 27, Qt.NoModifier, Qt.LeftButton)
-    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_17), 210, 16, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.wdScrollArea_text_QLabel_22), 182, 42, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_16), 98, 15, Qt.NoModifier, Qt.LeftButton)
-    verify_login_localization("Finnish") 
-    
-    
-    
+    verify_login_localization("Finnish")

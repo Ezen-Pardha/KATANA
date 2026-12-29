@@ -635,3 +635,7 @@ wdToolBar_frLeftButtons_QFrame_14 = {"container": wirelessPedalPairingScreen_wdT
 frLeftButtons_lbText_QLabel_19 = {"container": wdToolBar_frLeftButtons_QFrame_14, "name": "lbText", "type": "QLabel", "visible": 1}
 frLeftButtons_lbText_QLabel_18 = {"container": wdToolBar_frLeftButtons_QFrame_14, "name": "lbText", "occurrence": 2, "type": "QLabel", "visible": 1}
 wirelessPedalPairingScreen_lbAdditionalText_QLabel = {"container": wirelessPedalPairingScreen_WirelessPedalPairingScreen, "name": "lbAdditionalText", "type": "QLabel", "visible": 1}
+wdTitleBar_text_QLabel_24 = {"container": treatmentLogScreen_wdTitleBar_WdTitleBar, "name": "text", "type": "QLabel", "visible": 1}
+wdToolBar_frLeftButtons_QFrame_21 = {"container": treatmentLogScreen_wdToolBar_WdToolBar, "name": "frLeftButtons", "type": "QFrame", "visible": 1}
+frLeftButtons_lbText_QLabel_33 = {"container": wdToolBar_frLeftButtons_QFrame_21, "name": "lbText", "occurrence": 2, "type": "QLabel", "visible": 1}
+frLeftButtons_lbText_QLabel_32 = {"container": wdToolBar_frLeftButtons_QFrame_21, "name": "lbText", "type": "QLabel", "visible": 1}

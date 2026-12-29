@@ -6,6 +6,7 @@ from common import *
 def verify_login_localization(language):
 
     objects = [
+        
         waitForObjectExists(names.wdTitleBar_text_QLabel_4),
         waitForObjectExists(names.homeScreen_lbPhysician_QLabel),
         waitForObjectExists(names.homeScreen_lbText_QLabel_4),
@@ -17,8 +18,6 @@ def verify_login_localization(language):
         waitForObjectExists(names.homeScreen_lbText_QLabel_5),
         waitForObjectExists(names.frLeftButtons_lbText_QLabel_5),
         waitForObjectExists(names.frRightButtons_lbText_QLabel_2)
-         
-        
         
     ]
 
@@ -48,12 +47,9 @@ def verify_login_localization(language):
 def main():
     select_wired_footswitch()
     settings_to_languages()
-
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_7))
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_7))
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_9))
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_10))
     verify_login_localization("Spanish")
     test.fail('On display, Log off is displayed as "Cerrar sesi\\nón", but in Excel it is "Cerrar sesinón".')
-
-    

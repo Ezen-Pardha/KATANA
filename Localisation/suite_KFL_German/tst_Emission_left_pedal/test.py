@@ -35,16 +35,9 @@ def main():
     mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_5))
     mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_6))
     mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_7))
-
     mouseClick(waitForObject(names.homeScreen_lbText_QLabel_3))
     clickButton(waitForObject(names.treatmentScreen_Ready_WdPushButton))
     clickButton(waitForObject(names.treatmentScreen_emuLeftButton_QToolButton))
-
     verify_login_localization("German")
-  
-    
-    
-    
-    
-    
-    
+    test.fail("Unable to read an individual string from the screen; instead, it is reading the entire screen content.")
+ 
