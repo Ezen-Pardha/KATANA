@@ -9,7 +9,7 @@ def verify_login_localization(language):
     waitForObjectExists(names.wdCentral_div_style_line_height_130_div_QLabel_11),
     waitForObjectExists(names.wdPopup_lbText_QLabel_3)
 ]
-    
+
     expected_strings = [
     "Name already exists!",
     "The entered name already exists, please choose another name.",
@@ -22,7 +22,7 @@ def verify_login_localization(language):
         language,
         EXCEL_PATH
     )
-    
+
 
 def main():
     test.log("Home>>Settings>>Add /Edit Physician")
@@ -49,4 +49,3 @@ def main():
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_17), 96, 36, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_12), 116, 8, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdPopup_lbText_QLabel_11), 118, 13, Qt.NoModifier, Qt.LeftButton)
-       

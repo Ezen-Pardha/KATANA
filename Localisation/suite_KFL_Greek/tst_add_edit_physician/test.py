@@ -10,7 +10,7 @@ def verify_login_localization(language):
     waitForObjectExists(names.wdCentral_div_style_line_height_130_div_QLabel_9),
     waitForObjectExists(names.wdPopup_lbText_QLabel_3)
 ]
-    
+
     expected_strings = [
     "name is empty!",
     "Name not specified, please choose name.",
@@ -23,7 +23,7 @@ def verify_login_localization(language):
         language,
         EXCEL_PATH
     )
-    
+
 
 def main():
     test.log("Home>>Settings>>Add /Edit Physician")
@@ -39,4 +39,4 @@ def main():
     mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_4), 218, 87, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_3, 40318), 133, 17, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.keyboardPopup_lbText_QLabel), 140, 13, Qt.NoModifier, Qt.LeftButton)
-    verify_login_localization("Greece")    
+    verify_login_localization("Greece")

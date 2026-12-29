@@ -8,7 +8,7 @@ def verify_login_localization(language):
     objects = [
         waitForObjectExists(names.header_text_QLabel),
         waitForObjectExists(names.frCenterButtons_lbMessage_QLabel)
-        
+
     ]
 
     expected_strings = [
@@ -24,7 +24,7 @@ def verify_login_localization(language):
         language,
         EXCEL_PATH
     )
-    
+
 def main():
     select_wired_footswitch()
     settings_to_languages()

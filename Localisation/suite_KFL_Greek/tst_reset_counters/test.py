@@ -50,4 +50,3 @@ def main():
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3), 79, 37, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel), 31, 23, Qt.NoModifier, Qt.LeftButton)
     verify_login_localization("Greece")
-    

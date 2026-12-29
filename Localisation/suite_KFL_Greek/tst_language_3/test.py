@@ -50,4 +50,3 @@ def main():
     clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton_2))
     verify_login_localization("Greece")
     test.fail("The language strings 'Greece', and 'Norway' are not present in the excel")
-    

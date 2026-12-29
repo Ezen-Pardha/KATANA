@@ -13,10 +13,10 @@ def verify_login_localization(language):
         waitForObjectExists(names.frLeftButtons_lbText_QLabel_14),
         waitForObjectExists(names.frLeftButtons_lbText_QLabel_15 ),
         waitForObjectExists(names.presetPedalScreen_lbText_QLabel_2)
-        
+
     ]
 
-    expected_strings = [    
+    expected_strings = [
         "2/3 - Right pedal",
         "Power",
         "W",
@@ -39,7 +39,7 @@ def verify_login_localization(language):
 
 def main():
     test.log("Home >>Preset Screen>>Default >> Add>> Left pedal")
-    select_wired_footswitch() 
+    select_wired_footswitch()
     settings_to_languages()
     clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton_2))
     clickButton(waitForObject(names.wdScrollArea_btDownArrow_WdPushButton_2))

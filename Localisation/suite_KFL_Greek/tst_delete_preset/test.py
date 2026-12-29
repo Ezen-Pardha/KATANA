@@ -10,14 +10,14 @@ def verify_login_localization(language):
     waitForObjectExists(names.wdPopup_lbText_QLabel_12),
     waitForObjectExists(names.wdPopup_lbText_QLabel_13)
 ]
-    
+
     expected_strings = [
     "Delete Presets?",
     "Do you want to delete the selected presets?",
     "No",
     "Yes"
 ]
-    
+
     validate_localization(
         objects,
         "Deleet Preset",
@@ -25,7 +25,7 @@ def verify_login_localization(language):
         language,
         EXCEL_PATH
     )
-    
+
 
 def main():
     test.log("Home>>Settings>>Add/Edit Preset>>Delete Preset")
@@ -42,4 +42,4 @@ def main():
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_15), 198, 27, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_16), 156, 28, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_16), 109, 6, Qt.NoModifier, Qt.LeftButton)
-    verify_login_localization("Greece")     
+    verify_login_localization("Greece")

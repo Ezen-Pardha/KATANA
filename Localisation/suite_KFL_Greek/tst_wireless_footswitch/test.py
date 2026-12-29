@@ -44,4 +44,4 @@ def main():
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_9), 122, 30, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_3), 84, 7, Qt.NoModifier, Qt.LeftButton)
     verify_login_localization("Greece")
-    test.fail("Settings > Wireless Footswitch string is not present in Excel")                               
+    test.fail("Settings > Wireless Footswitch string is not present in Excel")

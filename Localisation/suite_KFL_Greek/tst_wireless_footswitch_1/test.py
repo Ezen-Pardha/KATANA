@@ -21,7 +21,7 @@ def verify_login_localization(language):
     "Back",
     "Home"
 ]
-    
+
     validate_localization(
         objects,
         "WireLess FootSwitch",
@@ -46,6 +46,3 @@ def main():
     clickButton(waitForObject(names.wirelessPedalPairingScreen_pbContinue_QToolButton))
     verify_login_localization("Greece")
     test.fail("The strings 'With button on back of wireless footswitch facing the console: Press and hold the button between 3 and 6 seconds' , 'Release the button Press Continue' , 'Settings > Wireless Footswitch' are not present in Excel")
-                        
-                        
-                        

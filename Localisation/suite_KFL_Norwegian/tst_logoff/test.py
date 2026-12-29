@@ -26,7 +26,7 @@ def verify_login_localization(language):
         language,
         EXCEL_PATH
     )
-    
+
 def main():
     select_wired_footswitch()
     settings_to_languages()
@@ -39,5 +39,3 @@ def main():
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_7), 41, 35, Qt.NoModifier, Qt.LeftButton)
     verify_login_localization("Norwegian")
     test.fail("The string 'Are you sure you want to log off the system?' was not found in the Excel localization file.")
-
-    

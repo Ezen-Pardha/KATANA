@@ -11,7 +11,7 @@ def verify_login_localization(language):
         waitForObject(names.frLeftButtons_lbText_QLabel_9),
         waitForObject(names.frRightButtons_lbText_QLabel_6),
         waitForObject(names.frRightButtons_lbText_QLabel_7)
-        
+
     ]
 
     expected_strings = [

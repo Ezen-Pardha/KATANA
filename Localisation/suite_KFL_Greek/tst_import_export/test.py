@@ -51,4 +51,3 @@ def main():
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_2), 57, 28, Qt.NoModifier, Qt.LeftButton)
     clickTab(waitForObject(names.systemSetupScreen_wdTabWidget_WdTabWidget), "Εισαγωγή /\nΕξαγωγή")
     verify_login_localization("Greece")
-  
