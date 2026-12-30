@@ -245,11 +245,8 @@ def main():
 
     mouseClick(waitForObject(names.pulseModeWidget_lbText_QLabel_2))
     snooze(1)
-
-    mouseClick(waitForObject(names.wdCentral_lbIcon_WdIcon))
-    snooze(1)
-
-    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_6))
+   
+    mouseClick(waitForObject(names.wdPopup_wdBottom_QWidget_5))
     snooze(1)
 
     clickButton(

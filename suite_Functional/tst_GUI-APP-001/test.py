@@ -35,6 +35,7 @@ def main():
     mouseClick(waitForObject(names.keyboardPopup_lbIcon_WdIcon), 91, 31, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_5), 102, 21, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_5), 86, 40, Qt.NoModifier, Qt.LeftButton)
+
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_15), 100, 30, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_4), 95, 11, Qt.NoModifier, Qt.LeftButton)
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_5), 105, 23, Qt.NoModifier, Qt.LeftButton)
