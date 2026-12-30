@@ -33,16 +33,14 @@ def main():
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_7))
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_9))
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_10))
-    
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3))
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_5))
     mouseClick(waitForObject(names.wdScrollArea_text_QLabel_15))
     mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_9))
     mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_10))
     mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_10))
-
+    mouseClick(waitForObject(names.summaryPresetScreen_lbText_QLabel), 245, 64, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.keyboardPopup_lbText_QLabel), 89, 14, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_6), 162, 33, Qt.NoModifier, Qt.LeftButton)
     verify_login_localization("Spanish") 
-    test.fail("The string 'Please enter a preset name.' was not found in the Excel localization file.")
-    
-    
-    
+    test.fail("The string 'Please enter preset name.' was not found in the Excel localization file.")

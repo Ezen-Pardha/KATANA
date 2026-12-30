@@ -7,7 +7,8 @@ from common import *
 def verify_login_localization(language):
 
     objects = [
-        waitForObjectExists(names.wdTitleBar_text_QLabel_16),
+
+        waitForObjectExists(names.wdTitleBar_text_QLabel_24),
         waitForObjectExists(names.datum_Uhrzeit_HeaderViewItem),
         waitForObjectExists(names.seriennummer_der_Faser_HeaderViewItem),
         waitForObjectExists(names.fasergr_e_HeaderViewItem),
@@ -19,8 +20,8 @@ def verify_login_localization(language):
         waitForObjectExists(names.leistung_W_HeaderViewItem),
         waitForObjectExists(names.frequenz_Hz_HeaderViewItem),
         waitForObjectExists(names.spitzenleistung_HeaderViewItem),
-        waitForObjectExists(names.frLeftButtons_lbText_QLabel_18),
-        waitForObjectExists(names.frLeftButtons_lbText_QLabel_19),
+        waitForObjectExists(names.frLeftButtons_lbText_QLabel_32),
+        waitForObjectExists(names.frLeftButtons_lbText_QLabel_33),
         waitForObjectExists(names.frRightButtons_lbText_QLabel_16)
     ]
 
@@ -68,6 +69,5 @@ def main():
     scrollTo(waitForObject(names.tvLog_QScrollBar), 3)
     scrollTo(waitForObject(names.tvLog_QScrollBar), 4)
     scrollTo(waitForObject(names.tvLog_QScrollBar), 5)
-
     verify_login_localization("German")
     test.fail("Date Time and Fiber Use strings are not present in excel")

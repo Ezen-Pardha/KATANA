@@ -45,9 +45,3 @@ def main():
     mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_9), 115, 6, Qt.NoModifier, Qt.LeftButton)
     verify_login_localization("English")
     test.fail("Unable to Read Values Because Of Q _Property ")
-    
-    
-    
-    
-    
-    

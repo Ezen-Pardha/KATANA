@@ -692,3 +692,6 @@ wdScrollArea_text_QLabel_25 = {"container": physicianEditScreen_WdScrollArea_WdP
 wdScrollArea_text_QLabel_26 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "text", "occurrence": 2, "type": "QLabel", "visible": 1}
 wdScrollArea_gridHolder_QWidget_2 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "gridHolder", "type": "QWidget", "visible": 1}
 wdScrollArea_lbText_WdLabel_14 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "lbText", "occurrence": 5, "type": "WdLabel", "visible": 1}
+individualPresetScreen_wdTitleBar_WdTitleBar = {"container": individualPresetScreen_IndividualPresetScreen, "name": "wdTitleBar", "type": "WdTitleBar", "visible": 1}
+wdTitleBar_text_QLabel_23 = {"container": individualPresetScreen_wdTitleBar_WdTitleBar, "name": "text", "type": "QLabel", "visible": 1}
+fiberInfoScreen_text_QLabel_6 = {"container": fiberInfoScreen_FiberInfoScreen, "name": "text", "occurrence": 5, "type": "QLabel", "visible": 1}
