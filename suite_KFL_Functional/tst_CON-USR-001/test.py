@@ -245,19 +245,15 @@ def main():
 
     mouseClick(waitForObject(names.pulseModeWidget_lbText_QLabel_2))
     snooze(1)
-
-    mouseClick(waitForObject(names.wdCentral_lbIcon_WdIcon))
-    snooze(1)
-
+    
     mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_6))
     snooze(1)
+    
+    clickButton(waitForObject(names.wdPulseEnergyPickerWheel_btIncrease_WdPushButton))
+    clickButton(waitForObject(names.wdFrequencyPickerWheel_btIncrease_WdPushButton))
+    clickButton(waitForObject(names.wdFrequencyPickerWheel_btIncrease_WdPushButton_2))
 
-    clickButton(
-        waitForObject(names.wdPulseEnergyPickerWheel_btIncrease_WdPushButton)
-    )
-    clickButton(
-        waitForObject(names.wdPulseEnergyPickerWheel_btIncrease_WdPushButton)
-    )
+
 
     keyboard_mode = save_user_preset(
         "test7",

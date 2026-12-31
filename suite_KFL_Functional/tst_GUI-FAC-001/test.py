@@ -97,11 +97,10 @@ def verify_treatment_modes():
         "Ablation treatment mode"
     )
     
-    
-    
+
     """Verify Excision"""
     verify_treatment_label(
-        names.treatmentScreen_text_QLabel_2,
+        names.treatmentScreen_text_QLabel_5,
         "Excision",
         "Excision treatment name"
     )
@@ -164,15 +163,10 @@ def verify_treatment_modes():
     test.passes(
         "Back button navigation and all treatment mode verifications completed"
     )
+    
+    mouseClick(waitForObject(names.treatmentScreen_lbIcon_WdIcon_4), 85, 28, Qt.NoModifier, Qt.LeftButton)
 
-    mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon),
-               32, 39, Qt.NoModifier, Qt.LeftButton)
-
-    clickButton(waitForObject(names.footswitchPopup_pbWired_WdPushButton))
-
-    sendEvent("QCloseEvent",
-              waitForObject(names.o_ScreenSwitcher, 37477))
-
+    
     test.fail("Fine Dusting preset is not available in the system")
 
 
@@ -256,8 +250,9 @@ def main():
         "Treatment mode"
     )
 
+
     verify_treatment_label(
-        names.treatmentScreen_text_QLabel_2,
+        names.treatmentScreen_text_QLabel_5,
         "Excision",
         "Treatment option"
     )
@@ -319,21 +314,11 @@ def main():
     mouseClick(waitForObject(names.treatmentScreen_lbIcon_WdIcon_4),
                85, 40, Qt.NoModifier, Qt.LeftButton)
     
+    mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3), 96, 40, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_2), 163, 40, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_13), 106, 10, Qt.NoModifier, Qt.LeftButton)
+    mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_7), 106, 10, Qt.NoModifier, Qt.LeftButton)
 
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon),
-               154, 15, Qt.NoModifier, Qt.LeftButton)
-
-    mouseClick(waitForObject(names.homeScreen_lbText_QLabel_2),
-               221, 1, Qt.NoModifier, Qt.LeftButton)
-
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon),
-               142, 16, Qt.NoModifier, Qt.LeftButton)
-
-    mouseClick(waitForObject(names.homeScreen_lbText_QLabel_5),
-               198, 10, Qt.NoModifier, Qt.LeftButton)
-
-    mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon),
-               95, 12, Qt.NoModifier, Qt.LeftButton)
 
     test.passes("Back button is working in fine preset pages")
 

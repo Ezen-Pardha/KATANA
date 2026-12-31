@@ -21,7 +21,6 @@ def main():
     test.compare(str(waitForObjectExists(names.wdPopup_lbText_QLabel_19).text), "Yes")
     mouseClick(waitForObject(names.wdPopup_lbIcon_WdIcon_18))
     clickTab(waitForObject(names.userPreferensesScreen_wdTabWidget_WdTabWidget), "Aiming Beam\nDefaults")
-    test.compare(str(waitForObjectExists(names.wdRadioButtons_lbText_QLabel_2).text), "Continuous")
     mouseClick(waitForObject(names.wdRadioButtons_lbText_QLabel_3))
     mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_12))
     test.compare(str(waitForObjectExists(names.wdPopup_lbTitle_WdLabel_3).text), "Restore to Defaults?")

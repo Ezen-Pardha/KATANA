@@ -1650,3 +1650,11 @@ frLeftButtons_lbIcon_WdIcon_35 = {"container": wdToolBar_frLeftButtons_QFrame_18
 frBody_lbValue_QLabel_12 = {"container": userSettingsWidget_frBody_QFrame, "name": "lbValue", "type": "QLabel", "visible": 1}
 wdPopup_wdCentral_QFrame_14 = {"container": wdPopup_WdPopup, "name": "wdCentral", "type": "QFrame", "visible": 1}
 wdCentral_div_style_line_height_130_System_configuration_will_be_saved_permanently_Are_you_sure_you_want_to_change_system_configuration_div_QLabel_2 = {"container": wdPopup_wdCentral_QFrame_14, "text": "<div style=\"line-height:130%\">System configuration will be saved permanently. Are you sure you want to change system configuration?</div>", "type": "QLabel", "unnamed": 1, "visible": 1}
+frRightButtons_Add_right_WdToolButton_2 = {"container": wdToolBar_frRightButtons_QFrame_2, "name": "Add_right", "type": "WdToolButton", "visible": 1}
+wdScrollArea_btUpArrow_WdPushButton_6 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "btUpArrow", "type": "WdPushButton", "visible": 1}
+wdPopup_wdBottom_QWidget_7 = {"container": summaryPresetScreen_WdPopup_TreatmentTypeSelectionPopup, "name": "wdBottom", "occurrence": 6, "type": "QWidget", "visible": 1}
+wdScrollArea_lbIcon_QLabel_16 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "lbIcon", "occurrence": 6, "type": "QLabel", "visible": 1}
+wdScrollArea_lbIcon_QLabel_17 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "lbIcon", "occurrence": 5, "type": "QLabel", "visible": 1}
+wdScrollArea_btDownArrow_WdPushButton_6 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "btDownArrow", "type": "WdPushButton", "visible": 1}
+wdScrollArea_item_3_WdPhysicianViewItem = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "item_3", "type": "WdPhysicianViewItem", "visible": 1}
+wdScrollArea_lbIcon_QLabel_18 = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "lbIcon", "type": "QLabel", "visible": 1}
