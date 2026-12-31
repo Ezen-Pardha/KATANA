@@ -32,11 +32,9 @@ def main():
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_7))
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_9))
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_10))
-    
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_3))
     mouseClick(waitForObject(names.wdScrollArea_lbText_WdLabel_4))
     mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_3))
-
     clickButton(waitForObject(names.keyboardPopup_a_KeyButton_2))
     clickButton(waitForObject(names.keyboardPopup_D_KeyButton))
     clickButton(waitForObject(names.keyboardPopup_e_KeyButton))
@@ -46,10 +44,4 @@ def main():
     clickButton(waitForObject(names.keyboardPopup_l_KeyButton))
     clickButton(waitForObject(names.keyboardPopup_t_KeyButton))
     mouseClick(waitForObject(names.keyboardPopup_lbIcon_WdIcon))
-
     verify_login_localization("Spanish") 
-    
-    
-    
-    
-    

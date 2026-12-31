@@ -7,6 +7,7 @@ from common import *
 def verify_login_localization(language):
 
     objects = [
+
         waitForObjectExists(names.wdPopup_text_QLabel_8),
         waitForObjectExists(names.wdCentral_div_style_line_height_130_Please_confirm_that_you_would_like_to_turn_off_the_aiming_beam_div_QLabel),
         waitForObjectExists(names.wdPopup_lbText_QLabel_18),

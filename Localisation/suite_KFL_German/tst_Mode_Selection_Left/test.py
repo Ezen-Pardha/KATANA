@@ -15,6 +15,8 @@ def verify_login_localization(language):
     waitForObjectExists(names.wdCentral_lbText_QLabel_3),
     waitForObjectExists(names.wdCentral_lbText_QLabel_4),
     waitForObjectExists(names.wdCentral_lbText_QLabel_5),
+    waitForObjectExists(names.wdCentral_titleLabel_QLabel),
+    waitForObjectExists(names.wdCentral_descriptionLabel_QLabel),
     waitForObjectExists(names.wdCentral_lbText_QLabel_6)
 ]
     
@@ -28,7 +30,9 @@ def verify_login_localization(language):
     "Large Particle",
     "Tissue Ablate",
     "Tissue Cut",
-    "Continuous Wave"
+    "Continuous Wave",
+    "Standard",
+    "Standard pulsed (square-shaped) laser emission"
 ]    
     validate_localization(
         objects,
@@ -45,16 +49,7 @@ def main():
     mouseClick(waitForObject(names.frRightButtons_lbText_QLabel_5))
     mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_6))
     mouseClick(waitForObject(names.frLeftButtons_lbText_QLabel_7))
-
     mouseClick(waitForObject(names.homeScreen_lbText_QLabel_3))
-
     mouseClick(waitForObject(names.pulseModeWidget_lbText_QLabel))
     verify_login_localization("German")
-    test.fail("All strings are not Compare because of Changes in Q-properties")
-  
-    
-    
-    
-    
-    
-    
+    test.fail("'Standard pulsed (square-shaped) laser emission' string is not found in the excel")

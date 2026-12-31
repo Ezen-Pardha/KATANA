@@ -14,7 +14,9 @@ def verify_login_localization(language):
     waitForObjectExists(names.wdCentral_lbText_QLabel_5),
     waitForObjectExists(names.wdCentral_lbText_QLabel_4),
     waitForObjectExists(names.wdPopup_lbText_QLabel_9),
-    waitForObjectExists(names.wdPopup_lbText_QLabel_8)
+    waitForObjectExists(names.wdPopup_lbText_QLabel_8),
+    waitForObjectExists(names.wdCentral_titleLabel_QLabel),
+    waitForObjectExists(names.wdCentral_descriptionLabel_QLabel),
 ]
     
     expected_strings = [
@@ -27,7 +29,9 @@ def verify_login_localization(language):
     "Tissue cut",
     "Tissue ablate",
     "Cancel",
-    "ok"
+    "ok",
+    "Standard",
+    "Standard pulsed (square-shaped) laser emission",
 ]
     validate_localization(
         objects,
@@ -47,6 +51,5 @@ def main():
     mouseClick(waitForObject(names.frLeftButtons_lbIcon_WdIcon_10))
     mouseClick(waitForObject(names.homeScreen_lbIcon_WdIcon_5))
     mouseClick(waitForObject(names.pulseModeWidget_wdBottom_QWidget))
-
-    
     verify_login_localization("Spanish")
+    test.fail("Standard pulsed (square-shaped) laser emission string is not found in excel")

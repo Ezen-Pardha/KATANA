@@ -7,11 +7,11 @@ def verify_login_localization(language):
         waitForObjectExists(names.presetPedalScreen_lbText_QLabel),
         waitForObjectExists(names.presetPedalScreen_lbUnit_QLabel),
         waitForObjectExists(names.frRightButtons_lbText_QLabel_10),
-        waitForObjectExists(names.frLeftButtons_lbText_QLabel_12),
         waitForObjectExists(names.wdTitleBar_text_QLabel_7),
         waitForObjectExists(names.frLeftButtons_lbText_QLabel_14),
+        waitForObjectExists(names.wdTitleBar_text_QLabel_8),
+        waitForObjectExists(names.presetPedalScreen_lbText_QLabel_2),
         waitForObjectExists(names.frLeftButtons_lbText_QLabel_15)  
-        
     ]
 
     expected_strings = [
@@ -23,7 +23,8 @@ def verify_login_localization(language):
         "Left Pedal",
         "1/3 - Left pedal",
         "W",
-        "Next"
+        "Next",
+        "Peak Power"
     ]
 
     validate_localization(
@@ -48,9 +49,3 @@ def main():
     mouseClick(waitForObject(names.frRightButtons_lbIcon_WdIcon_4))
     verify_login_localization("Spanish")
     test.fail("Unable to Read Values Because Of Q _Property ")
-    
-    
-    
-    
-    
-    

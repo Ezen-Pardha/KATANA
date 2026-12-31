@@ -646,3 +646,5 @@ wdScrollArea_item_3_WdPhysicianViewItem = {"container": physicianEditScreen_WdSc
 wdScrollArea_item_5_WdPhysicianViewItem = {"container": physicianEditScreen_WdScrollArea_WdPhysicianView, "name": "item_5", "type": "WdPhysicianViewItem", "visible": 1}
 frRightButtons_lbIcon_WdIcon_13 = {"container": wdToolBar_frRightButtons_QFrame_2, "name": "lbIcon", "type": "WdIcon", "visible": 1}
 wdPopup_wdBottom_QWidget_2 = {"container": wdPopup_GenericPopup, "name": "wdBottom", "occurrence": 2, "type": "QWidget", "visible": 1}
+wdScrollArea_text_QLabel_22 = {"container": presetEditScreen_WdScrollArea_WdPresetView, "name": "text", "type": "QLabel", "visible": 1}
+frRightButtons_lbIcon_WdIcon_10 = {"container": wdToolBar_frRightButtons_QFrame_4, "name": "lbIcon", "type": "WdIcon", "visible": 1}
